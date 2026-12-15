@@ -4,6 +4,15 @@ Trạng thái 15/12/2026 (GMT+7). Không clone/setup/cài requirements hoặc ch
 
 Người dùng đã đồng ý phân công và cho phép commit/push bản tiến độ. Đã kiểm repo `PHai237/K5-L2-DAY28-NHOM47-Triage` là PUBLIC, tài khoản hiện tại có quyền ADMIN. Bản push chỉ gồm mã, hồ sơ tổng hợp và PDF; `.gitignore` giữ các bản xuất episode/track ngoài Git. Đây chưa phải hoàn tất lab hoặc nộp hai tag; nơi nộp hồ sơ chi tiết cần coach duyệt.
 
+## Nhóm chỉ cần làm tiếp các bước này
+
+1. Mở `local/day28_review.html`, chọn vai P1–P4 và phần **Phụ trách**. Mỗi người kiểm 10 mục bằng dữ liệu trực tiếp trên máy nhóm; sửa mã/evidence khi cần rồi tự đánh dấu xác nhận. Có thể bật **Chỉ mục chưa kiểm xong**; mở phần số đo khi đối chiếu. Không cần chạy lại T2/T3 hoặc tạo mẫu.
+2. Chọn phần **Phản biện** của vai mình và kiểm ít nhất 5 mục được giao. Bảng tiến độ hiện phần còn thiếu của cả 4 vai. Bộ lọc chỉ đổi mục đang xem; bản nháp và kiểm xuất vẫn dùng toàn bộ 40 mục. Dùng một bản nhóm và bàn giao lần lượt, tải bản nháp sau mỗi lượt để tránh mất hoặc ghi đè phần người khác.
+3. P3 cùng người phản biện kiểm trực tiếp 2 ứng viên trong `local/fixes_candidates.csv`, quyết định giữ hay loại từng ứng viên; chỉ đưa sửa đã có căn cứ vào `ket-qua/fixes.csv`. Chưa xác nhận thì giữ nguyên nhãn, không tích hoặc ghi thay là đã kiểm.
+4. Mỗi người đọc/sửa phần cá nhân và exit ticket của mình; nhóm trình bày/chất vấn. Coach xác nhận nơi nộp hồ sơ chi tiết, thang điểm sửa và quyền đọc; từng người nộp LMS bằng tài khoản của mình. Sau khi có kết quả thật, cập nhật tổng hợp và chốt hai tag theo hướng dẫn dưới.
+
+Vai: P1 Phạm Hải; P2 Phạm Văn Dương; P3 Nguyễn Nhật Hạ; P4 Lê Trần Phi Hùng. Toàn bộ mã/evidence hiện có là phân tích số tạm; không tự biến ô xác nhận thành bằng chứng đã xem LiDAR. Phần tự xác nhận trong bàn kiểm không phải xác thực danh tính hoặc điểm độ đúng của coach.
+
 ## P1 — Evaluation
 
 T2: số đếm tổng hợp khớp, recall −3,5945 đpt, precision −0,9732 đpt; IoU 0,5 và consecutive IDSW giữ hướng suy giảm. T3: 19 lát trong 5 phân hoạch, mỗi nhóm GT=6816, TP v1=5683, TP v2=5438. Weighted 7231/8658→6762/8658, −5,4170 đpt. Class 5 mất ròng 210/245 TP giảm; không phải “85,7143% suy giảm do một nguyên nhân”. Kiểm lại các phép tính bằng `audit_aggregates.py`, không đọc pack.

@@ -213,6 +213,48 @@ document.body.setAttribute('data-synthetic-test',JSON.stringify({blockedEmpty,ex
         self.assertEqual([i+1 for i,r in enumerate(ui) if r['errors']], [r['row'] for r in python['errors']])
         self.assertEqual(ui[1]['newId'],30002)
 
+    def test_browser_role_filters_keep_whole_sample_and_report_missing_work(self):
+        browser=Path(r'C:\Program Files\Google\Chrome\Application\chrome.exe')
+        if not browser.is_file():self.skipTest('Chrome not installed')
+        # Reverse priority order: filters must follow original ownership, not card index.
+        items=[dict(ep=e,position=i,owner=f'P{i%4+1}',peer=f'P{(i+3)%4+1}',review_reasons=[],
+                    questions=offline.QUESTIONS,root_cause='MDL',evidence='SYNTHETIC: kiểm 20 điểm.')
+               for i,e in reversed(list(enumerate(sample()['sample'])))]
+        audit_script='''<script>
+window.alert=m=>{window.lastAlert=m};window.download=(name,data)=>{window.saved={name,data}};
+const visible=()=>Array.from(document.querySelectorAll('[data-item]')).filter(e=>!e.hidden);
+const choose=(id,value)=>{const el=document.querySelector('#'+id);el.value=value;el.dispatchEvent(new Event('change'))};
+const check=(kind,index)=>{const el=document.querySelector(`[data-${kind}="${index}"]`);el.checked=true;el.dispatchEvent(new Event('change'))};
+const start40=visible().length===40;
+choose('role','P2');const own=visible();const owner10=own.length===10&&own.every(c=>items[+c.dataset.item].owner==='P2');
+check('ok',+own[0].dataset.item);
+const pending=document.querySelector('#pending');pending.checked=true;pending.dispatchEvent(new Event('change'));
+const remainingOwn9=visible().length===9;
+choose('work','peer');const peer=visible();const peer10=peer.length===10&&peer.every(c=>items[+c.dataset.item].peer==='P2'&&items[+c.dataset.item].owner==='P3');
+for(const card of peer.slice(0,2)){check('ok',+card.dataset.item);check('peer',+card.dataset.item)}
+const remainingPeer8=visible().length===8;
+const progress=document.querySelector('#progress').rows[1].textContent;
+const correctProgress=progress.includes('1/10')&&progress.includes('2/10')&&progress.includes('Phụ trách: 9; phản biện: 3');
+const changed=+peer[0].dataset.item,ev=document.querySelector(`[data-ev="${changed}"]`);ev.value+=' EDIT';ev.dispatchEvent(new Event('input'));
+const editedReturns=visible().length===9&&!items[changed].checked&&!items[changed].peer_checked;
+document.querySelector('#draft').click();const fullDraft=window.saved?.data.length===40&&new Set(window.saved.data.map(e=>e.ep)).size===40;
+window.saved=null;document.querySelector('#export').click();const wholeSampleGate=!!window.lastAlert&&window.saved===null;
+choose('role','');pending.checked=false;pending.dispatchEvent(new Event('change'));
+const restored40=visible().length===40;
+document.body.setAttribute('data-filter-test',JSON.stringify({start40,owner10,remainingOwn9,peer10,remainingPeer8,correctProgress,editedReturns,fullDraft,wholeSampleGate,restored40}));
+</script>'''
+        page=offline.review_html(items,'SYNTHETIC_ONLY').replace('</html>',audit_script+'</html>')
+        with tempfile.TemporaryDirectory(prefix='day28_synthetic_filters_') as tmp:
+            path=Path(tmp)/'review.html';path.write_text(page,encoding='utf-8')
+            result=subprocess.run([str(browser),'--headless','--disable-gpu','--disable-background-networking',
+                '--no-first-run',f'--user-data-dir={Path(tmp)/"profile"}','--dump-dom',path.as_uri()],
+                text=True,encoding='utf-8',capture_output=True,timeout=40)
+            import html
+            match=re.search(r'data-filter-test="(.*?)"',result.stdout)
+            self.assertIsNotNone(match,'Synthetic browser filter test did not complete')
+            checks=json.loads(html.unescape(match[1]))
+            self.assertTrue(all(checks.values()),checks)
+
     def test_triage_only_cli_does_not_load_pack_or_read_fixes(self):
         with tempfile.TemporaryDirectory(prefix='day28_synthetic_') as tmp:
             root=Path(tmp)

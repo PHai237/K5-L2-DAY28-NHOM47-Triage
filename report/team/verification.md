@@ -7,9 +7,9 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | Phép kiểm | Kết quả | Giới hạn |
 | --- | --- | --- |
 | `python tests/test_run_t3.py -q` bằng `.venv` | 24/24 đạt | Dữ liệu giả lập; không xác nhận pack thật |
-| `python tests/test_offline_day28.py -q` bằng `.venv` | 27/27 đạt | Giả lập; có thêm kiểm nhập draft và đặt lại xác nhận người kiểm/phản biện |
+| `python tests/test_offline_day28.py -q` bằng `.venv` | 28/28 đạt | Giả lập; kiểm nhập draft, đặt lại xác nhận và bộ lọc/tiến độ của cả vai phụ trách lẫn phản biện |
 | JavaScript bàn kiểm, Node `--check` | Đạt trong bộ test offline | Kiểm cú pháp mã sinh, không phải mọi hành vi trình duyệt |
-| Trình duyệt Chrome trên 40 mục giả lập | Đạt trong bộ test offline | Chặn thiếu xác nhận; xuất đúng schema; sửa nội dung làm mất xác nhận cũ |
+| Trình duyệt Chrome trên 40 mục giả lập | Đạt trong bộ test offline | Chặn thiếu xác nhận; xuất đúng schema; sửa nội dung làm mất xác nhận cũ. Đảo thứ tự ưu tiên vẫn lọc đúng 10 mục/vai; mục sửa trở lại danh sách chưa xong; lưu nháp giữ cả 40 và xuất vẫn kiểm toàn mẫu |
 | Parity checker fixes với `fixErrors/checkFixRows` giao diện gốc | Đạt trên chuỗi giả lập merge/split/yaw/ID không còn tồn tại | Không chứng minh mọi trường hợp hoặc chất lượng sửa nhãn; tham số thừa/va chạm ID được kiểm nghiêm hơn UI |
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
@@ -19,7 +19,7 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
 
-Tổng cộng **51/51 bài kiểm thử giả lập đạt**. Không chạy toàn bộ `tests/test_evalkit.py` hoặc lệnh T2/T3 thật; chỉ chạy các phép đối chiếu cần cho T4/bonus trong phạm vi mới. Cảnh báo Git LF→CRLF ở Markdown là chuẩn hóa xuống dòng. `local/` và các bản xuất chi tiết đều ignored, không stage/push. Tệp mẫu gốc đã đọc trong phạm vi được phép, SHA-256 không đổi; nhãn nguồn giữ nguyên.
+Tổng cộng **52/52 bài kiểm thử giả lập đạt**. Lượt bổ sung bộ lọc đã chạy lại 28 kiểm offline, 24 kiểm T3 giả lập và audit số tổng hợp; không chạy T2/T3 trên dữ liệu thật. Không chạy toàn bộ `tests/test_evalkit.py`; chỉ chạy các phép đối chiếu cần cho T4/bonus trong phạm vi mới. Cảnh báo Git LF→CRLF ở Markdown là chuẩn hóa xuống dòng. `local/` và các bản xuất chi tiết đều ignored, không stage/push. Tệp mẫu gốc đã đọc trong phạm vi được phép, SHA-256 không đổi; nhãn nguồn giữ nguyên.
 
 ## Kiểm trên số liệu thật trong phạm vi mới
 

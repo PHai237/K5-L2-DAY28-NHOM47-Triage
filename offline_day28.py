@@ -1,4 +1,4 @@
-"""Offline Day28 helpers. No data access on import; never run real-data commands in AI.
+"""Offline Day28 numerical helpers. No data access on import or LiDAR image reads.
 
 prepare reads the EXISTING sample without selecting a new sample. check reads
 human exports and emits aggregate counts only. Neither command modifies inputs.
@@ -283,19 +283,25 @@ def review_html(items, sample_hash):
     return """<!doctype html><html lang="vi"><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 — bàn kiểm chứng offline</title><style>
-body{font:16px system-ui;max-width:1150px;margin:32px auto;background:#f5f7fa;color:#172b40}article{background:white;padding:20px;margin:18px 0;border:1px solid #ccd6e0;border-radius:10px}textarea{width:98%;min-height:95px}label,button,select{margin:8px;padding:6px}pre{white-space:pre-wrap}button{cursor:pointer}small{color:#43566a}.warn{color:#92400e}
+body{font:16px system-ui;max-width:1150px;margin:32px auto;background:#f5f7fa;color:#172b40}article{background:white;padding:20px;margin:18px 0;border:1px solid #ccd6e0;border-radius:10px}textarea{width:98%;min-height:95px}label,button,select{margin:8px;padding:6px}pre{white-space:pre-wrap}button{cursor:pointer}small{color:#43566a}.warn{color:#92400e}table{border-collapse:collapse;width:100%;background:white}th,td{border:1px solid #ccd6e0;padding:8px;text-align:left}[hidden]{display:none!important}summary{cursor:pointer}#filters{margin:20px 0;padding:12px;border:1px solid #ccd6e0}
 </style><h1>NHOM47 · Kiểm chứng T4 tại máy nhóm</h1>
-<p>Dữ liệu nội bộ: không tải trang này hoặc nội dung từng episode vào AI/Git. Mẫu gốc không thay đổi.
+<p>Dữ liệu nội bộ: không tải trang này hoặc nội dung từng episode lên repo công khai. Chỉ dùng AI trong phạm vi coach cho phép; không đưa ảnh LiDAR vào AI. Mẫu gốc không thay đổi.
 Không tự lưu trình duyệt: tải bản nháp thường xuyên và nhập lại khi tiếp tục.</p>
 <p>SHA-256 mẫu gốc: HASH</p><p>DRAFT_STATUS Thứ tự ưu tiên chỉ để kiểm trước, không gợi ý đáp án.
 MDL/LBL/SNS/PRC phải được phân biệt bằng số đo của từng episode. Dùng thẻ 3/4 của error_triage.html để xem trực tiếp; không bấm lấy mẫu mới.</p>
 <button id="draft">Tải bản nháp nội bộ</button><input id="import" type="file" accept=".json">
-<button id="export">Xuất triage.json sau kiểm chứng</button><span id="status"></span><div id="list"></div>
+<button id="export">Xuất triage.json sau kiểm chứng</button><p id="status" aria-live="polite"></p>
+<table><caption>Tiến độ do thành viên tự xác nhận, chưa phải điểm độ đúng của coach</caption><thead><tr><th>Vai</th><th>Phụ trách (cần 10)</th><th>Phản biện (cần ≥5)</th><th>Còn thiếu</th></tr></thead><tbody id="progress"></tbody></table>
+<div id="filters"><label>Vai <select id="role"><option value="">Tất cả</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select></label>
+<label>Phần việc <select id="work"><option value="owner">Phụ trách</option><option value="peer">Phản biện</option></select></label>
+<label><input id="pending" type="checkbox">Chỉ mục chưa kiểm xong phần việc này</label><span id="visible" aria-live="polite"></span>
+<p>Lọc chỉ đổi mục đang xem. Bản nháp luôn giữ đủ 40 mục; xuất triage vẫn kiểm toàn bộ mẫu. Khi đổi máy, tải và chuyển bản nháp qua kênh nội bộ của nhóm. Dùng một bản nhóm, lần lượt bàn giao để tránh ghi đè kết quả nhau.</p></div><div id="list"></div>
 <script>const items=DATA;const escape=s=>String(s??'N/A').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function draw(){document.querySelector('#list').innerHTML=items.map((e,i)=>`<article><h2>${escape(e.ep)} · ${e.owner} · phản biện ${e.peer}</h2>
+function draw(){document.querySelector('#list').innerHTML=items.map((e,i)=>`<article data-item="${i}"><h2>Mục ${e.position+1}/40 · ${escape(e.ep)} · ${e.owner} · phản biện ${e.peer}</h2>
 <p class="warn">${escape(e.review_reasons.join('; ')||'Kiểm đầy đủ bốn giả thuyết')}</p>
+<details><summary>Số đo và các phép kiểm phân biệt bốn giả thuyết</summary>
 <pre>${escape(JSON.stringify(Object.fromEntries(Object.entries(e).filter(([k])=>!['questions','evidence','root_cause'].includes(k))),null,2))}</pre>
-${Object.entries(e.questions).map(([c,q])=>`<p><b>${c}</b>: ${escape(q)}</p>`).join('')}
+${Object.entries(e.questions).map(([c,q])=>`<p><b>${c}</b>: ${escape(q)}</p>`).join('')}</details>
 <label>Mã do người kiểm chọn <select data-code="${i}"><option value="">Chưa chọn</option>${['MDL','LBL','SNS','PRC'].map(c=>`<option ${e.root_cause===c?'selected':''}>${c}</option>`).join('')}</select></label>
 <p>Nếu chọn mã tạm: ghi giả thuyết còn lại và phép đo phân biệt. Số phải là số đã đối chiếu, không chỉ sao chép ID.</p>
 <textarea data-ev="${i}" placeholder="Bằng chứng đã kiểm có số; giả thuyết còn lại; phép đo phân biệt">${escape(e.evidence)}</textarea>
@@ -306,8 +312,12 @@ document.querySelectorAll('[data-code]').forEach(x=>x.onchange=()=>{items[+x.dat
 document.querySelectorAll('[data-ev]').forEach(x=>x.oninput=()=>{items[+x.dataset.ev].evidence=x.value;resetCheck(+x.dataset.ev);status()});
 document.querySelectorAll('[data-ok]').forEach(x=>x.onchange=()=>{items[+x.dataset.ok].checked=x.checked;status()});
 document.querySelectorAll('[data-peer]').forEach(x=>x.onchange=()=>{items[+x.dataset.peer].peer_checked=x.checked;status()});status()}
-function valid(e){return ['MDL','LBL','SNS','PRC'].includes(e.root_cause)&&/[0-9]/.test(e.evidence)&&e.checked}
-function status(){document.querySelector('#status').textContent=`Đã kiểm có số: ${items.filter(valid).length}/40; phản biện: ${items.filter(e=>e.peer_checked).length}/40`}
+function valid(e){return ['MDL','LBL','SNS','PRC'].includes(e.root_cause)&&/[0-9]/.test(e.evidence)&&e.checked===true}
+function applyFilters(){const role=document.querySelector('#role').value,work=document.querySelector('#work').value,pending=document.querySelector('#pending').checked;let visible=0;
+document.querySelectorAll('[data-item]').forEach(card=>{const e=items[+card.dataset.item],done=work==='owner'?valid(e):(valid(e)&&e.peer_checked===true);card.hidden=!!((role&&e[work]!==role)||(pending&&done));if(!card.hidden)visible++});document.querySelector('#visible').textContent=`Đang xem ${visible}/40 mục`}
+function status(){const peerDone=e=>valid(e)&&e.peer_checked===true;document.querySelector('#status').textContent=`Đã kiểm có số: ${items.filter(valid).length}/40; phản biện trên mục đã kiểm: ${items.filter(peerDone).length}/40`;
+document.querySelector('#progress').innerHTML=['P1','P2','P3','P4'].map(p=>{const own=items.filter(e=>e.owner===p),peer=items.filter(e=>e.peer===p),a=own.filter(valid).length,b=peer.filter(peerDone).length;return `<tr><th>${p}</th><td>${a}/${own.length}</td><td>${b}/${peer.length}</td><td>Phụ trách: ${Math.max(0,10-a)}; phản biện: ${Math.max(0,5-b)}</td></tr>`}).join('');applyFilters()}
+for(const id of ['role','work','pending'])document.querySelector('#'+id).onchange=applyFilters;
 function download(name,obj){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 document.querySelector('#draft').onclick=()=>download('review_draft_INTERNAL.json',items.map(e=>({ep:e.ep,root_cause:e.root_cause,evidence:e.evidence,checked:!!e.checked,peer_checked:!!e.peer_checked})));
 document.querySelector('#import').onchange=async ev=>{try{const incoming=JSON.parse(await ev.target.files[0].text());if(!Array.isArray(incoming)||new Set(incoming.map(e=>e.ep)).size!==incoming.length)throw Error();const byId=new Map(items.map(e=>[e.ep,e]));if(incoming.some(e=>!byId.has(e.ep)||typeof e.evidence!=='string'||!['','MDL','LBL','SNS','PRC'].includes(e.root_cause)))throw Error();if(items.some(e=>e.evidence||e.root_cause)&&!confirm('Nhập bản nháp sẽ thay các trường trùng. Đã tải bản hiện tại?'))return;for(const e of incoming){const dest=byId.get(e.ep);Object.assign(dest,{root_cause:e.root_cause,evidence:e.evidence,checked:e.checked===true,peer_checked:e.peer_checked===true})}draw()}catch(e){alert('Bản nhập không hợp lệ; giữ nguyên dữ liệu.')}};
