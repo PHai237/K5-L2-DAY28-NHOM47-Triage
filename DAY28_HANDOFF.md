@@ -7,7 +7,7 @@ Người dùng đã đồng ý phân công và cho phép commit/push bản tiế
 ## Nhóm chỉ cần làm tiếp các bước này
 
 1. Bản nhóm hiện tại ở `local/review_draft_INTERNAL.json`; đã lưu 10 quan sát thực tế P1 do Hải cung cấp, không cần dán/tích lại. Mở `local/day28_review_P1_saved.html` để kiểm bản P1, hoặc `local/day28_review.html`, chọn vai P2–P4 và phần **Phụ trách** để làm tiếp. Ba vai còn lại kiểm 10 mục bằng dữ liệu trực tiếp trên máy nhóm; sửa mã/evidence khi cần rồi tự đánh dấu xác nhận. Có thể bật **Chỉ mục chưa kiểm xong**; mở phần số đo khi đối chiếu. Không cần chạy lại T2/T3 hoặc tạo mẫu.
-2. Chọn phần **Phản biện** của vai mình và kiểm ít nhất 5 mục được giao. Bảng tiến độ hiện phần còn thiếu của cả 4 vai. Bộ lọc chỉ đổi mục đang xem; bản nháp và kiểm xuất vẫn dùng toàn bộ 40 mục. Dùng một bản nhóm và bàn giao lần lượt, tải bản nháp sau mỗi lượt để tránh mất hoặc ghi đè phần người khác.
+2. Hạ và Hùng đã cùng đối chiếu 10 mục P1 trên lớp, thống nhất theo xác nhận của Hải; đã ghi nhận, không yêu cầu làm lại. P1/P2 chọn phần **Phản biện** của vai mình và kiểm ít nhất 5 mục người khác nếu chưa thực hiện. Bảng tiến độ hiện phần còn thiếu của cả 4 vai. Bộ lọc chỉ đổi mục đang xem; bản nháp và kiểm xuất vẫn dùng toàn bộ 40 mục. Dùng một bản nhóm và bàn giao lần lượt, tải bản nháp sau mỗi lượt để tránh mất hoặc ghi đè phần người khác.
 3. P3 cùng người phản biện kiểm trực tiếp 2 ứng viên trong `local/fixes_candidates.csv`, quyết định giữ hay loại từng ứng viên; chỉ đưa sửa đã có căn cứ vào `ket-qua/fixes.csv`. Chưa xác nhận thì giữ nguyên nhãn, không tích hoặc ghi thay là đã kiểm.
 4. Mỗi người đọc/sửa phần cá nhân và exit ticket của mình; nhóm trình bày/chất vấn. Coach xác nhận nơi nộp hồ sơ chi tiết, thang điểm sửa và quyền đọc; từng người nộp LMS bằng tài khoản của mình. Sau khi có kết quả thật, cập nhật tổng hợp và chốt hai tag theo hướng dẫn dưới.
 
@@ -73,7 +73,7 @@ Trước `nop-d28`: bổ sung thống kê MDL/LBL/SNS/PRC đã kiểm (chỉ t�
 Start-Process .\local\day28_review.html
 ```
 
-Nếu tab cũ còn mở từ trước hợp nhất, mở tệp mới `local/day28_review_P1_saved.html` để tránh nhầm với nội dung chưa lưu trong tab cũ. Bản hiện tại và lịch sử hợp nhất được mô tả tại [tiến độ kiểm T4](report/team/review_progress.md). Gói mới là `local/NHOM47_DAY28_P1_SAVED_INTERNAL.zip`; các ZIP nháp cũ là ảnh chụp tiến độ trước khi nhận đủ quan sát P1.
+Nếu tab cũ còn mở từ trước hợp nhất, mở tệp mới `local/day28_review_P1_saved.html` để tránh nhầm với nội dung chưa lưu trong tab cũ. Bản hiện tại và lịch sử hợp nhất được mô tả tại [tiến độ kiểm T4](report/team/review_progress.md). Gói mới là `local/NHOM47_DAY28_P1_PEER_RECORDED_INTERNAL.zip`; các ZIP nháp cũ là ảnh chụp tiến độ trước khi nhận đủ quan sát P1.
 
 Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy prototype bonus nếu muốn:
 
@@ -86,3 +86,5 @@ Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy
 `check` đã chạy trên triage 40 mục và fixes 0 thao tác, đạt kiểm kỹ thuật. Sau khi nhóm sửa/xác nhận, chạy lại để kiểm bản cuối. Chỉ chia sẻ số tổng hợp được coach cho phép, không đẩy bàn kiểm/track thật lên repo công khai. Phạm vi AI hiện cho số chi tiết theo xác nhận người dùng, vẫn không có ảnh LiDAR. Push mã/tổng hợp được phép; tag nộp chờ phản biện T4, căn cứ T5 và nơi nộp chi tiết.
 
 Gói cục bộ `local/NHOM47_Day28_numeric_DRAFT_INTERNAL.zip` đã được chuẩn bị để nhóm kiểm nội bộ: mẫu gốc, triage 40 mã tạm, fixes 0 thao tác, 2 ứng viên đánh dấu NOT_APPROVED, nhật ký xác nhận còn trống và README. ZIP không có CSV nhãn nguồn/điểm/ảnh, không phải hồ sơ nộp cuối và không được push công khai. Đã kiểm 6 mục ZIP khớp đúng các tệp cục bộ.
+
+Cập nhật kiểm chéo: Hạ và Hùng mỗi người đã thảo luận/đối chiếu đủ 10 mục P1, đồng ý và không bổ sung theo xác nhận của Hải. Giao diện một người phản biện chính chỉ đếm Hùng cho các mục P1; 10 lượt bổ sung của Hạ đã được lưu riêng và được ghi nhận theo yêu cầu bài, cần đối chiếu biên bản này khi kiểm xuất cuối. Không suy việc này thành Hải đã phản biện mục của Dương hoặc ba vai đã xong phần phụ trách.

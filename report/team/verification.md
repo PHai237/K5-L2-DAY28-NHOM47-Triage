@@ -14,7 +14,7 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
 | `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF hiện tại 6 trang, 162350 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
+| `build_present.py --pdf` | PDF hiện tại 6 trang, 162472 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
 | Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; lượt hiện tại đo vị trí nội dung cả 6 slide trong Chrome | Kiểm bố cục chỉ dùng HTML tổng hợp; không mở LiDAR |
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
@@ -34,7 +34,7 @@ Tổng cộng **52/52 bài kiểm thử giả lập đạt**. Lượt bổ sung 
 | SHA-256 nguồn số và mẫu | 25 tệp CSV/ego giữ nguyên; mẫu cố định giữ nguyên | Chỉ băm tệp số được phép, không đọc/băm ảnh hoặc điểm BEV |
 | Gói nháp nội bộ | ZIP 6 mục, 8327 byte; `testzip` đạt và nội dung khớp byte với tệp cục bộ | Có ID nội bộ, không push; fixes ứng viên tách khỏi fixes 0 thao tác; không phải hồ sơ cuối |
 
-Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC. Ở mốc phân tích số ban đầu chưa có xác nhận con người; hiện đã lưu 10 quan sát P1 do Hải trực tiếp cung cấp, phản biện chéo vẫn 0. Xem [tiến độ hiện tại](review_progress.md).
+Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC. Ở mốc phân tích số ban đầu chưa có xác nhận con người; hiện đã lưu 10 quan sát P1 do Hải trực tiếp cung cấp, ở mốc lưu đó phản biện chéo bằng 0; cập nhật sau đó đã ghi nhận Hạ/Hùng cùng đối chiếu 10 mục P1 theo xác nhận của Hải. Xem [tiến độ hiện tại](review_progress.md).
 
 ## Bổ sung bốn prompt và thực hiện phần kỹ thuật theo vai
 
@@ -82,8 +82,14 @@ P2 cùng nhóm rà lại 40 mã tạm, phản biện ít nhất 5 mục/người
 
 Các lệnh tiếp theo nằm trong [DAY28_HANDOFF.md](../../DAY28_HANDOFF.md); không yêu cầu chạy lại các bước đã hoàn thành.
 
-## Hợp nhất quan sát P1 thực tế
+## Mốc hợp nhất quan sát P1 trước khi nhận xác nhận kiểm chéo
 
 Đã đối chiếu lại 40/40 episode bằng API chính thức: 262 dòng ngữ cảnh GT và 330 cặp dự đoán khớp đều phù hợp hồ sơ; 25 tệp số nguồn không đổi trước/sau. Đây là kiểm số, không phải phản biện con người. Đã hợp nhất 10 quan sát Hải cung cấp với bản nháp đã tải, giữ nguyên 30 mục còn lại, mẫu và fixes; sao lưu bản trước hợp nhất. Bản nháp có 40 mục, 10 trạng thái P1 và 0 phản biện, các mã nguyên nhân vẫn tạm. AI không mở LiDAR. Hồ sơ chi tiết và nguồn ghi nhận ở local/, không push.
 
 Sau hợp nhất đã chạy lại checker: T4 40/40 hợp lệ, T5 0/0; không coi đây là xác nhận chất lượng. Chrome mở bản kiểm đã lưu và xác nhận P1=10/10, ba vai còn lại=0 hồ sơ đã nhận, phản biện=0; bản nháp vẫn đủ 40. Dựng lại PDF 6 trang/162350 byte/không ảnh raster, đo bố cục cả sáu trang trong Chrome không chạm footer. Gói bàn giao mới có 23 entry/66195 byte, kiểm CRC và nội dung từng entry khớp byte nguồn; không chứa student_pack, ảnh hoặc tệp điểm, không push. Các ZIP cũ được giữ nguyên. Thay đổi lượt này là nội dung và tài liệu; không chạy lại bộ 52 kiểm thử công cụ vì không đổi logic công cụ.
+
+## Ghi nhận thảo luận trên lớp
+
+Hải xác nhận Hạ và Hùng cùng thảo luận cả10 mục P1, thống nhất và không có ý kiến bổ sung. Đã ghi nguồn là xác nhận của Hải, lưu20 lượt người–mục trên10 episode duy nhất; không bịa trích dẫn, thời lượng hoặc kết luận nguyên nhân cuối. Giao diện người phản biện chính ghi Hùng10 mục;10 lượt bổ sung của Hạ được giữ trong biên bản riêng và tiến độ tổng hợp, vẫn đáp ứng mức tối thiểu5 mục người khác theo yêu cầu bài. Không yêu cầu lặp lại lượt thực tế để khớp vòng phân công dự kiến; cần đối chiếu biên bản này khi kiểm xuất cuối. Chưa nhận xác nhận Hải phản biện mục của Dương hoặc phần phụ trách P2/P3/P4.
+
+Chrome xác nhận bản nháp vẫn40 mục,10 phụ trách P1,10 cờ phản biện chính P4;30 mục khác và mọi mã/evidence giữ nguyên. Bố cục6 slide vẫn không chạm footer. PDF mới6 trang/162472 byte/không raster. Gói mới24 entry/67954 byte, CRC và từng entry khớp; gói trước giữ nguyên. Không đổi logic công cụ hoặc chạy lại T2/T3; nguồn số và mẫu không đổi, không xem LiDAR.
