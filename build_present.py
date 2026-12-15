@@ -61,7 +61,7 @@ def build_html(summary, numeric_review=None):
         'Mẫu ưu tiên loại lỗi; không nhân tỷ lệ nguyên nhân trong 40 episode với 245 TP giảm.'))
     bodies.append(slide(5,'QUYẾT ĐỊNH & ĐIỀU KIỆN','HOLD <span class="subtle">· đề nghị kỹ thuật</span>',
         '''<div class="columns"><div><p class="lead">Giữ nhãn hiện tại.<br>Ưu tiên xác nhận class 5 và cụm lỗi theo thời gian.</p>
-<table><tr><th>Vai</th><th>Việc cần xác nhận</th></tr><tr><td>P1 · Hải</td><td>Đối chiếu cùng GT và số tổng hợp</td></tr><tr><td>P2 · Dương</td><td>40/40 triage, bằng chứng số, phản biện</td></tr><tr><td>P3 · Hạ</td><td>LiDAR cho từng sửa; ≤30 thao tác; thứ tự/ID</td></tr><tr><td>P4 · Hùng</td><td>Hồ sơ, đóng góp cá nhân và điều kiện quyết định</td></tr></table></div>
+<table><tr><th>Vai</th><th>Việc cần xác nhận</th></tr><tr><td>P1 · Hải</td><td>Đối chiếu cùng GT và số tổng hợp</td></tr><tr><td>P2 · Dương</td><td>40/40 triage, bằng chứng số, phản biện</td></tr><tr><td>P3 · Hạ</td><td>LiDAR cho từng sửa; ≤30 thao tác; thứ tự/ID</td></tr><tr><td>P4 · Hùng</td><td>Đã kiểm 10/10 phụ trách và 10/10 phản biện; còn hồ sơ cá nhân/trình bày</td></tr></table></div>
 <aside><h2>Trước khi đổi quyết định</h2><p>Nguyên nhân và biện pháp được kiểm trực tiếp; tiêu chí chấp nhận do nhóm/coach chốt.</p>
 <p>Coach chấm sửa nhãn một lần; checker PASS không thay chất lượng.</p><hr><p>Đã cho phép push <b>mã và số tổng hợp</b>; tag nộp chờ đủ hồ sơ T4/T5.</p><p>Chưa xác nhận trình bày, exit ticket hoặc LMS.</p></aside></div>''',
         'Nguồn: decision.md, group_report.md. Vai phân công không phải đóng góp đã được xác nhận.'))
