@@ -1,6 +1,6 @@
 # Báo cáo gửi đội mô hình — Nhóm NHOM47
 
-Cập nhật sau góp ý Hùng: giữ 10 quan sát P1, đã biên tập bằng chứng 6 mục; hiện 9/10 xác nhận phụ trách và 1 mục chưa chắc mở lại. Dương đọc lại/hợp nhất theo chủ mục; chưa duyệt thay người phản biện hoặc nhập các bản khác vào bản Hải.
+Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, giữ P2/P3 mỗi vai 10/10. Hải đã trực tiếp kiểm 5 mục P2 và cung cấp quan sát; đã lưu 5 lượt phản biện, trong đó 2 mục còn chưa chắc. Bản trả đủ 40 mục, chỉ thêm 5 cờ phản biện; P1 phụ trách vẫn 9/10, 1 mục mở lại. Dương tiếp tục hợp nhất và đọc nhận xét riêng, chưa chốt nguyên nhân hoặc hồ sơ cuối.
 Trạng thái bản Hải trước hợp nhất: các số 40 mã tạm dưới đây thuộc bản Hải. Dương giữ việc gộp theo chủ mục; chưa nhập các bản T4 riêng và chưa chốt thống kê nguyên nhân của bản nhóm cuối.
 ## Kết luận ngắn (2 câu)
 
@@ -19,7 +19,7 @@ T3 offline đã được người dùng chạy và báo PASS; năm nhóm lát đ
 | SNS tạm | 13 | 40 mục được phân tích số |
 | PRC tạm | 2 | 40 mục được phân tích số |
 
-Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp, nhưng mọi mã đều tạm, đã nhận xác nhận từ Hải về việc Hạ/Dương mỗi người đối chiếu 5 mục P1 và thống nhất, chưa có chấm độ đúng. Bản P4 trên repo ghi Hùng tự xác nhận 10/10 phụ trách và 10/10 phản biện; giữ riêng nguồn này, chưa suy ra phạm vi 10 mục phản biện trong khi Hải từng báo 5 mục P2. Dương đang hợp nhất các bản, chưa nhập chúng vào bản Hải. Phần phản biện của Hải chưa được xác nhận. Đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp; đây không phải kiểm trực tiếp thay thành viên. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
+Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp, nhưng mọi mã đều tạm, đã nhận xác nhận từ Hải về việc Hạ/Dương mỗi người đối chiếu 5 mục P1 và thống nhất, chưa có chấm độ đúng. Bản P4 trên repo ghi Hùng tự xác nhận 10/10 phụ trách và 10/10 phản biện; giữ riêng nguồn này, chưa suy ra phạm vi 10 mục phản biện trong khi Hải từng báo 5 mục P2. Đã nhập đúng bản nhóm Dương gửi; chỉ thêm 5 lượt P1 kiểm P2, không tự gộp nhánh khác. Hải đã cung cấp quan sát trực tiếp và hoàn thành 5 lượt phản biện P2; 2 mục còn chưa chắc về nguyên nhân, không coi đã kiểm là đã đồng ý kết luận. Đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp; đây không phải kiểm trực tiếp thay thành viên. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
 
 ## Căn cứ sửa nhãn
 

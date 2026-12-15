@@ -118,3 +118,13 @@ Chrome xác nhận bản Hải40 mục, P1 phụ trách10/10,0 cờ phản biệ
 Đã kiểm so với bản sao trước sửa: bản nháp đủ40 ID, đúng6 dòng đổi,34 dòng khác và40 mã nguyên nhân giữ nguyên; chỉ1 cờ phụ trách mở lại, hiện P1=9/10. SHA-256 bản bàn giao khớp biên nhận và đúng byte bản Hải; mẫu cố định không đổi. Checker triage40/40 đạt schema/evidence, chưa xác nhận nguyên nhân hoặc đủ điều kiện nộp. Bản10/10 trước được sao lưu và thay bằng bản sau góp ý. Dương giữ hợp nhất theo chủ mục; không nhập các bản T4 riêng.
 
 Chrome xác nhận40 mục, P1=9/10,0 cờ phản biện sau sửa; mục mở lại có trạng thái chưa chắc và chưa tích. Bố cục6 slide không chạm footer. PDF6 trang/163114 byte/không raster. Chỉ sửa nội dung, không đổi logic công cụ; không chạy lại52 kiểm thử giả lập, không setup hoặc chạy lại T2/T3, không xem LiDAR và không sửa nhãn nguồn.
+
+## Nhận bản nhóm và ghi5 lượt P1 kiểm P2 — 16/12/2026
+
+Đã kiểm bản nhóm Dương gửi đúng40 ID mẫu,29 cờ phụ trách,14 cờ phản biện, P2/P3 mỗi vai10/10;6 bằng chứng Hải sửa được giữ đúng text và mục mở lại vẫn chưa tích. Sao lưu bản trước nhập và giữ nguồn Downloads nguyên byte.
+
+Hải trực tiếp mô tả5 mục P2; đã ghi nguồn quan sát và biên tập nhận xét riêng.2 mục còn chưa chắc, không khẳng định đồng ý mọi kết luận của P2. Không tự coi điểm ở mức khung là support trong hộp hoặc vị trí hộp giữ nguyên là không đổi ID. Đã lưu5 cờ phản biện theo nghĩa đã xem; JSON chính thức không chứa trường nhận xét nên có tệp Markdown bắt buộc gửi kèm để giữ các giới hạn này.
+
+Đối chiếu bản trả với nguồn:40 ID giữ nguyên, chỉ5 peer_checked false→true;40 root_cause/evidence/checked không đổi, mọi14 cờ phản biện cũ giữ nguyên. Tổng29 cờ phụ trách/19 phản biện, P1 phụ trách9/10 và kiểm chéo5 mục, P2/P3 phụ trách10/10. SHA-256 nguồn/đầu ra/nhận xét khớp biên nhận; nguồn không đổi. Chrome kiểm bộ lọc P1/phản biện, tiến độ5,2 trạng thái chưa chắc, xuất vẫn đủ40 dòng khớp nội dung hiện tại. Không sửa logic công cụ, không chạy lại52 kiểm thử giả lập hoặc T2/T3, không xem LiDAR. Các đầu ra chi tiết chỉ ở local/ và Downloads, không push.
+
+Lượt này chỉ cập nhật hồ sơ tiến độ/cá nhân/điều phối; PDF vẫn là mốc trước, không dựng lại vì chưa có kết quả T4/T5 cuối. Không chấm điểm, tạo tag hoặc suy các nhánh đã hợp nhất hoàn toàn.

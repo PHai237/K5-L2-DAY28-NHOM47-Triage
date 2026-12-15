@@ -1,6 +1,6 @@
 # Quyết định — Nhóm NHOM47
 
-Cập nhật sau góp ý Hùng: giữ 10 quan sát P1, đã biên tập bằng chứng 6 mục; hiện 9/10 xác nhận phụ trách và 1 mục chưa chắc mở lại. Dương đọc lại/hợp nhất theo chủ mục; chưa duyệt thay người phản biện hoặc nhập các bản khác vào bản Hải.
+Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, giữ P2/P3 mỗi vai 10/10. Hải đã trực tiếp kiểm 5 mục P2 và cung cấp quan sát; đã lưu 5 lượt phản biện, trong đó 2 mục còn chưa chắc. Bản trả đủ 40 mục, chỉ thêm 5 cờ phản biện; P1 phụ trách vẫn 9/10, 1 mục mở lại. Dương tiếp tục hợp nhất và đọc nhận xét riêng, chưa chốt nguyên nhân hoặc hồ sơ cuối.
 Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nêu phép đo cần làm; Rework = lỗi đã xác nhận, nêu phần phải làm lại và ai làm.
 
 | Đối tượng (bản mô hình / sequence) | Quyết định | Lý do (kèm số liệu) | Điều kiện / việc cần làm |
@@ -14,4 +14,4 @@ Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nê
 
 Điều kiện còn thiếu: 40/40 triage có bằng chứng số và phép đo phân biệt khi mã tạm; phản biện ≥5 episode/người; căn cứ LiDAR cho mọi sửa; kiểm offline không lỗi; điểm chất lượng nhãn do coach; đóng góp cá nhân và hồ sơ cuối được người thực hiện xác nhận; phương án nộp chi tiết được coach duyệt. Không coi đồng ý push hoặc checker PASS là xác nhận các hoạt động kiểm chứng đã diễn ra.
 
-Cập nhật sau phân tích số: `triage.json` đã có đủ 40 mục/evidence số, checker đạt; mọi mã vẫn tạm, AI không xem LiDAR. Đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp; đã nhận xác nhận Hạ và Dương mỗi người đối chiếu 5 mục P1 trên lớp và thống nhất. Còn phần phản biện P1 và hồ sơ phụ trách của ba vai còn lại. Xem [tiến độ hiện tại](../report/team/review_progress.md). `fixes.csv` có 0 thao tác, 2 ứng viên nội bộ chờ đối chiếu trực tiếp; nhãn nguồn giữ nguyên. Track Health đã chạy thật trên bảng số (347/1763 track có cờ), chưa có precision/tiết kiệm thời gian người kiểm hoặc demo lớp. Xem [tổng hợp mới](../report/team/numeric_review.md).
+Cập nhật sau phân tích số: `triage.json` đã có đủ 40 mục/evidence số, checker đạt; mọi mã vẫn tạm, AI không xem LiDAR. Đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp; đã nhận xác nhận Hạ và Dương mỗi người đối chiếu 5 mục P1 trên lớp và thống nhất. P1 đã phản biện đủ 5 mục P2; bản nhóm đã nhập giữ P2/P3 mỗi vai 10/10, còn đối chiếu nhánh P4 và hồ sơ cuối. Xem [tiến độ hiện tại](../report/team/review_progress.md). `fixes.csv` có 0 thao tác, 2 ứng viên nội bộ chờ đối chiếu trực tiếp; nhãn nguồn giữ nguyên. Track Health đã chạy thật trên bảng số (347/1763 track có cờ), chưa có precision/tiết kiệm thời gian người kiểm hoặc demo lớp. Xem [tổng hợp mới](../report/team/numeric_review.md).

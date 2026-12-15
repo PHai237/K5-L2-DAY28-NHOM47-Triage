@@ -1,11 +1,11 @@
 # Đối chiếu rubric và sản phẩm — NHOM47
 
-Cập nhật sau góp ý Hùng: giữ 10 quan sát P1, đã biên tập bằng chứng 6 mục; hiện 9/10 xác nhận phụ trách và 1 mục chưa chắc mở lại. Dương đọc lại/hợp nhất theo chủ mục; chưa duyệt thay người phản biện hoặc nhập các bản khác vào bản Hải.
+Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, giữ P2/P3 mỗi vai 10/10. Hải đã trực tiếp kiểm 5 mục P2 và cung cấp quan sát; đã lưu 5 lượt phản biện, trong đó 2 mục còn chưa chắc. Bản trả đủ 40 mục, chỉ thêm 5 cờ phản biện; P1 phụ trách vẫn 9/10, 1 mục mở lại. Dương tiếp tục hợp nhất và đọc nhận xét riêng, chưa chốt nguyên nhân hoặc hồ sơ cuối.
 | Tiêu chí | Sản phẩm / bằng chứng | Trạng thái thật |
 | --- | --- | --- |
 | Tái lập 12 điểm | `ket-qua/metrics_repro.md`: 6 cấu hình, 20 hàng sequence, pooling, tử/mẫu số, delta và độ nhạy | Đã kiểm số tổng hợp; không chạy lại T2 |
 | Cắt lát/thời gian 15 điểm | `ket-qua/slices.md`, `audit_aggregates.py` | Người dùng chạy T3 PASS; đã kiểm số tổng hợp, có nhận xét class/khoảng cách/gap/thời gian; chưa xác nhận nguyên nhân |
-| Nguyên nhân 30 điểm | `triage.json` nội bộ và `numeric_review.md` tổng hợp | Đã phân tích số 40/40 mục, MDL/LBL/SNS/PRC tạm=18/7/13/2; checker đạt; đã lưu 10 quan sát thực tế P1, đã ghi nhận Hạ/Dương mỗi người đối chiếu 5 mục P1 theo xác nhận của Hải; bản P4 báo 10/10 phụ trách và 10/10 phản biện, cần đối chiếu phạm vi; còn phản biện P1 và độ đúng coach |
+| Nguyên nhân 30 điểm | `triage.json` nội bộ và `numeric_review.md` tổng hợp | Đã phân tích số 40/40 mục, MDL/LBL/SNS/PRC tạm=18/7/13/2; checker đạt; đã lưu 10 quan sát thực tế P1, đã ghi nhận Hạ/Dương mỗi người đối chiếu 5 mục P1 theo xác nhận của Hải; bản P4 báo 10/10 phụ trách và 10/10 phản biện, cần đối chiếu phạm vi; P1 đã kiểm đủ 5 mục P2, 2 mục còn chưa chắc; độ đúng coach còn chờ |
 | Sửa nhãn 15 điểm | `fixes.csv` nội bộ, 2 ứng viên local/ | Đã rà số, chọn 0 thao tác; 2/2 ứng viên qua checker nhưng chưa đủ căn cứ vật/class/ID; nhãn gốc giữ nguyên, điểm coach chưa có |
 | Weighted recall 8 điểm | `report/team/group_report.md`, slices | 7231/8658→6762/8658, −5,4170 đpt; có lý do trọng số, so recall thường và IDSW riêng |
 | Báo cáo/quyết định 12 điểm | `group_report.md`, `decision.md` | Đã viết phần độc lập và đề nghị Hold; bảng nguyên nhân/căn cứ T5/điểm coach chờ bằng chứng, không dùng số 0 |

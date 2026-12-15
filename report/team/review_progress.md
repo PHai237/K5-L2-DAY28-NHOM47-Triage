@@ -1,29 +1,24 @@
-# Tiến độ T4 và bàn giao P1 — NHOM47
+# Tiến độ T4 và bàn giao sau phản biện P1 — NHOM47
 
-Cập nhật 16/12/2026 theo đính chính mới nhất của Hải: **Hạ và Dương mỗi người phản biện 5 mục P1, không phải 10.** Hai bạn thống nhất với nhận xét, không có ý kiến bổ sung. Chưa nhận danh sách 5 ID của từng người; chưa biết hai tập trùng nhau hay khác nhau, nên chưa khẳng định cả 10 mục đã có kiểm chéo. Thông tin cũ ghi mỗi người 10 mục đã được rút lại. Sau đó nhận góp ý của Hùng trên 6 mục P1: đã biên tập bằng chứng từ quan sát có thật, bổ sung xác nhận của Hải về đoạn frame còn thiếu và mở lại 1 mục chưa chắc. Việc Hạ/Dương trước đó không bổ sung không được hiểu thành Hùng đã đồng ý bản mới.
+Cập nhật16/12/2026. Hải đã trực tiếp xem và cung cấp quan sát cho5 mục P2; đã lưu5 lượt phản biện, đủ mức tối thiểu5 mục người khác. **Đã kiểm không đồng nghĩa đã đồng ý nguyên nhân:** có2 mục còn chưa chắc. Không biến việc hộp giữ vị trí thành bằng chứng không đổi ID, và không đồng nhất số điểm ở mức khung hiển thị với support trong hộp khi chưa rõ phạm vi.
 
-| Vai | Phần phụ trách đã lưu/được báo | Phản biện thực tế được báo |
+## Bản nhóm đã nhận và bản trả
+
+Đã nhập nguyên trạng `ban_nhom_moi_nhat_cho_Hai.json` Dương gửi, đối chiếu mẫu40 ID và sao lưu bản Hải trước nhập. Bản đầu vào có29 cờ phụ trách và14 cờ phản biện; các phần P2/P3 đều10/10. Bản trả `ban_nhom_sau_Hai_phan_bien.json` đủ40 dòng, **chỉ5 peer_checked trên mục P2 đổi false thành true**.40 mã,40 evidence,29 cờ phụ trách và14 cờ phản biện cũ giữ nguyên; tổng cờ phản biện hiện19. Đây là bản trả Dương, không phải hồ sơ nộp cuối.
+
+| Vai | Phụ trách trong bản nhóm đã nhận | Phản biện/giới hạn đã ghi nhận |
 | --- | --- | --- |
-| P1 · Phạm Hải | Giữ 10 quan sát; hiện 9/10 xác nhận, 1 mục mở lại | Chưa nhận xác nhận Hải kiểm ít nhất 5 mục của người khác |
-| P2 · Phạm Văn Dương | Được báo bản riêng P2 10/10, đang ở chỗ Hạ; chưa nhập vào bản Hải | 5 mục P1, đủ số lượng tối thiểu; chờ ánh xạ ID |
-| P3 · Nguyễn Nhật Hạ | Chưa nhận bản riêng tại máy Hải; đang giữ bản của Dương theo thông tin chuyển lại | 5 mục P1, đủ số lượng tối thiểu; chờ ánh xạ ID |
-| P4 · Lê Trần Phi Hùng | Báo cáo P4 trên repo ghi tự xác nhận 10/10 phụ trách và 10/10 phản biện; bản T4 riêng chưa hợp nhất | Đã nhận góp ý trên 6 mục P1; sau sửa chưa đánh dấu phản biện đã duyệt. Tổng phạm vi 5 mục P2 hay 10/10 vẫn chờ Hùng/Dương đối chiếu |
+| P1 · Phạm Hải | Giữ10 quan sát;9/10 xác nhận,1 mục chưa chắc mở lại | Đã trực tiếp kiểm5 mục P2;2 mục còn chưa chắc, nhận xét gửi riêng |
+| P2 · Phạm Văn Dương | 10/10 được giữ nguyên | Hải trước đó xác nhận Dương kiểm5 mục P1; không suy danh tính từ cờ bản nháp |
+| P3 · Nguyễn Nhật Hạ | 10/10 được giữ nguyên | Hải trước đó xác nhận Hạ kiểm5 mục P1; không tự gán lại ID hai tập5 |
+| P4 · Lê Trần Phi Hùng | 0/10 trong tệp Dương gửi Hải; báo cáo P4 trên repo tự báo10/10 ở bản riêng | Bản riêng chưa được tự gộp; góp ý P1 đã nhận và số lượng/phạm vi5 P2 hay10/10 còn cần Dương/Hùng đối chiếu |
 
-Các số trong bảng phân biệt trạng thái đã đọc tại máy Hải với thông tin thành viên chuyển lại. Không xem bản riêng của người khác trong lượt này, không ghi thành đã hợp nhất. 5 mục/người là 10 lượt người–mục P1 được xác nhận về số lượng; số episode duy nhất được kiểm chéo chưa xác định, có thể từ 5 đến 10. Không gán tùy ý các lượt này vào ID cụ thể.
+Cờ trong bản nháp không mã hóa danh tính người phản biện. Giao diện dùng vòng phân công đã có; các lượt ngoài vòng giữ biên bản riêng.0 trong tệp nhóm nhận được không phủ nhận công việc ở nhánh thành viên chưa gộp. Phân bố mã tạm của bản nhóm nhận/trả này là MDL/LBL/SNS/PRC=18/8/12/2; khác mốc phân tích ban đầu của bản Hải18/7/13/2, không tự sửa các bảng lịch sử hoặc coi một bản là kết quả coach.
 
-## Bản Hải để bàn giao
+## Tệp phải gửi kèm
 
-Đã chuẩn bị `local/draft_Hai.json`, là bản sao byte của `local/review_draft_INTERNAL.json` sau đính chính. Tệp giữ đủ 40 dòng, riêng P1 hiện có 9/10 xác nhận phụ trách và 1 mục mở lại vì chưa chắc; quan sát 10 mục vẫn giữ. Đây là bản sau góp ý Hùng, thay bản bàn giao P1 10/10 trước đó. Chỉ lấy phần P1 làm nguồn cập nhật khi hợp nhất; 30 dòng khác là nội dung cũ trong bản Hải, không dùng đè lên bản riêng của Dương/Hạ/Hùng. Có SHA-256 và hướng dẫn trong `local/draft_Hai_HANDOFF_INTERNAL.json`, `local/draft_Hai_README_INTERNAL.md`.
+Đã lưu trong Downloads: `ban_nhom_sau_Hai_phan_bien.json` và `ban_nhom_sau_Hai_phan_bien_nhan_xet.md`. Gửi cả hai qua kênh nội bộ cho Dương: JSON giữ schema bản nháp, nhận xét riêng giữ được những điểm chưa chắc mà cờ boolean không biểu diễn. Cùng bản ở local/, kèm biên nhận và SHA-256 trong `local/ai_review/Hai_peer5_delivery_receipt_INTERNAL.json`; nguồn quan sát ở `local/ai_review/Hai_peer5_P2_actual_observations_INTERNAL.json`.
 
-Đã bỏ 10 cờ phản biện từng mục bị gán quá từ thông tin cũ. Sau góp ý Hùng, đã sửa bằng chứng của 6 mục bằng quan sát có thật; chỉ mở lại 1 xác nhận phụ trách chưa chắc, giữ 9 xác nhận còn lại. Mã nguyên nhân vẫn là giả thuyết tạm, không thay mã để ép chốt; không thêm mã ngoài schema. Không đặt lại cờ phản biện thay người đọc bản sửa. Hai lượt 5 mục được giữ trong biên bản nội bộ `local/ai_review/P1_inclass_peer_confirmation_INTERNAL.json`; Dương đối chiếu danh sách ID khi hợp nhất rồi mới đặt cờ đúng mục. Chưa gửi qua kênh nội bộ bằng công cụ; tệp đã sẵn sàng để Hải chuyển cho Dương.
+Không dùng lại `draft_Hai.json` hoặc ZIP cũ đè bản nhóm. Các bản trước đều giữ làm lịch sử. Không tự xuất triage cuối, áp dụng sửa nhãn hoặc tạo tag; P1 phụ trách vẫn9/10 và một mục cần đối chiếu BEV/support. Dương giữ việc hợp nhất, đọc nhận xét và quyết định cùng chủ mục/nhóm trước khi chốt.
 
-**Dương giữ việc hợp nhất theo chủ mục và trả lại một bản nhóm duy nhất. Trong lúc chờ, không nhập bản khác vào bàn kiểm Hải.** Các ZIP nháp trước đây là lịch sử, đã cũ về số lượng/người kiểm; không dùng thay tệp bàn giao mới. Không chạy `prepare --draft` để mở lại vì đặt lại xác nhận.
-
-## Phần kỹ thuật giữ nguyên
-
-- Đã lưu 10 quan sát thực tế P1 do Hải cung cấp; các mã nguyên nhân vẫn tạm. AI không xem LiDAR.
-- Đối chiếu số 40/40 episode: 262 dòng GT và 330 cặp khớp phù hợp hồ sơ; 25 tệp số nguồn và mẫu cố định giữ nguyên. Đây là kiểm nhất quán số, không thay phản biện con người.
-- Không chạy lại T2/T3 hoặc tạo lại mẫu, không sửa nhãn nguồn. 40 mã tạm của bản Hải vẫn MDL=18, LBL=7, SNS=13, PRC=2; chưa phải thống kê của bản nhóm sau hợp nhất.
-- Fixes vẫn 0 thao tác; hai ứng viên nội bộ chưa duyệt, chưa có điểm coach. Quan sát về hai nhãn cùng vật chưa xác định đủ phạm vi frame và class/ID cần giữ.
-
-Cần người xem offline đối chiếu mục chưa chắc giữa BEV và support; chưa tự tích lại để đủ 10/10. Còn chờ Dương đọc lại phần sửa, hợp nhất các bản và đối chiếu người kiểm/ID, xác nhận phần phản biện của Hải, căn cứ sửa T5 và các bước trình bày/cá nhân/coach/LMS. Tiếp tục Hold v2; chưa tạo tag nộp. Mọi tệp chi tiết giữ nội bộ, không push.
+AI chỉ biên tập quan sát Hải báo và kiểm tệp, không xem LiDAR. Không chạy lại T2/T3, tạo lại mẫu hoặc sửa nguồn. Fixes vẫn0 thao tác; ứng viên và điểm coach chưa chốt. Trình bày/cá nhân/LMS chưa xác nhận.
