@@ -52,4 +52,4 @@ Lượt đo có ghi thời gian: 2,2833 giây, khoảng 772,14 track/giây, gồ
 
 ## Việc chưa được xác nhận
 
-Phản biện ≥5 mục/người và kiểm trực tiếp của bốn thành viên: chưa xác nhận, không tự đánh dấu hộp kiểm. T4 có 40 mã tạm do Codex phân tích; 0 xác nhận người kiểm và 0 lượt phản biện được ghi nhận. T5, điểm coach, trình bày, exit ticket và LMS vẫn cần hoạt động thật. Bàn kiểm đã được nạp mã/evidence sẵn, nhưng mọi xác nhận được đặt về chưa kiểm để nhóm rà lại thay vì gõ từ đầu.
+Đã nhận và lưu đủ 10 quan sát trực tiếp P1 do Hải cung cấp trong hội thoại, theo yêu cầu lưu hộ; không cần nhập lại. Chưa nhận hồ sơ quan sát P2/P3/P4 tại máy này; 0 lượt phản biện chéo được ghi nhận. T4 vẫn có 40 mã tạm, chưa có độ đúng coach. AI đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp, không thay phản biện con người. T5, điểm coach, trình bày, exit ticket và LMS vẫn cần hoạt động thật. Bản nhóm hiện tại giữ các xác nhận đã có; xem [tiến độ và bản bàn giao](review_progress.md).

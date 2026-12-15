@@ -18,11 +18,13 @@
 
 T1 có phân công 4 người; T2/T3 có số tổng hợp và weighted recall. T4 đã được Codex phân tích bảng số theo phạm vi coach cho phép do người dùng xác nhận: 40 mã tạm MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Track Health đã chạy bảng số thật, 347/1763 track có cờ. Bộ kiểm thử giả lập đạt 52/52; slide gồm 5 trang chính và 1 bonus. Người dùng cho phép push mã/hồ sơ tổng hợp ngày 15/12/2026.
 
+Hải đã cung cấp quan sát thực tế của đủ 10 mục P1; đã lưu hộ vào bản nháp nhóm theo yêu cầu. Đã kiểm nhất quán số 40/40 mục (262 dòng GT, 330 cặp khớp); chưa nhận xác nhận của ba vai còn lại hoặc phản biện chéo. Xem [tiến độ và bản bàn giao đang dùng](report/team/review_progress.md).
+
 **Chưa hoàn tất các bước con người:** 40 mã T4 còn tạm, cần phản biện; T5 chọn giữ nhãn (0 thao tác), 2 ứng viên nội bộ cần đối chiếu trực tiếp. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Không coi phân tích của AI hoặc checker PASS là hoạt động thủ công đã diễn ra.
 
 - [Bàn giao P1–P4 và lệnh chạy offline](DAY28_HANDOFF.md).
 - [Bốn prompt riêng cho Hải, Dương, Hạ và Hùng](prompts/day28/README.md); sao chép toàn bộ tệp đúng vai vào phiên AI của thành viên.
-- Bàn kiểm cục bộ có bộ lọc phụ trách/phản biện theo từng vai, chỉ hiện mục chưa xong và bảng tiến độ; lưu bản nháp vẫn đủ 40 mục. Các thao tác xác nhận cần chính thành viên thực hiện.
+- Bàn kiểm cục bộ có bộ lọc phụ trách/phản biện theo từng vai, chỉ hiện mục chưa xong và bảng tiến độ; lưu bản nháp vẫn đủ 40 mục. Trạng thái P1 được lưu từ quan sát thực tế Hải đã cung cấp; các xác nhận tiếp theo cần căn cứ từ người thực hiện.
 - [Đối chiếu rubric](report/team/rubric_status.md) và [kết quả kiểm chứng](report/team/verification.md).
 - [Báo cáo nhóm](report/team/group_report.md), [quyết định có điều kiện](ket-qua/decision.md), [slide PDF](ket-qua/present.pdf).
 - [Tổng hợp phân tích số T4/T5 và chạy bonus thật](report/team/numeric_review.md).

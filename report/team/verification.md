@@ -14,8 +14,8 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
 | `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF 6 trang, 163179 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
-| Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; đã xem ảnh cập nhật slide 4 và 6 | Ảnh xem trước chỉ là bảng/thống kê tổng hợp, không phải ảnh LiDAR |
+| `build_present.py --pdf` | PDF hiện tại 6 trang, 162350 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
+| Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; lượt hiện tại đo vị trí nội dung cả 6 slide trong Chrome | Kiểm bố cục chỉ dùng HTML tổng hợp; không mở LiDAR |
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
 
@@ -34,7 +34,7 @@ Tổng cộng **52/52 bài kiểm thử giả lập đạt**. Lượt bổ sung 
 | SHA-256 nguồn số và mẫu | 25 tệp CSV/ego giữ nguyên; mẫu cố định giữ nguyên | Chỉ băm tệp số được phép, không đọc/băm ảnh hoặc điểm BEV |
 | Gói nháp nội bộ | ZIP 6 mục, 8327 byte; `testzip` đạt và nội dung khớp byte với tệp cục bộ | Có ID nội bộ, không push; fixes ứng viên tách khỏi fixes 0 thao tác; không phải hồ sơ cuối |
 
-Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC; có 0 xác nhận con người và 0 lượt phản biện được ghi nhận, không tự điền thay các vai.
+Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC. Ở mốc phân tích số ban đầu chưa có xác nhận con người; hiện đã lưu 10 quan sát P1 do Hải trực tiếp cung cấp, phản biện chéo vẫn 0. Xem [tiến độ hiện tại](review_progress.md).
 
 ## Bổ sung bốn prompt và thực hiện phần kỹ thuật theo vai
 
@@ -45,7 +45,7 @@ Người dùng yêu cầu một prompt chi tiết cho mỗi thành viên và là
 | P1 | Đối soát độc lập 4 bảng số lịch sử trong metrics bằng phân số; audit báo cáo slices | 24 hàng, 48 tỉ lệ và 4 phép cộng ALL đạt; T3 5 phân hoạch/130 tỉ lệ/30 hàng thời gian đạt. Không chạy lại T2/T3 trên pack. |
 | P2 | Checker trên triage hiện có; tạo phiếu phân công từ mẫu cố định cho cả 4 vai | 40/40 đúng mẫu/schema. Mỗi vai 10 mục phụ trách + 10 mục được giao phản biện; cần kiểm ≥5 mục phản biện. Mã/evidence tạm được giữ, không tạo xác nhận. |
 | P3 | Checker trên fixes hiện có và 2 ứng viên, trạng thái sao chép từ API chính thức | Fixes 0/0, ứng viên 2/2 hợp lệ kỹ thuật; nhãn gốc không sửa, ứng viên vẫn NOT_APPROVED và thiếu căn cứ trực tiếp. |
-| P4 | Soạn lời dẫn slide, kiểm PDF hiện có và hồ sơ cá nhân | 5 slide chính 360 giây + Q&A 120 giây; demo bonus riêng ≤120 giây. PDF vẫn 6 trang/163179 byte/không raster; 4 báo cáo đúng tên/MSSV/heading, 4 exit ticket có 3 câu. Không dựng lại PDF khi slide không đổi, không xác nhận trình bày thay người. |
+| P4 | Soạn lời dẫn slide, kiểm PDF hiện có và hồ sơ cá nhân | 5 slide chính 360 giây + Q&A 120 giây; demo bonus riêng ≤120 giây. Ở lượt soạn prompt: PDF 6 trang/163179 byte/không raster; 4 báo cáo đúng tên/MSSV/heading, 4 exit ticket có 3 câu. Không dựng lại PDF khi slide không đổi, không xác nhận trình bày thay người. |
 
 Phiếu chi tiết và biên bản theo vai nằm ở `local/roles/`, bị Git bỏ qua. Đã đóng 4 gói ZIP nội bộ theo danh sách tệp cụ thể: prompt, phiếu kiểm và kết quả kỹ thuật của đúng vai; kiểm CRC và từng entry khớp byte với nguồn. Không có nhãn nguồn, ảnh hoặc tệp điểm trong ZIP. Các gói có ID/evidence theo episode nên không push/chia sẻ công khai. Prompt và lời dẫn công khai đã kiểm UTF-8, đường dẫn và không chứa ID episode thật trong mẫu.
 
@@ -81,3 +81,9 @@ Ngày 15/12/2026, người dùng xác nhận nhóm đồng ý và yêu cầu pus
 P2 cùng nhóm rà lại 40 mã tạm, phản biện ít nhất 5 mục/người và chốt giả thuyết còn cạnh tranh. P3 kiểm trực tiếp hai ứng viên và các tình huống LBL, chỉ chuyển sửa đã có căn cứ vào fixes, nhận điểm coach. Cá nhân đọc/sửa/xác nhận báo cáo và bản nháp exit ticket, không nhận phần Codex làm thành quan sát của mình. Key Coach xác nhận nơi nộp chi tiết/quyền truy cập; chốt hồ sơ trước tag. Trình bày, chất vấn và LMS chưa xác nhận. Bonus đã chạy bảng số thật, còn kiểm tay/đo hiệu quả người kiểm và demo ≤2 phút.
 
 Các lệnh tiếp theo nằm trong [DAY28_HANDOFF.md](../../DAY28_HANDOFF.md); không yêu cầu chạy lại các bước đã hoàn thành.
+
+## Hợp nhất quan sát P1 thực tế
+
+Đã đối chiếu lại 40/40 episode bằng API chính thức: 262 dòng ngữ cảnh GT và 330 cặp dự đoán khớp đều phù hợp hồ sơ; 25 tệp số nguồn không đổi trước/sau. Đây là kiểm số, không phải phản biện con người. Đã hợp nhất 10 quan sát Hải cung cấp với bản nháp đã tải, giữ nguyên 30 mục còn lại, mẫu và fixes; sao lưu bản trước hợp nhất. Bản nháp có 40 mục, 10 trạng thái P1 và 0 phản biện, các mã nguyên nhân vẫn tạm. AI không mở LiDAR. Hồ sơ chi tiết và nguồn ghi nhận ở local/, không push.
+
+Sau hợp nhất đã chạy lại checker: T4 40/40 hợp lệ, T5 0/0; không coi đây là xác nhận chất lượng. Chrome mở bản kiểm đã lưu và xác nhận P1=10/10, ba vai còn lại=0 hồ sơ đã nhận, phản biện=0; bản nháp vẫn đủ 40. Dựng lại PDF 6 trang/162350 byte/không ảnh raster, đo bố cục cả sáu trang trong Chrome không chạm footer. Gói bàn giao mới có 23 entry/66195 byte, kiểm CRC và nội dung từng entry khớp byte nguồn; không chứa student_pack, ảnh hoặc tệp điểm, không push. Các ZIP cũ được giữ nguyên. Thay đổi lượt này là nội dung và tài liệu; không chạy lại bộ 52 kiểm thử công cụ vì không đổi logic công cụ.

@@ -82,10 +82,10 @@ def build_html(summary, numeric_review=None):
         bodies[3]=slide(4,'T4 BẢNG SỐ & RÀ T5','40 mục đã có bằng chứng số.',
             '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
             '''<p>Giữ mẫu NHOM47, 40/40 evidence có số, giả thuyết cạnh tranh và phép kiểm tiếp theo.</p>
-<p>Trong một cửa sổ 7 frame: 6/92 dự đoán khớp cùng frame, 92/92 khớp nhãn frame trước. Chỉ là chẩn đoán PRC; không đổi baseline, chưa bù ego.</p></div>
-<aside><h2>Giới hạn cần giữ</h2><p>Cả 40 mã đều <b>tạm từ Codex</b>; chưa có phản biện trực tiếp của thành viên hoặc điểm coach.</p>
+<p>Đối chiếu số 40/40 mục: 262 dòng GT, 330 cặp khớp. Đây là kiểm nhất quán, chưa thay kiểm trực tiếp hoặc phản biện.</p></div>
+<aside><h2>Giới hạn cần giữ</h2><p>Đã lưu <b>10/10 quan sát P1</b> do Hải cung cấp. 40 mã vẫn tạm; chưa nhận phản biện chéo hoặc điểm coach.</p>
 <p>T5 chọn <b>0 thao tác</b>; 2 ứng viên nội bộ chưa đủ căn cứ giữ/xóa ID. Nhãn nguồn không đổi.</p>
-<hr><p>Không xem ảnh LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
+<hr><p>AI không xem LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
             'Nguồn: numeric_review.md; tệp episode chi tiết chỉ lưu ở máy nhóm, không công khai.')
         bodies[5]=slide(6,'BONUS · ĐÃ CHẠY BẢNG SỐ THẬT','Track Health Monitor',
             '''<div class="columns"><div><p class="lead">Cờ để ưu tiên kiểm,<br>không phải lỗi nhãn đã xác nhận.</p>
@@ -95,7 +95,7 @@ def build_html(summary, numeric_review=None):
 <p>Cờ có thể chồng lặp. Báo cáo track chỉ lưu trong local/; không sửa evalkit hoặc nhãn.</p><hr>
 <p>Chưa có kiểm tay/precision hoặc demo trước lớp ≤2 phút. <b>Chưa tuyên bố đủ bonus B.</b></p></aside></div>''',
             'Nguồn: Track Health Monitor chạy thật sau xác nhận phạm vi AI; không xem ảnh LiDAR.')
-        bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','T4 SỐ · CHỜ KIỂM TRỰC TIẾP') for body in bodies]
+        bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','P1 ĐÃ GHI 10 · CHỜ PHẢN BIỆN') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 · Day 28 · Đánh giá độc lập</title><style>

@@ -6,16 +6,16 @@ Người dùng đã đồng ý phân công và cho phép commit/push bản tiế
 
 ## Nhóm chỉ cần làm tiếp các bước này
 
-1. Mở `local/day28_review.html`, chọn vai P1–P4 và phần **Phụ trách**. Mỗi người kiểm 10 mục bằng dữ liệu trực tiếp trên máy nhóm; sửa mã/evidence khi cần rồi tự đánh dấu xác nhận. Có thể bật **Chỉ mục chưa kiểm xong**; mở phần số đo khi đối chiếu. Không cần chạy lại T2/T3 hoặc tạo mẫu.
+1. Bản nhóm hiện tại ở `local/review_draft_INTERNAL.json`; đã lưu 10 quan sát thực tế P1 do Hải cung cấp, không cần dán/tích lại. Mở `local/day28_review_P1_saved.html` để kiểm bản P1, hoặc `local/day28_review.html`, chọn vai P2–P4 và phần **Phụ trách** để làm tiếp. Ba vai còn lại kiểm 10 mục bằng dữ liệu trực tiếp trên máy nhóm; sửa mã/evidence khi cần rồi tự đánh dấu xác nhận. Có thể bật **Chỉ mục chưa kiểm xong**; mở phần số đo khi đối chiếu. Không cần chạy lại T2/T3 hoặc tạo mẫu.
 2. Chọn phần **Phản biện** của vai mình và kiểm ít nhất 5 mục được giao. Bảng tiến độ hiện phần còn thiếu của cả 4 vai. Bộ lọc chỉ đổi mục đang xem; bản nháp và kiểm xuất vẫn dùng toàn bộ 40 mục. Dùng một bản nhóm và bàn giao lần lượt, tải bản nháp sau mỗi lượt để tránh mất hoặc ghi đè phần người khác.
 3. P3 cùng người phản biện kiểm trực tiếp 2 ứng viên trong `local/fixes_candidates.csv`, quyết định giữ hay loại từng ứng viên; chỉ đưa sửa đã có căn cứ vào `ket-qua/fixes.csv`. Chưa xác nhận thì giữ nguyên nhãn, không tích hoặc ghi thay là đã kiểm.
 4. Mỗi người đọc/sửa phần cá nhân và exit ticket của mình; nhóm trình bày/chất vấn. Coach xác nhận nơi nộp hồ sơ chi tiết, thang điểm sửa và quyền đọc; từng người nộp LMS bằng tài khoản của mình. Sau khi có kết quả thật, cập nhật tổng hợp và chốt hai tag theo hướng dẫn dưới.
 
-Vai: P1 Phạm Hải; P2 Phạm Văn Dương; P3 Nguyễn Nhật Hạ; P4 Lê Trần Phi Hùng. Toàn bộ mã/evidence hiện có là phân tích số tạm; không tự biến ô xác nhận thành bằng chứng đã xem LiDAR. Phần tự xác nhận trong bàn kiểm không phải xác thực danh tính hoặc điểm độ đúng của coach.
+Vai: P1 Phạm Hải; P2 Phạm Văn Dương; P3 Nguyễn Nhật Hạ; P4 Lê Trần Phi Hùng. Mọi mã nguyên nhân vẫn tạm; evidence P1 đã thêm quan sát thực tế do Hải cung cấp, 30 mục khác giữ phân tích số ban đầu; không tự biến ô xác nhận thành bằng chứng đã xem LiDAR. Phần tự xác nhận trong bàn kiểm không phải xác thực danh tính hoặc điểm độ đúng của coach.
 
 Mỗi người có [một prompt đầy đủ](prompts/day28/README.md) để dùng trong phiên AI riêng. Các prompt chia phạm vi tệp, ghi đúng 10 mục/chu kỳ phản biện, lệnh kiểm và đầu ra bàn giao. Phần số/soạn thảo có thể làm độc lập; phần T4 dùng một bản nhóm theo lượt, không nhập đè nhiều bản toàn mẫu cũ.
 
-Phiên điều phối đã làm phần kỹ thuật của cả bốn prompt: kiểm 24 hàng số T2/48 tỉ lệ và 4 phép cộng ALL; audit T3; checker T4 40/40, fixes hiện 0/0 và ứng viên 2/2; kiểm PDF 6 trang và định danh/heading của 4 báo cáo, 4 exit ticket. Không chạy lại T2/T3 thật, không xem ảnh/điểm. Phiếu `local/roles/P1/` đến `P4/` có 10 mục phụ trách và 10 mục được giao phản biện mỗi người, evidence tạm và chỗ ghi quan sát còn trống; kèm biên bản kỹ thuật theo vai. Bốn ZIP `<vai>_DAY28_INTERNAL.zip` tại từng thư mục vai chứa prompt và hồ sơ nội bộ tương ứng, đã kiểm nội dung; không push hoặc chia sẻ công khai.
+Phiên điều phối đã làm phần kỹ thuật của cả bốn prompt: kiểm 24 hàng số T2/48 tỉ lệ và 4 phép cộng ALL; audit T3; checker T4 40/40, fixes hiện 0/0 và ứng viên 2/2; kiểm PDF 6 trang và định danh/heading của 4 báo cáo, 4 exit ticket. Không chạy lại T2/T3 thật, không xem ảnh/điểm. Phiếu `local/roles/P1/` đến `P4/` có 10 mục phụ trách và 10 mục được giao phản biện mỗi người, evidence tạm và chỗ ghi quan sát ở mốc giao ban đầu; các quan sát P1 mới nằm trong bản nhóm và hồ sơ observation riêng; kèm biên bản kỹ thuật theo vai. Bốn ZIP `<vai>_DAY28_INTERNAL.zip` tại từng thư mục vai chứa prompt và hồ sơ nội bộ tương ứng, đã kiểm nội dung; không push hoặc chia sẻ công khai.
 
 Đã soạn [lời dẫn trình bày](report/team/presentation_notes.md) 360 giây cho 5 slide chính, Q&A 120 giây và kế hoạch demo bonus riêng ≤120 giây. Đây là bản nháp chuẩn bị, không ghi nhận thành viên đã trình bày hoặc kiểm trực tiếp.
 
@@ -27,7 +27,7 @@ T2: số đếm tổng hợp khớp, recall −3,5945 đpt, precision −0,9732 
 
 `offline_day28.py prepare` dùng `load_seq`, `match_all`, `build_episodes`, giữ mẫu hiện có và kiểm NHOM47/v2/IoU0,3/40 ID/membership; không đổi giao thức hoặc gọi lấy mẫu lại. Đã chạy trong phạm vi số chi tiết được người dùng xác nhận coach cho phép. SHA-256 mẫu được giữ để đối chiếu. Bàn kiểm chi tiết ở `local/day28_review.html`, không đưa lên repo công khai; không mở ảnh LiDAR trong AI.
 
-Mặc định mã/evidence bắt đầu rỗng; `--draft` nạp phân tích có sẵn nhưng luôn đặt lại xác nhận người kiểm/phản biện. Hiện đã nạp 40 mã tạm của Codex để nhóm rà lại: MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Số đo gồm support, mật độ, khoảng cách, size/yaw, ID, IoU và track cùng lỗi; `co_eps` khác số track thực sự có sự kiện trong frame. Ít điểm hoặc mật độ thấp chưa tự phân biệt SNS với hộp nhãn sai.
+Mặc định mã/evidence bắt đầu rỗng; `--draft` nạp phân tích có sẵn nhưng luôn đặt lại xác nhận người kiểm/phản biện. Đây là hành vi khi dựng ban đầu; không chạy lại `prepare --draft` trên bản đã có xác nhận. Bản hiện tại đã hợp nhất 10 quan sát thực tế P1 và giữ nguyên 30 mục khác của bản đã lưu. Có 40 mã tạm để nhóm rà lại: MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Số đo gồm support, mật độ, khoảng cách, size/yaw, ID, IoU và track cùng lỗi; `co_eps` khác số track thực sự có sự kiện trong frame. Ít điểm hoặc mật độ thấp chưa tự phân biệt SNS với hộp nhãn sai.
 
 Bàn kiểm còn đối chiếu số match/mất/mới có trên cùng GT giữa v1/v2 trong cửa sổ episode, sau khi kiểm GT giống nhau. Episode phía P chỉ dùng GT thật sự được khớp với dự đoán trong cửa sổ; FP không có GT đối ứng thì ghi rõ không có mẫu số, không biến FP thành FN. Track đồng thời có số L/P riêng; tổng hai phía không phải số vật lý duy nhất. Sửa mã/evidence sẽ xóa xác nhận cũ để người kiểm và phản biện kiểm lại.
 
@@ -67,12 +67,13 @@ Trước `nop-d28`: bổ sung thống kê MDL/LBL/SNS/PRC đã kiểm (chỉ t�
 
 ## Lệnh còn lại (người dùng chạy offline)
 
-Đã có bàn kiểm nạp mã/evidence tạm. Khi cần dựng lại từ bản phân tích hiện có, giữ nguyên mẫu:
+Đã có bản nhóm lưu 10 quan sát P1. Mở bản đã lưu; không chạy `prepare --draft` vì lệnh đó đặt lại xác nhận:
 
 ```powershell
-& .\.venv\Scripts\python.exe -X utf8 .\offline_day28.py prepare --draft .\ket-qua\triage.json
 Start-Process .\local\day28_review.html
 ```
+
+Nếu tab cũ còn mở từ trước hợp nhất, mở tệp mới `local/day28_review_P1_saved.html` để tránh nhầm với nội dung chưa lưu trong tab cũ. Bản hiện tại và lịch sử hợp nhất được mô tả tại [tiến độ kiểm T4](report/team/review_progress.md). Gói mới là `local/NHOM47_DAY28_P1_SAVED_INTERNAL.zip`; các ZIP nháp cũ là ảnh chụp tiến độ trước khi nhận đủ quan sát P1.
 
 Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy prototype bonus nếu muốn:
 

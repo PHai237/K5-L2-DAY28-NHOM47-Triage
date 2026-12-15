@@ -15,7 +15,7 @@ Tổng năm slide chính là 360 giây. Không đọc hết các con số trên 
 
 ## Slide 1 — Hải
 
-“Nhóm đánh giá độc lập vì recall của v2 thấp hơn v1. Chúng em dùng cùng 6.816 hộp GT của năm sequence, matching BEV IoU từ 0,3, tham lam và không xét class. Chúng em cộng tử số và mẫu số rồi mới chia. Bốn giả thuyết cần phân biệt là mô hình, nhãn, cảm biến và quy trình. T2/T3 đã có số; T4 hiện là phân tích số tạm được AI hỗ trợ, chưa phải nguyên nhân đã xác nhận.”
+“Nhóm đánh giá độc lập vì recall của v2 thấp hơn v1. Chúng em dùng cùng 6.816 hộp GT của năm sequence, matching BEV IoU từ 0,3, tham lam và không xét class. Chúng em cộng tử số và mẫu số rồi mới chia. Bốn giả thuyết cần phân biệt là mô hình, nhãn, cảm biến và quy trình. T2/T3 đã có số; T4 có phân tích số tạm được AI hỗ trợ; đã ghi 10 quan sát trực tiếp P1 do Hải cung cấp, chưa phải nguyên nhân đã xác nhận.”
 
 Chuyển ý: “Trước hết, mức suy giảm có còn xuất hiện khi đổi ngưỡng và cách đếm IDSW không?”
 
@@ -37,11 +37,11 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, chưa có phản biện thành viên hoặc điểm độ đúng. Loại episode không phải nguyên nhân. Nhóm cần đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
+Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, chưa có phản biện thành viên hoặc điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; chưa nhận phản biện chéo. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
 
 Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
 
-Hạ: “T5 hiện giữ nguyên nhãn với 0 thao tác trong fixes. Hai ứng viên xóa nhãn chồng ngắn được giữ riêng nội bộ. Checker xác nhận cú pháp và thứ tự 2/2 ứng viên, chưa xác nhận có một hay hai vật thật hoặc ID/class nào phải giữ. Nhóm cần kiểm LiDAR và frame lân cận trước khi chọn sửa. Không có điểm cải thiện hoặc điểm coach để báo cáo lúc này.”
+Hạ: “T5 hiện giữ nguyên nhãn với 0 thao tác trong fixes. Hai ứng viên xóa nhãn chồng ngắn được giữ riêng nội bộ. Checker xác nhận cú pháp và thứ tự 2/2 ứng viên, Hải đã thấy hai nhãn cùng một vật ở một ứng viên, nhưng phạm vi frame và ID/class phải giữ chưa được xác nhận và phản biện. Nhóm cần kiểm LiDAR và frame lân cận trước khi chọn sửa. Không có điểm cải thiện hoặc điểm coach để báo cáo lúc này.”
 
 ## Slide 5 — Hạ, rồi Hùng
 
