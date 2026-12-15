@@ -1,5 +1,8 @@
 # Tiến độ T4 và bàn giao sau phản biện P1 — NHOM47
 
+**Đính chính sau khi nhận nhánh P2:** [handoff_P2_T4.md](handoff_P2_T4.md) xác nhận P4 chưa có quan sát được chấp nhận; bản tích hàng loạt cũ đã bị loại. Không còn coi việc chỉ lấy tệp P4 là đủ. Cờ phản biện hiện hành do P2 bàn giao: Hùng kiểm 9 mục P1, Hải 5 mục P2, Dương 10 mục P3, P4 chưa có; giữ riêng thảo luận ngoài vòng đã được báo. Đã [kiểm số/soạn phiếu xong 10/10 P4](P4_numeric_completion.md), còn Hùng quan sát 10 mục và Hạ phản biện ít nhất 5. Các mô tả chờ bản riêng/10/10 P4 bên dưới là mốc trước khi nhận bàn giao này.
+
+
 Cập nhật16/12/2026. Hải đã trực tiếp xem và cung cấp quan sát cho5 mục P2; đã lưu5 lượt phản biện, đủ mức tối thiểu5 mục người khác. **Đã kiểm không đồng nghĩa đã đồng ý nguyên nhân:** có2 mục còn chưa chắc. Không biến việc hộp giữ vị trí thành bằng chứng không đổi ID, và không đồng nhất số điểm ở mức khung hiển thị với support trong hộp khi chưa rõ phạm vi.
 
 ## Bản bàn giao mới nhất của Dương — 0230

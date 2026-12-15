@@ -127,11 +127,11 @@ def build_html(summary, numeric_review=None, review_state=None):
             '<p>40/40 mục đúng mẫu, evidence có số. Tỷ lệ trên mẫu ưu tiên không ước lượng nguyên nhân của 245 TP mất.</p></div>'+
             f'<aside><h2>Phụ trách {owner_total}/40</h2><p>'+ ' · '.join(f'{p}: {owners[p]}/10' for p in ('P1','P2','P3','P4'))+
             f'</p><p><b>{peer_total}/40 cờ phản biện</b>; cờ không ghi danh tính. Hải đã kiểm 5 mục P2; 2 nhận xét chưa chắc giữ riêng.</p>'+
-            '<p>P4 đã báo hoàn thành ở bản riêng, chưa có tệp để gộp. P1 giữ 1 mục chưa chắc, chưa tích.</p>'+
+            '<p>Bàn giao P2 xác nhận P4 chưa có quan sát được chấp nhận. Kiểm số P4 đã xong; còn xem 10 mục và phản biện ≥5. P1 giữ 1 mục chưa chắc.</p>'+
             '<hr><p>T5 giữ <b>0 thao tác</b>; 2 ứng viên chưa duyệt, chưa có điểm coach.</p></aside></div>',
             'Nguồn: current_review_summary.md; không suy cờ thành đồng ý nguyên nhân hoặc người phản biện.')
         bodies[4]=bodies[4].replace('P4 báo 10/10 phụ trách, 10/10 phản biện; chờ đối chiếu phạm vi',
-            'Gộp bản P4 đã làm; cập nhật báo cáo và kiểm hồ sơ')
+            'P4 xem 10 mục; P3 phản biện ≥5; cập nhật hồ sơ')
         bodies=[body.replace('P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT','BẢN DƯƠNG0230 · CHƯA CHỐT') for body in bodies]
         bodies[3]=bodies[3].replace('T4/T5 CHỜ XÁC NHẬN','BẢN DƯƠNG0230 · CHƯA CHỐT')
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">

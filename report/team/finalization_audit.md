@@ -1,32 +1,23 @@
 # Kiểm điều kiện chốt Day28 — NHOM47
 
-Đối chiếu16/12/2026 từ main đã đồng bộ và bản Dương bàn giao `ban_nhom_moi_nhat_0230.json` tại máy Hải. Không suy trạng thái đang làm trên máy thành viên từ việc chưa có tệp tại đây.
+Cập nhật theo nhánh Dương `p2-duong-ban-giao-t4`, commit `0ebf068`, và master0230 tại máy nhóm. [Bàn giao P2](handoff_P2_T4.md) bác bỏ bản tích hàng loạt P4; không coi việc chỉ tìm một tệp P4 là đủ. Giữ nguyên master29/40 cờ phụ trách và24/40 cờ phản biện.
 
-| Phần | Bằng chứng hiện có | Còn cần để chốt |
+| Phần | Đã làm/kiểm | Còn thực sự cần |
 | --- | --- | --- |
-| T1–T3 | Phân công,metrics,slices;5 nhóm lát cộng đúng6816 GT,5683/5438 TP; số tổng hợp đã kiểm | Không setup hoặc chạy lại |
-| Phần Dương | Bản0230 có P2=10/10,P3=10/10;40 mục/mã/bằng chứng có số,giữ5 lượt Hải kiểm P2 | Nhận đúng bản P4 mới nhất; 5 lượt Hải kiểm chéo đã có trong0230 |
-| Phản biện Hải | Đã trực tiếp kiểm5 mục P2; bản trả đủ40, chỉ5 cờ phản biện tăng | Dương/người hợp nhất đọc tệp nhận xét riêng;2 mục còn chưa chắc |
-| T4 bản đang có | 29/40 xác nhận phụ trách,24 cờ phản biện;P1=9,P2=10,P3=10,P4=0 trong tệp này | Nhận10 mục P4 từ đúng bản Hùng;1 mục P1 chưa chắc cần chốt cách ghi nhận cùng chủ mục/người phản biện |
-| Phản biện các vai khác | Có xác nhận Hạ/Dương mỗi người5 mục P1; có báo cáo/góp ý P4 | Đối chiếu phạm vi,ID và nhận xét khi gộp; không yêu cầu làm lại chỉ để khớp vòng giao diện |
-| T5 | Fixes0 thao tác hợp lệ;2 ứng viên kỹ thuật chưa duyệt | Giữ0 thao tác theo phương án hiện tại; không đưa2 ứng viên chưa duyệt vào sửa; chưa có điểm coach |
-| T6 | Báo cáo,quyết định Hold,PDF5 slide chính+1 bonus,các bản cá nhân | Đã cập nhật theo0230; cập nhật tiếp khi có P4 và từng người xác nhận phần cá nhân |
-| Tag/nộp | Chưa có fixes-d28 hoặc nop-d28 trên remote tại lượt kiểm | Chốt hồ sơ và nơi nộp chi tiết được lớp duyệt trước khi tạo mốc nộp; chưa xác nhận LMS/trình bày |
+| T1–T3 | Đúng phân công; metrics/slices/weighted có tử và mẫu số; audit5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt | Không setup hoặc chạy lại |
+| P2 bàn giao | Đã nhận báo cáo và bàn giao trên nhánh; P2/P3 mỗi vai10/10, dữ liệu chi tiết ở master0230 nội bộ | Giữ nhận xét còn chưa chắc, không nhập đè từ bản cũ |
+| P1 | Giữ10 quan sát;9/10 cờ phụ trách; Hải đã trực tiếp kiểm5 mục P2 | Chốt cách ghi nhận mục chưa chắc và đọc phản hồi P2 ở2 nhận xét |
+| P4 kiểm số/soạn thảo | Hoàn tất10/10 theo API chính thức; cùng GT, source/cache support/matching khớp; phiếu từng mục đã soạn | Phần này không thay quan sát trực tiếp |
+| P4 quan sát | Chưa có quan sát được P2 chấp nhận; bản tích10/10 trước bị loại | Hùng xem10 mục P4; Hạ phản biện≥5 sau khi có evidence thực tế |
+| Phản biện hiện hành | P2 ghi Hùng9 mục P1, Hải5 mục P2, Dương10 mục P3; giữ riêng xác nhận thảo luận ngoài vòng trước đó | Không suy danh tính từ boolean; không gán lượt của người khác |
+| T5 | Giữ fixes0 thao tác;2 ứng viên chưa duyệt, nhãn nguồn không đổi | Không đưa ứng viên vào sửa khi thiếu căn cứ vật/class/ID; chưa có điểm coach |
+| T6 | Báo cáo/decision/PDF/lời dẫn theo18/8/12/2;5 slide chính+1 bonus | Cá nhân đọc/xác nhận; trình bày/chất vấn/exit ticket chưa ghi nhận |
+| Mốc nộp | Push mã/tổng hợp được phép; chưa có tag nộp | Chốt hồ sơ/kênh chi tiết/quyền coach trước tag; LMS cần tự nộp |
 
-**Có thể giữ Hold và giữ các kết luận chưa chắc có căn cứ. Chưa đủ để coi bản nhóm cuối đã hợp nhất xong.** Hướng dẫn T4 cho phép chọn mã tạm khi chưa đủ chứng cứ, nhưng phải có số đo, giả thuyết còn lại và phép kiểm phân biệt. Không cần ép một nguyên nhân chắc chắn để làm đẹp tiến độ.
+Guide cho phép mã tạm kèm số đo, giả thuyết còn lại và phép đo phân biệt khi thiếu chứng cứ; không ép kết luận chắc chắn. Cờ đã kiểm không đồng nghĩa đồng ý nguyên nhân. Giữ Hold v2 và không sửa nhãn theo dự đoán để tăng TP.
 
-Bản hiện có không bao gồm10 mục P4 đã được Hùng báo hoàn thành trong bản riêng. Không tự gán cờ dựa trên tổng10/10 mà thiếu đúng tệp; các nội dung/mã hoặc phản biện ở hai nhánh có thể khác nhau. Nút thắt đầu tiên là lấy bản P4 mới nhất, không phải chạy lại đánh giá.
+## Hồ sơ nội bộ đã chuẩn bị
 
-## Bàn giao để người khác tiếp tục hợp nhất
+`local/finalization_candidate/` và `local/NHOM47_DAY28_HO_SO_CHUAN_BI_INTERNAL.zip` chứa bản xuất kỹ thuật từ0230, mẫu cố định, fixes0, báo cáo/PDF và biên nhận. Có thêm phiếu/biên nhận số P4 trong roles/P4 cùng bàn kiểm lọc P4. Gói có ID/evidence chi tiết nên chỉ dùng nội bộ, không push lên repo công khai.
 
-Gói nội bộ `local/NHOM47_DAY28_TIEP_NHAN_HOP_NHAT_INTERNAL.zip` gom bản bàn giao0230,nhận xét Hải,biên nhận,mẫu cố định,fixes hiện tại,ứng viên chưa duyệt và danh sách việc còn lại. Gói không có student_pack,ảnh,điểm hoặc nhãn nguồn; vẫn có ID episode nên chỉ chuyển nội bộ. Dương giữ vai chủ T4; khi cần người khác tiếp nhận, Hạ đang có vai điều phối theo TEAM có thể dùng cùng gói, không cần làm lại phần đã ghi nhận.
-
-Sau khi có bản P4: lấy riêng10 mục chủ P4 từ bản đó; giữ P1/P2/P3 và toàn bộ nhận xét hiện có; xử lý xung đột nội dung/cờ theo bằng chứng. Kiểm lại40 ID/schema/evidence có số,phạm vi phản biện,fixes theo thứ tự và cập nhật báo cáo/PDF. Các phần trình bày,cá nhân,coach,LMS cần xác nhận riêng, không gộp vào kiểm kỹ thuật.
-
-Bản0230 chỉ khác bản Hải trả ở5 cờ phản biện P1 được bổ sung; không mất nội dung hoặc lượt kiểm của Hải. Bản bàn giao đã đủ để người khác tiếp nhận công việc, nhưng10 mục P4 còn ở nhánh riêng cần đúng tệp trước khi hoàn tất hợp nhất.
-
-## Hồ sơ đã chuẩn bị để chốt sau hợp nhất
-
-Đã đồng bộ báo cáo,decision,lời dẫn và PDF theo [bảng hiện hành](current_review_summary.md), không còn dùng18/7/13/2 làm phân bố nhóm hiện tại. Chọn giữ fixes0 thao tác vì hai ứng viên chưa duyệt. Bản xuất kỹ thuật theo0230 cùng báo cáo/PDF ở local/finalization_candidate và local/NHOM47_DAY28_HO_SO_CHUAN_BI_INTERNAL.zip; có hash/biên nhận, ghi rõ CHƯA NỘP và final_ready=false. Không thêm cờ để qua cổng xuất của bàn kiểm.
-
-Người tiếp nhận có thể làm phần hợp nhất/đóng gói tiếp để Dương nghỉ. Phần cần lấy thêm là chính tệp P4 đã làm, thay vì yêu cầu Hùng làm lại; vẫn giữ quan sát chưa chắc và đối chiếu người/phạm vi phản biện. Trình bày,phần cá nhân,coach và LMS không được ghi nhận thay.
+Bản xuất kỹ thuật ghi rõ CHƯA NỘP và final_ready=false: không thêm cờ hoặc bypass cổng xuất của bàn kiểm. Các gói/bản P1 trước vẫn là lịch sử, không dùng đè master. Đã làm phần số và soạn thảo để nhóm chỉ còn phần quan sát/xác nhận thực tế; không yêu cầu Dương đo hoặc viết lại phần đã xong.

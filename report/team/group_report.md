@@ -32,7 +32,7 @@ Bản Dương0230 có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 eviden
 | SNS | 12 | 40 | 30,0% |
 | PRC | 2 | 40 | 5,0% |
 
-Cờ phụ trách hiện 29/40: P1=9/10, P2=10/10, P3=10/10, P4=0/10 trong tệp; 24/40 cờ phản biện. Hùng đã báo hoàn thành ở bản riêng, cần nhận đúng tệp để gộp, không yêu cầu làm lại. Hải đã cung cấp 10 quan sát P1 và trực tiếp phản biện 5 mục P2; 1 mục P1 chưa tích và 2 nhận xét P2 còn chưa chắc. Cờ không ghi danh tính hoặc mức đồng ý nguyên nhân; lượt phản biện ngoài vòng phân công giữ biên bản riêng.
+Cờ phụ trách hiện 29/40: P1=9/10, P2=10/10, P3=10/10, P4=0/10 trong tệp; 24/40 cờ phản biện. Bàn giao mới của Dương xác nhận P4 chưa có quan sát được chấp nhận; bản tích hàng loạt trước đã bị loại. Kiểm số P4 đã hoàn tất, còn Hùng xem 10 mục và Hạ phản biện ít nhất 5. Hải đã cung cấp 10 quan sát P1 và trực tiếp phản biện 5 mục P2; 1 mục P1 chưa tích và 2 nhận xét P2 còn chưa chắc. Cờ không ghi danh tính hoặc mức đồng ý nguyên nhân; lượt phản biện ngoài vòng phân công giữ biên bản riêng.
 
 Mã tạm phải giữ số đo, giả thuyết cạnh tranh và phép đo phân biệt. Loại episode (18 id, 14 miss, 5 size, 2 fp, 1 cls) không phải nguyên nhân. Mẫu ưu tiên cấu trúc không đại diện toàn bộ hộp GT: không nhân tỷ lệ mã trên với 245 TP giảm. Bảng số ban đầu 18/7/13/2 là mốc lịch sử, không dùng thay bảng hiện hành. Xem [tổng hợp hiện tại](current_review_summary.md), [phân tích ban đầu](numeric_review.md) và [tiến độ](review_progress.md).
 
@@ -55,4 +55,4 @@ Delta=100×(6762−7231)/8658=−5,4170 đpt, lớn hơn mức giảm recall th�
 
 [Hold](../../ket-qua/decision.md): ưu tiên class 5, association và đồng bộ; chỉ đổi quyết định khi nguyên nhân, biện pháp và tiêu chí chấp nhận đã được kiểm chứng. Giữ nguyên nguồn, evalkit và mẫu cố định. T2/T3 giữ kết quả đã có; quan sát trực tiếp do thành viên thực hiện, tách khỏi kiểm số tự động. Chưa kiểm ý nghĩa thống kê/nhiễu thành phần và chưa có gold nguyên nhân.
 
-Đã chuẩn bị báo cáo, 5 slide chính + 1 bonus và lời dẫn. Còn bản P4 chưa gộp, nhận xét chưa chắc và phạm vi phản biện cần đối chiếu. Phần cá nhân/exit ticket cần từng người đọc, xác nhận và tự nộp; điểm coach, trình bày/chất vấn, quyền/kênh nộp chi tiết và LMS chưa xác nhận. Repo công khai chỉ giữ mã và số tổng hợp; hồ sơ chi tiết giữ nội bộ. [Danh sách điều kiện chốt](finalization_audit.md).
+Đã chuẩn bị báo cáo, 5 slide chính + 1 bonus và lời dẫn. Còn quan sát trực tiếp 10 mục P4, Hạ phản biện ít nhất 5 mục P4 và xử lý nhận xét chưa chắc theo bàn giao P2; phần kiểm số P4 đã hoàn tất. Phần cá nhân/exit ticket cần từng người đọc, xác nhận và tự nộp; điểm coach, trình bày/chất vấn, quyền/kênh nộp chi tiết và LMS chưa xác nhận. Repo công khai chỉ giữ mã và số tổng hợp; hồ sơ chi tiết giữ nội bộ. [Danh sách điều kiện chốt](finalization_audit.md).

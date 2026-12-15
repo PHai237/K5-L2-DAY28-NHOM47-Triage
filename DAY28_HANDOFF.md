@@ -18,7 +18,7 @@ Dùng **Dương0230**: `local/review_draft_INTERNAL.json` khớp nguyên byte `b
 
 ## Việc thực sự còn thiếu
 
-Cần **đúng bản P4 Hùng đã làm**, không cần làm lại. Chỉ lấy phần chủ P4 theo mẫu gốc, giữ P1/P2/P3 và nhận xét riêng; các cờ phản biện ngoài phần chủ mục cần đối chiếu theo biên bản thay vì nhập đè toàn mẫu. Mã/evidence thay đổi cần người kiểm đọc lại; không gộp checkbox bằng phép OR khi nội dung đã đổi.
+Bàn giao mới của Dương xác nhận **P4 chưa có quan sát được chấp nhận**; bản tích hàng loạt cũ đã bị loại. Đã hoàn tất kiểm số/phiếu P4, còn Hùng xem 10 mục và Hạ phản biện ít nhất 5. Chỉ lấy phần chủ P4 theo mẫu gốc, giữ P1/P2/P3 và nhận xét riêng; các cờ phản biện ngoài phần chủ mục cần đối chiếu theo biên bản thay vì nhập đè toàn mẫu. Mã/evidence thay đổi cần người kiểm đọc lại; không gộp checkbox bằng phép OR khi nội dung đã đổi.
 
 Giữ mục chưa chắc với số đo, giả thuyết cạnh tranh và phép kiểm phân biệt; không cần bịa nguyên nhân chắc chắn. Đối chiếu ≥5 lượt phản biện/người bằng phạm vi thực, không suy từ tổng 24 cờ. Chốt phần cá nhân và kênh/quyền nộp chi tiết; điểm coach, trình bày/chất vấn và LMS cần xác nhận riêng. [Kiểm điều kiện chốt](report/team/finalization_audit.md).
 

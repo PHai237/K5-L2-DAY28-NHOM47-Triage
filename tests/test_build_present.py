@@ -58,7 +58,7 @@ class PresentationTests(unittest.TestCase):
         self.assertIn('<td>LBL</td><td>10/40</td>', slide)
         self.assertNotIn('<td>LBL</td><td>7/40</td>', slide)
         self.assertIn('cờ không ghi danh tính', slide)
-        self.assertIn('chưa có tệp để gộp', slide)
+        self.assertIn('chưa có quan sát được chấp nhận', slide)
 
 
 if __name__ == '__main__':

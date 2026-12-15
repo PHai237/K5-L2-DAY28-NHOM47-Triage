@@ -44,3 +44,8 @@ T4: chia theo vị trí mẫu gốc P1=1/5/9…, P2=2/6/10…, P3=3/7/11…, P4=
 P1 giữ đủ 10 quan sát nhưng sau góp ý Hùng hiện còn 9/10 xác nhận phụ trách, 1 mục mở lại vì chưa chắc. Đã biên tập bằng chứng 6 mục từ quan sát có thật và xác nhận thêm của Hải, chưa thay người phản biện duyệt bản sửa. Sau đó đã nhập đúng bản nhóm Dương gửi theo yêu cầu Hải; giữ P2/P3 mỗi vai10/10 và chỉ thêm5 cờ phản biện P1 trên P2. Bản trả đủ40 mục là `ban_nhom_sau_Hai_phan_bien.json`, phải gửi kèm nhận xét riêng để không hiểu cờ đã kiểm thành đồng ý nguyên nhân. Không sửa40 evidence/mã/người phụ trách hoặc gộp thêm nhánh khác. Fixes 0 thao tác, 2 ứng viên chưa duyệt; không suy kiểm chéo thành chốt nguyên nhân hay hoàn tất toàn bộ hồ sơ. Xem [tiến độ hiện tại](report/team/review_progress.md).
 
 Hướng dẫn và checklist: [DAY28_HANDOFF.md](DAY28_HANDOFF.md). Đã kiểm tài khoản có quyền Admin với repo công khai. Phương án nộp hồ sơ chi tiết/quyền coach, kết quả T4/T5, đóng góp cá nhân, trình bày và LMS vẫn cần xác nhận theo từng phần.
+
+
+## Bàn giao P2 mới nhất — thay trạng thái P4 cũ
+
+Theo [bàn giao Dương](report/team/handoff_P2_T4.md): Hùng đã phản biện 9 mục P1; Hải 5 mục P2; Dương 10 mục P3. P4 chưa có quan sát được chấp nhận, bản tích hàng loạt cũ bị loại. Phần kiểm số và soạn phiếu 10/10 P4 đã được điều phối hoàn tất, không ghi thành quan sát Hùng. Hùng còn xem 10 mục P4, Hạ phản biện ít nhất 5; giữ riêng xác nhận thảo luận 5 mục P1/người trước đây, không gán lại ID. Thông tin 10/10 P4 và tranh luận Hùng 5 P2/10/10 ở các mốc cũ không dùng để xác nhận tiến độ hiện hành.

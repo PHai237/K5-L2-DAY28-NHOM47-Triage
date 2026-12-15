@@ -37,7 +37,7 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản Dương0230 có 18 MDL, 8 LBL, 12 SNS và 2 PRC, đều là mã tạm. Bản đang giữ có 29 cờ phụ trách và 24 cờ phản biện; P1 là 9/10, P2/P3 mỗi vai 10/10. Bản P4 Hùng đã làm chưa có để gộp, không phải yêu cầu Hùng làm lại. Hải đã kiểm 5 mục P2, còn 2 nhận xét chưa chắc. Cờ không cho biết người phản biện hoặc mức đồng ý nguyên nhân; phải giữ biên bản phạm vi riêng. Nhóm đối chiếu v1/v2 trên cùng GT, support, nhãn và timeline, giữ giả thuyết còn lại cùng phép kiểm phân biệt.
+Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản Dương0230 có 18 MDL, 8 LBL, 12 SNS và 2 PRC, đều là mã tạm. Bản đang giữ có 29 cờ phụ trách và 24 cờ phản biện; P1 là 9/10, P2/P3 mỗi vai 10/10. Bàn giao P2 xác nhận P4 chưa có quan sát được chấp nhận; phần kiểm số đã xong, còn Hùng xem 10 mục và Hạ phản biện ít nhất 5. Hải đã kiểm 5 mục P2, còn 2 nhận xét chưa chắc. Cờ không cho biết người phản biện hoặc mức đồng ý nguyên nhân; phải giữ biên bản phạm vi riêng. Nhóm đối chiếu v1/v2 trên cùng GT, support, nhãn và timeline, giữ giả thuyết còn lại cùng phép kiểm phân biệt.
 
 Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
 

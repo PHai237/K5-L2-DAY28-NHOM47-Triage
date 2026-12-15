@@ -53,3 +53,11 @@ Kiểm lại ba bộ giả lập:24 T3+28 offline+6 dựng slide=58/58 đạt. S
 Lệnh unittest discover toàn thư mục đã gặp1 lỗi nạp test_evalkit vì môi trường chưa có pytest; không cài thêm hoặc thay đổi setup. Kết quả58/58 ở trên là ba bộ giả lập đã chạy riêng, không phải tuyên bố toàn bộ test gốc đều đã chạy.
 
 Đã tạo local/finalization_candidate và ZIP nội bộ:triage chuyển đúng3 trường từ master0230,40/40 đạt checker định dạng; fixes0 thao tác; master/mẫu/nguồn Downloads giữ nguyên byte. Bản xuất kỹ thuật này chưa phải export sau xác nhận40 người kiểm:không bypass cổng xuất,không thêm cờ và final_ready=false. SHA-256/CRC/từng entry kiểm riêng trong gói; không có student_pack,ảnh,điểm LiDAR hoặc nhãn nguồn. Cần gộp đúng bản P4 và xử lý phạm vi phản biện/nhận xét trước chốt. Không tạo tag hoặc xác nhận coach/LMS.
+
+## Nhận nhánh P2 và hoàn tất kiểm số P4
+
+Đã fetch nhánh p2-duong-ban-giao-t4 (0ebf068), nhận báo cáo cá nhân Dương và bàn giao T4. Nguồn này xác nhận P4 chưa có quan sát được chấp nhận; đã sửa lại báo cáo P4/trạng thái nhóm, không tiếp tục suy rằng chỉ thiếu tệp riêng.
+
+Kiểm P4 bằng API chính thức đạt10/10 membership/cùng GT/support/matching so cache, chỉ đọc25 tệp thuộc5 loại số/metadata cho phép; các mở tệp khác bị chặn. Không đọc ảnh/điểm LiDAR, không chạy lệnh T2/T3 hoặc tạo mẫu. Một mục ID ở phía dự đoán được kiểm theo GT thật sự đã ghép trong cửa sổ, tránh nhầm ID dự đoán thành GT; tổng49 lượt episode-frame và50 lượt GT liên quan được báo riêng. Nguồn master và mẫu giữ nguyên byte, không thêm cờ người kiểm/phản biện.
+
+PDF dựng lại6 trang/161705 byte sau đính chính P4; kiểm hồi quy trình bày6/6 đạt. Hồ sơ nội bộ thêm phiếu số P4 và bàn kiểm lọc sẵn vai, chưa phải xác nhận quan sát Hùng hoặc phản biện Hạ. Các mốc PDF/gói cũ phía trên là lịch sử.
