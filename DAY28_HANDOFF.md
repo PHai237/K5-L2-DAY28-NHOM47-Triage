@@ -1,0 +1,68 @@
+# NHOM47 · Điều phối và bàn giao Day 28
+
+Trạng thái 15/12/2026 (GMT+7). Không clone/setup/cài requirements hoặc chạy lại T2/T3/tạo mẫu 40. T3 đã được người dùng chạy offline; phiên AI chỉ đọc báo cáo tổng hợp. Mẫu gốc `ket-qua/sample40.json` được giữ nguyên, không đọc trong AI. Không tạo `triage.json`/`fixes.csv` thật thay nhóm.
+
+Người dùng đã đồng ý phân công và cho phép commit/push bản tiến độ. Đã kiểm repo `PHai237/K5-L2-DAY28-NHOM47-Triage` là PUBLIC, tài khoản hiện tại có quyền ADMIN. Bản push chỉ gồm mã, hồ sơ tổng hợp và PDF; `.gitignore` giữ các bản xuất episode/track ngoài Git. Đây chưa phải hoàn tất lab hoặc nộp hai tag; nơi nộp hồ sơ chi tiết cần coach duyệt.
+
+## P1 — Evaluation
+
+T2: số đếm tổng hợp khớp, recall −3,5945 đpt, precision −0,9732 đpt; IoU 0,5 và consecutive IDSW giữ hướng suy giảm. T3: 19 lát trong 5 phân hoạch, mỗi nhóm GT=6816, TP v1=5683, TP v2=5438. Weighted 7231/8658→6762/8658, −5,4170 đpt. Class 5 mất ròng 210/245 TP giảm; không phải “85,7143% suy giảm do một nguyên nhân”. Kiểm lại các phép tính bằng `audit_aggregates.py`, không đọc pack.
+
+## P2 — Triage và kiểm chứng
+
+`offline_day28.py prepare` chỉ người dùng chạy tại máy nhóm. Script đọc mẫu hiện có, không gọi lấy mẫu lại; kiểm NHOM47/v2/IoU0,3/40 ID duy nhất, kiểm membership trong catalog chính thức. Dùng `load_seq`, `match_all`, `build_episodes`; không thay giao thức. SHA-256 của mẫu được ghi để nhóm đối chiếu trước/sau. Bàn kiểm ở `local/day28_review.html`, không đưa nội dung chi tiết vào AI/Git.
+
+Tất cả mã nguyên nhân và evidence bắt đầu rỗng. Ưu tiên xem trước các mục thiếu support, gần gap hoặc cần phân biệt lỗi mô hình/nhãn; không tự suy đáp án. Số đo nội bộ gồm số điểm, mật độ điểm/m³ theo thể tích hộp, khoảng cách, biến động kích thước/yaw, ID đối ứng, IoU và số track lỗi đồng thời. `co_eps` là số episode chồng khoảng, không đồng nhất với số track có sự kiện tại từng frame. Mật độ từ hộp hiện tại có thể bị sai nếu chính kích thước nhãn sai; số điểm ít không đủ kết luận SNS.
+
+Bàn kiểm còn đối chiếu số match/mất/mới có trên cùng GT giữa v1/v2 trong cửa sổ episode, sau khi kiểm GT giống nhau. Episode phía P chỉ dùng GT thật sự được khớp với dự đoán trong cửa sổ; FP không có GT đối ứng thì ghi rõ không có mẫu số, không biến FP thành FN. Track đồng thời có số L/P riêng; tổng hai phía không phải số vật lý duy nhất. Sửa mã/evidence sẽ xóa xác nhận cũ để người kiểm và phản biện kiểm lại.
+
+| Giả thuyết | Cần đối chiếu trực tiếp offline | Phép đo phân biệt khi còn nhiều khả năng |
+| --- | --- | --- |
+| MDL | v1/v2 cùng GT/frame, support đủ, nhãn ổn định, lỗi class/ID theo track | Giữ GT, so mất/mới có match; kiểm class/khoảng cách tương đương và gap |
+| LBL | LiDAR/ảnh và frame lân cận: size, yaw, class, ID nhãn | Kiểm hộp có bám vật thật; không lấy v2 làm chuẩn; ghi số đo trước/sau |
+| SNS | Mật độ/điểm theo thời gian, khoảng cách và vùng che | So hộp lân cận cùng vùng và hai bản; kiểm liệu thiếu điểm đi cùng sai hộp |
+| PRC | Timeline, timestamps, gap, nhiều track lỗi đồng thời | So tỉ lệ có mẫu số gần/ngoài gap cùng điều kiện; đối chiếu đồng bộ frame |
+
+Chia 10 mục/người theo vị trí mẫu gốc, vòng phản biện như TEAM.md. Bàn kiểm có xác nhận thủ công, xuất bản nháp và nhập lại; không tự ghi localStorage, cần tải nháp thường xuyên. Xuất `triage.json` chính thức chỉ khi 40 mục có mã/evidence số/xác nhận và mỗi vai đã phản biện ≥5 mục người khác. Đặt bản xuất vào `ket-qua/` bằng người dùng; giữ mẫu 40 hiện có. Có thể nhập triage hợp lệ vào thẻ 3 của `error_triage.html`; giữ mã NHOM47, không chọn mẫu mới. Không sao chép số mà chưa đối chiếu. Với mã tạm, ghi giả thuyết còn lại và phép đo phân biệt.
+
+`check --only triage` kiểm schema, đúng mẫu/không trùng/không thiếu, mã hợp lệ, evidence có số; phát hiện cách viết mã tạm thiếu phép đo. Checker không thể chứng minh số là thật hoặc nguyên nhân đúng; coach chấm và đọc bằng chứng. Chưa có kết quả T4 trong phiên này.
+
+## P3 — Sửa nhãn và hai mốc nộp
+
+T1: TEAM.md điền đúng bốn thành viên từ Day26/27; P3 kiêm Điều phối. T5: ưu tiên chỉ các trường hợp đã có bằng chứng LBL trực tiếp và được phản biện; cân nhắc phạm vi ảnh hưởng/độ chắc chắn/chi phí thao tác, không ưu tiên chỉ vì giúp v2 tăng TP. Không tự điền fixes từ loại episode hoặc từ nút đề xuất của giao diện.
+
+Checker mô phỏng membership trên bản sao: delete theo khoảng; merge hai track nhãn không chung frame; split sinh ID `30000 + số thứ tự dòng` (bắt đầu 1), các dòng sau dùng trạng thái đã thay. Đổi thứ tự dòng làm đổi ID split, phải kiểm lại. Size (0,25]m; yaw ±2π rad; class 1–5; frame phải thuộc timeline và track khi thao tác yêu cầu. Tối đa 30 dòng, header chính xác `op,seq,track,a1,a2,a3,a4`. Kiểm thêm tham số thừa và va chạm ID mới (nghiêm hơn UI, cần xử lý thủ công); không sửa dữ liệu nguồn. File chỉ header có thể hợp lệ kỹ thuật nhưng không chứng minh đã làm T5 hoặc không có lỗi nhãn.
+
+Checklist `fixes-d28` (chưa thực hiện):
+
+- [ ] Owner, quyền coach đọc và kênh nộp được Key Coach xác nhận.
+- [ ] Mọi thao tác có căn cứ LiDAR/ảnh offline, số thứ tự và người kiểm/phản biện; ≤30 thao tác.
+- [ ] Kiểm offline và bảng sửa trong UI không lỗi sau mọi thay đổi thứ tự; review mọi ID split.
+- [x] Người dùng cho phép commit/push mã và hồ sơ tổng hợp; dùng danh sách đường dẫn cụ thể, không dùng `git add .`.
+- [ ] Hồ sơ nộp cuối đủ T4/T5 và được chốt; nộp qua nơi nội bộ/private được coach duyệt.
+- [ ] Chốt thời điểm tạo tag nộp sau khi đủ điều kiện; kiểm tag trên GitHub, không tự sửa lại mốc đã nộp.
+
+## P4 — Báo cáo và phần con người còn thiếu
+
+`group_report.md`, `decision.md` và 5 slide chính đã có baseline, lát, weighted và Hold có điều kiện. Slide 4 ghi rõ chưa có thống kê nguyên nhân hoặc thao tác được xác nhận; không dùng 0 thay phần chưa biết. Slide 6 tùy chọn dành cho prototype bonus, chỉ có số giả lập được gắn nhãn rõ. Bốn báo cáo cá nhân theo đúng template, nhận diện thật; phần việc/quan sát/điều học phải do chính người đó xác nhận. Không trả lời exit ticket thay thành viên.
+
+Trước `nop-d28`: bổ sung thống kê MDL/LBL/SNS/PRC đã kiểm (chỉ tổng hợp), căn cứ sửa và điểm coach; cập nhật báo cáo/decision/slide, chốt cá nhân và nơi nộp hồ sơ chi tiết. Người dùng đã cho phép push bản tiến độ, không coi việc đó là bằng chứng T4/T5 đã xong. Repo/tag hoàn tất khác với trình bày, exit ticket và LMS; chưa xác nhận các phần này.
+
+## Lệnh còn lại (người dùng chạy offline)
+
+Lần đầu tạo bàn kiểm, không tạo lại mẫu; sau đó mở file và kiểm T4/T5 trực tiếp:
+
+```powershell
+& .\.venv\Scripts\python.exe -X utf8 .\offline_day28.py prepare
+Start-Process .\local\day28_review.html
+```
+
+Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy prototype bonus nếu muốn:
+
+```powershell
+& .\.venv\Scripts\python.exe -X utf8 .\offline_day28.py check --only triage
+& .\.venv\Scripts\python.exe -X utf8 .\offline_day28.py check
+& .\.venv\Scripts\python.exe -X utf8 .\src\tinh-nang\track_health.py
+```
+
+Chỉ chia sẻ số tổng hợp được coach cho phép trong `local/day28_checks.md`, không chia sẻ bàn kiểm/track thật. `local/` và các bản xuất chi tiết bị Git bỏ qua; tránh mở file thật trong phiên AI. Push bản tiến độ đã được phép; chưa có lệnh tạo tag nộp vì T4/T5 và nơi nộp chi tiết chưa hoàn tất.

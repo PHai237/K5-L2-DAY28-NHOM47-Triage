@@ -20,9 +20,8 @@ triage_data.js
 !/ket-qua/.gitkeep
 !/ket-qua/metrics_repro.md
 !/ket-qua/slices.md
-!/ket-qua/triage.json
-!/ket-qua/sample40.json
-!/ket-qua/fixes.csv
+# Public NHOM47 repo: episode/track exports stay local; submit only through
+# the private/internal destination approved by the coach.
 !/ket-qua/decision.md
 !/ket-qua/present.pdf
 !/ket-qua/cvat_features.md

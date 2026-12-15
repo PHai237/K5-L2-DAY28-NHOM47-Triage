@@ -14,6 +14,18 @@
 
 ---
 
+## Tiến độ NHOM47
+
+T1 đã có danh sách và phân công 4 người; T2/T3 đã có số liệu tổng hợp, weighted recall và báo cáo kiểm chứng. Bộ công cụ offline đạt 49/49 bài kiểm thử giả lập; slide gồm 5 trang chính và 1 trang bonus. Người dùng đã đồng ý phân công và cho phép push bản tiến độ ngày 15/12/2026.
+
+**Chưa hoàn tất toàn bộ lab:** T4 cần phân loại và phản biện mẫu 40; T5 cần căn cứ LiDAR cho thao tác sửa; cá nhân cần ghi phần đã thực hiện/điều học; sau đó cập nhật hồ sơ cuối, nộp và trình bày. Bonus còn cần chạy thật và đo hiệu quả. Không coi kiểm thử công cụ là xác nhận các phần này.
+
+- [Bàn giao P1–P4 và lệnh chạy offline](DAY28_HANDOFF.md).
+- [Đối chiếu rubric](report/team/rubric_status.md) và [kết quả kiểm chứng](report/team/verification.md).
+- [Báo cáo nhóm](report/team/group_report.md), [quyết định có điều kiện](ket-qua/decision.md), [slide PDF](ket-qua/present.pdf).
+
+Repo này công khai: chỉ đưa mã và số tổng hợp đã được phép lên Git. `student_pack/`, `local/` và các bản xuất `sample40.json`, `triage.json`, `fixes.csv` giữ tại máy nhóm; hồ sơ chi tiết nộp qua nơi nội bộ/private do coach duyệt. Chưa tạo các tag nộp `fixes-d28` hoặc `nop-d28`.
+
 ## Bài này làm gì
 
 Đội mô hình phát hành detector + tracker 3D bản v2 và công bố thẻ báo cáo: recall gộp 5 sequence giảm từ 83,4% (v1) xuống 79,8% (v2), IDSW tăng từ 49 lên 94. Nhóm là đội đánh giá độc lập. Nhóm tái lập số liệu, cắt lát, rồi gán nguyên nhân gốc cho một mẫu 40 episode lỗi:
