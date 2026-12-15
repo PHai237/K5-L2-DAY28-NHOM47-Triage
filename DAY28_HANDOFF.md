@@ -1,95 +1,37 @@
-# NHOM47 · Điều phối và bàn giao Day 28
+# Bàn giao Day28 — NHOM47
 
-Trạng thái cập nhật 16/12/2026 (GMT+7). T2/T3 giữ kết quả đã chạy; không setup lại, chạy lại hoặc tạo lại mẫu. Bản phân tích số ban đầu có 40 mã tạm và được kiểm qua API chính thức; mẫu gốc, nhãn nguồn giữ nguyên. Phần xem LiDAR do thành viên thực hiện trực tiếp, tách khỏi kiểm số tự động.
+## Bản đang dùng
 
-Người dùng đã đồng ý phân công và cho phép commit/push bản tiến độ. Đã kiểm repo `PHai237/K5-L2-DAY28-NHOM47-Triage` là PUBLIC, tài khoản hiện tại có quyền ADMIN. Bản push chỉ gồm mã, hồ sơ tổng hợp và PDF; `.gitignore` giữ các bản xuất episode/track ngoài Git. Đây chưa phải hoàn tất lab hoặc nộp hai tag; nơi nộp hồ sơ chi tiết cần coach duyệt.
+Dùng **Dương0230**: `local/review_draft_INTERNAL.json` khớp nguyên byte `ban_nhom_moi_nhat_0230.json` trong Downloads. Biên nhận ở `local/ai_review/current_group_master_receipt_INTERNAL.json`. Không lấy `draft_Hai.json`, bản Hải trả 29/19 hoặc ZIP cũ đè bản này.
 
-## Điều phối hiện tại — nhận bản Dương0230
+40 mục đúng mẫu/schema/evidence số; mã tạm MDL/LBL/SNS/PRC=18/8/12/2. Cờ phụ trách 29/40 (P1=9,P2=10,P3=10,P4=0), cờ phản biện 24/40. P1 đã giữ 10 quan sát và 5 lượt trực tiếp kiểm P2; 1 mục P1 chưa tích, 2 nhận xét P2 chưa chắc được giữ riêng. Không tự gán danh tính từ cờ. [Tổng hợp hiện hành](report/team/current_review_summary.md) là nguồn bảng số cho báo cáo/slide; [numeric_review.md](report/team/numeric_review.md) giữ mốc phân tích ban đầu 18/7/13/2.
 
-Đã nhập nguyên trạng `ban_nhom_moi_nhat_0230.json` từ Downloads. Bản này giữP2/P3 mỗi vai10/10 và5 lượt Hải kiểm P2, bổ sung5 dấu phản biện trên phần P1; tổng29 cờ phụ trách và24 cờ phản biện. P1 vẫn9/10,1 mục chưa chắc;P4=0/10 trong tệp này vì bản riêng chưa nhận được.40 mã/evidence/dấu phụ trách không đổi so với bản Hải đã trả.
+## Phần đã chuẩn bị
 
-Gói tiếp nhận mới ở `local/NHOM47_DAY28_TIEP_NHAN_HOP_NHAT_INTERNAL.zip` dùng bản0230 và nhận xét Hải. Có thể bàn giao người điều phối tiếp nhận để Dương không cần làm lại phần đã xong. Chỉ còn lấy đúng bản P4 để gộp10 mục chủ P4, xử lý mục chưa chắc/nhận xét và chốt fixes/hồ sơ. Không dùng bản29/19 cũ hoặc draft_Hai.json để đè master. Biên nhận master ở `local/ai_review/current_group_master_receipt_INTERNAL.json`.
+- T1: TEAM có đúng 4 thành viên/MSSV, chia đều 10 mục/người; P3 kiêm điều phối.
+- T2: đủ 6 lệnh đã chạy, tử/mẫu số, delta từ số đếm, theo sequence, matching/pooling/IDSW/Frag và độ nhạy. Không chạy lại.
+- T3: 19 lát/5 phân hoạch đều khớp 6816 GT và 5683/5438 TP; audit tổng hợp, weighted và phân tích thời gian đã có. Không chạy lại dữ liệu thật.
+- T4: giữ bản Dương0230 và nhận xét Hải; đã sao lưu trước mọi nhập. Không tạo lại mẫu hoặc tự tích thay người kiểm.
+- T5: giữ fixes 0 thao tác; 2 ứng viên chưa duyệt nằm riêng, nguồn nhãn không đổi.
+- T6: báo cáo, decision, PDF 5 slide chính + 1 bonus, lời dẫn 6 phút, dự thảo cá nhân và exit ticket. Chưa ghi nhận đã trình bày hoặc tự nộp.
+- Bonus: Track Health đọc API chính thức, chỉ đọc; đã có số tổng hợp thật, chưa có precision/thời gian người kiểm tiết kiệm hoặc điểm bonus.
 
-[Kiểm điều kiện chốt](report/team/finalization_audit.md) và [tiến độ hiện tại](report/team/review_progress.md) thay các mô tả mốc cũ bên dưới. Chưa tạo tag hoặc tuyên bố hoàn tất lab/LMS.
+## Việc thực sự còn thiếu
 
-Vai: P1 Phạm Hải; P2 Phạm Văn Dương; P3 Nguyễn Nhật Hạ; P4 Lê Trần Phi Hùng. Mọi mã nguyên nhân vẫn tạm; evidence P1 đã thêm quan sát thực tế do Hải cung cấp, 30 mục khác giữ phân tích số ban đầu; không tự biến ô xác nhận thành bằng chứng đã xem LiDAR. Phần tự xác nhận trong bàn kiểm không phải xác thực danh tính hoặc điểm độ đúng của coach.
+Cần **đúng bản P4 Hùng đã làm**, không cần làm lại. Chỉ lấy phần chủ P4 theo mẫu gốc, giữ P1/P2/P3 và nhận xét riêng; các cờ phản biện ngoài phần chủ mục cần đối chiếu theo biên bản thay vì nhập đè toàn mẫu. Mã/evidence thay đổi cần người kiểm đọc lại; không gộp checkbox bằng phép OR khi nội dung đã đổi.
 
-Mỗi người có [một prompt đầy đủ](prompts/day28/README.md) để dùng trong phiên làm việc riêng. Các prompt chia phạm vi tệp, ghi đúng 10 mục/chu kỳ phản biện, lệnh kiểm và đầu ra bàn giao. Phần số/soạn thảo có thể làm độc lập; phần T4 dùng một bản nhóm theo lượt, không nhập đè nhiều bản toàn mẫu cũ.
+Giữ mục chưa chắc với số đo, giả thuyết cạnh tranh và phép kiểm phân biệt; không cần bịa nguyên nhân chắc chắn. Đối chiếu ≥5 lượt phản biện/người bằng phạm vi thực, không suy từ tổng 24 cờ. Chốt phần cá nhân và kênh/quyền nộp chi tiết; điểm coach, trình bày/chất vấn và LMS cần xác nhận riêng. [Kiểm điều kiện chốt](report/team/finalization_audit.md).
 
-Phiên điều phối đã làm phần kỹ thuật của cả bốn prompt: kiểm 24 hàng số T2/48 tỉ lệ và 4 phép cộng ALL; audit T3; checker T4 40/40, fixes hiện 0/0 và ứng viên 2/2; kiểm PDF 6 trang và định danh/heading của 4 báo cáo, 4 exit ticket. Không chạy lại T2/T3 thật, không xem ảnh/điểm. Phiếu `local/roles/P1/` đến `P4/` có 10 mục phụ trách và 10 mục được giao phản biện mỗi người, evidence tạm và chỗ ghi quan sát ở mốc giao ban đầu; các quan sát P1 mới nằm trong bản nhóm và hồ sơ observation riêng; kèm biên bản kỹ thuật theo vai. Bốn ZIP `<vai>_DAY28_INTERNAL.zip` tại từng thư mục vai chứa prompt và hồ sơ nội bộ tương ứng, đã kiểm nội dung; không push hoặc chia sẻ công khai.
+## Tệp nội bộ
 
-Đã soạn [lời dẫn trình bày](report/team/presentation_notes.md) 360 giây cho 5 slide chính, Q&A 120 giây và kế hoạch demo bonus riêng ≤120 giây. Đây là bản nháp chuẩn bị, không ghi nhận thành viên đã trình bày hoặc kiểm trực tiếp.
+Gói `local/NHOM47_DAY28_TIEP_NHAN_HOP_NHAT_INTERNAL.zip` chứa master0230, nhận xét, mẫu cố định, fixes và ứng viên chưa duyệt cùng biên nhận. Đây là gói tiếp nhận, chưa phải hồ sơ cuối. Các tệp có ID/evidence episode chỉ dùng trong kênh được lớp duyệt, không push lên repo công khai.
 
-## P1 — Evaluation
-
-T2: số đếm tổng hợp khớp, recall −3,5945 đpt, precision −0,9732 đpt; IoU 0,5 và consecutive IDSW giữ hướng suy giảm. T3: 19 lát trong 5 phân hoạch, mỗi nhóm GT=6816, TP v1=5683, TP v2=5438. Weighted 7231/8658→6762/8658, −5,4170 đpt. Class 5 mất ròng 210/245 TP giảm; không phải “85,7143% suy giảm do một nguyên nhân”. Kiểm lại các phép tính bằng `audit_aggregates.py`, không đọc pack.
-
-## P2 — Triage và kiểm chứng
-
-`offline_day28.py prepare` dùng `load_seq`, `match_all`, `build_episodes`, giữ mẫu hiện có và kiểm NHOM47/v2/IoU0,3/40 ID/membership; không đổi giao thức hoặc gọi lấy mẫu lại. Đã chạy trong phạm vi số chi tiết được người dùng xác nhận coach cho phép. SHA-256 mẫu được giữ để đối chiếu. Bàn kiểm chi tiết ở `local/day28_review.html`, không đưa lên repo công khai; phần xem LiDAR do thành viên thực hiện trực tiếp.
-
-Mặc định mã/evidence bắt đầu rỗng; `--draft` nạp phân tích có sẵn nhưng luôn đặt lại xác nhận người kiểm/phản biện. Đây là hành vi khi dựng ban đầu; không chạy lại `prepare --draft` trên bản đã có xác nhận. Bản hiện tại đã hợp nhất 10 quan sát thực tế P1 và giữ nguyên 30 mục khác của bản đã lưu. Có 40 mã tạm để nhóm rà lại: MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Số đo gồm support, mật độ, khoảng cách, size/yaw, ID, IoU và track cùng lỗi; `co_eps` khác số track thực sự có sự kiện trong frame. Ít điểm hoặc mật độ thấp chưa tự phân biệt SNS với hộp nhãn sai.
-
-Bàn kiểm còn đối chiếu số match/mất/mới có trên cùng GT giữa v1/v2 trong cửa sổ episode, sau khi kiểm GT giống nhau. Episode phía P chỉ dùng GT thật sự được khớp với dự đoán trong cửa sổ; FP không có GT đối ứng thì ghi rõ không có mẫu số, không biến FP thành FN. Track đồng thời có số L/P riêng; tổng hai phía không phải số vật lý duy nhất. Sửa mã/evidence sẽ xóa xác nhận cũ để người kiểm và phản biện kiểm lại.
-
-| Giả thuyết | Cần đối chiếu trực tiếp offline | Phép đo phân biệt khi còn nhiều khả năng |
-| --- | --- | --- |
-| MDL | v1/v2 cùng GT/frame, support đủ, nhãn ổn định, lỗi class/ID theo track | Giữ GT, so mất/mới có match; kiểm class/khoảng cách tương đương và gap |
-| LBL | LiDAR/ảnh và frame lân cận: size, yaw, class, ID nhãn | Kiểm hộp có bám vật thật; không lấy v2 làm chuẩn; ghi số đo trước/sau |
-| SNS | Mật độ/điểm theo thời gian, khoảng cách và vùng che | So hộp lân cận cùng vùng và hai bản; kiểm liệu thiếu điểm đi cùng sai hộp |
-| PRC | Timeline, timestamps, gap, nhiều track lỗi đồng thời | So tỉ lệ có mẫu số gần/ngoài gap cùng điều kiện; đối chiếu đồng bộ frame |
-
-Chia 10 mục/người theo vị trí mẫu gốc, vòng phản biện như TEAM.md. Bàn kiểm có xác nhận thủ công, xuất bản nháp và nhập lại; không tự ghi localStorage, cần tải nháp thường xuyên. Xuất `triage.json` chính thức chỉ khi 40 mục có mã/evidence số/xác nhận và mỗi vai đã phản biện ≥5 mục người khác. Đặt bản xuất vào `ket-qua/` bằng người dùng; giữ mẫu 40 hiện có. Có thể nhập triage hợp lệ vào thẻ 3 của `error_triage.html`; giữ mã NHOM47, không chọn mẫu mới. Không sao chép số mà chưa đối chiếu. Với mã tạm, ghi giả thuyết còn lại và phép đo phân biệt.
-
-`check --only triage` đã chạy thật trên tệp nội bộ: 40/40 đúng schema/mẫu, có số và phép đo phân biệt, không trùng/thiếu. Tất cả mã vẫn tạm; đã ghi nhận kiểm chéo theo xác nhận của Hải, chưa có điểm độ đúng từ coach. Không tự đánh dấu ô kiểm. Tổng hợp công khai và giới hạn nằm ở [numeric_review.md](report/team/numeric_review.md).
-
-## P3 — Sửa nhãn và hai mốc nộp
-
-T1: TEAM.md điền đúng bốn thành viên từ Day26/27; P3 kiêm Điều phối. T5: ưu tiên chỉ các trường hợp đã có bằng chứng LBL trực tiếp và được phản biện; cân nhắc phạm vi ảnh hưởng/độ chắc chắn/chi phí thao tác, không ưu tiên chỉ vì giúp v2 tăng TP. Không tự điền fixes từ loại episode hoặc từ nút đề xuất của giao diện.
-
-Đã rà số T5: 2 ứng viên xóa nhãn ngắn gần trùng với track khác nằm riêng trong `local/fixes_candidates.csv`, checker 2/2 đạt. Chưa xác nhận vật/class/ID cần giữ qua dữ liệu trực tiếp nên không áp dụng hoặc đưa vào sửa đã xác nhận. `ket-qua/fixes.csv` hiện chỉ có header, 0 thao tác; không có điểm cải thiện hoặc điểm coach. Nhóm kiểm hai ứng viên trước khi chốt, không coi 0 thao tác là không có lỗi nhãn.
-
-Checker mô phỏng membership trên bản sao: delete theo khoảng; merge hai track nhãn không chung frame; split sinh ID `30000 + số thứ tự dòng` (bắt đầu 1), các dòng sau dùng trạng thái đã thay. Đổi thứ tự dòng làm đổi ID split, phải kiểm lại. Size (0,25]m; yaw ±2π rad; class 1–5; frame phải thuộc timeline và track khi thao tác yêu cầu. Tối đa 30 dòng, header chính xác `op,seq,track,a1,a2,a3,a4`. Kiểm thêm tham số thừa và va chạm ID mới (nghiêm hơn UI, cần xử lý thủ công); không sửa dữ liệu nguồn. File chỉ header có thể hợp lệ kỹ thuật nhưng không chứng minh đã làm T5 hoặc không có lỗi nhãn.
-
-Checklist `fixes-d28` (chưa thực hiện):
-
-- [ ] Owner, quyền coach đọc và kênh nộp được Key Coach xác nhận.
-- [ ] Mọi thao tác có căn cứ LiDAR/ảnh offline, số thứ tự và người kiểm/phản biện; ≤30 thao tác.
-- [ ] Kiểm offline và bảng sửa trong UI không lỗi sau mọi thay đổi thứ tự; review mọi ID split.
-- [x] Người dùng cho phép commit/push mã và hồ sơ tổng hợp; dùng danh sách đường dẫn cụ thể, không dùng `git add .`.
-- [ ] Hồ sơ nộp cuối đủ T4/T5 và được chốt; nộp qua nơi nội bộ/private được coach duyệt.
-- [ ] Chốt thời điểm tạo tag nộp sau khi đủ điều kiện; kiểm tag trên GitHub, không tự sửa lại mốc đã nộp.
-
-## P4 — Báo cáo và phần con người còn thiếu
-
-`group_report.md`, `decision.md` và 5 slide chính có baseline, lát, weighted, phân bố 40 mã tạm và Hold. Slide 4 tách phân tích số khỏi xác nhận trực tiếp. Slide 6 dùng kết quả chạy thật: 347/1763 track có cờ, 2,2833 s; chưa phải số lỗi đúng hoặc thời gian người kiểm tiết kiệm. Bốn báo cáo cá nhân ghi rõ phần kỹ thuật dùng công cụ; bốn bản nháp exit ticket có lý thuyết/số tổng hợp, cần từng người đọc, sửa, xác nhận và tự nộp. Không ghi nhận thay quan sát hay trải nghiệm cá nhân.
-
-Trước `nop-d28`: bổ sung thống kê MDL/LBL/SNS/PRC đã kiểm (chỉ tổng hợp), căn cứ sửa và điểm coach; cập nhật báo cáo/decision/slide, chốt cá nhân và nơi nộp hồ sơ chi tiết. Người dùng đã cho phép push bản tiến độ, không coi việc đó là bằng chứng T4/T5 đã xong. Repo/tag hoàn tất khác với trình bày, exit ticket và LMS; chưa xác nhận các phần này.
-
-## Lệnh còn lại (người dùng chạy offline)
-
-Đã có bản nhóm lưu 10 quan sát P1. Mở bản đã lưu; không chạy `prepare --draft` vì lệnh đó đặt lại xác nhận:
+Mở bàn kiểm đã lưu, không dựng lại bằng prepare --draft vì sẽ đặt lại cờ:
 
 ```powershell
 Start-Process .\local\day28_review.html
 ```
 
-Nếu tab cũ còn mở từ trước hợp nhất, mở tệp mới `local/day28_review_P1_saved.html` để tránh nhầm với nội dung chưa lưu trong tab cũ. Bản hiện tại và lịch sử hợp nhất được mô tả tại [tiến độ kiểm T4](report/team/review_progress.md). Gói ZIP trước `local/NHOM47_DAY28_PEER_CORRECTED_INTERNAL.zip` đã cũ về người/số lượt kiểm; bản P1 bàn giao hiện tại là `local/draft_Hai.json`; các ZIP nháp cũ là ảnh chụp tiến độ trước khi nhận đủ quan sát P1.
+Trước khi dùng `ket-qua/triage.json` để nộp, phải đối chiếu nguồn: tệp đó thuộc mốc phân tích cũ, không phải export cuối của master0230. Bản xuất kỹ thuật hiện hành được chuẩn bị riêng trong `local/finalization_candidate/`, ghi rõ CHƯA NỘP. Không bypass điều kiện xuất của bàn kiểm, không coi checker định dạng là xác nhận con người.
 
-Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy prototype bonus nếu muốn:
-
-```powershell
-& .\.venv\Scripts\python.exe -X utf8 .\offline_day28.py check --only triage
-& .\.venv\Scripts\python.exe -X utf8 .\offline_day28.py check
-& .\.venv\Scripts\python.exe -X utf8 .\src\tinh-nang\track_health.py
-```
-
-`check` đã chạy trên triage 40 mục và fixes 0 thao tác, đạt kiểm kỹ thuật. Sau khi nhóm sửa/xác nhận, chạy lại để kiểm bản cuối. Chỉ chia sẻ số tổng hợp được coach cho phép, không đẩy bàn kiểm/track thật lên repo công khai. Phần kiểm số dùng dữ liệu được cho phép; quan sát LiDAR kiểm riêng. Push mã/tổng hợp được phép; tag nộp chờ phản biện T4, căn cứ T5 và nơi nộp chi tiết.
-
-Gói cục bộ `local/NHOM47_Day28_numeric_DRAFT_INTERNAL.zip` đã được chuẩn bị để nhóm kiểm nội bộ: mẫu gốc, triage 40 mã tạm, fixes 0 thao tác, 2 ứng viên đánh dấu NOT_APPROVED, nhật ký xác nhận còn trống và README. ZIP không có CSV nhãn nguồn/điểm/ảnh, không phải hồ sơ nộp cuối và không được push công khai. Đã kiểm 6 mục ZIP khớp đúng các tệp cục bộ.
-
-Cập nhật cuối 16/12: chỉ dùng bản P1 `local/draft_Hai.json` để bàn giao cho Dương theo chủ mục. Các ZIP nháp trước đã cũ về số lượng kiểm chéo; giữ làm lịch sử, không dùng thay bản bàn giao. Hạ và Dương mỗi người 5 mục P1; chưa ánh xạ ID và chưa biết hai tập trùng nhau hay không. Cần đối chiếu Hùng 5 P2 hay 10/10. Dương hợp nhất bản nhóm, Hải dừng nhập bản khác trong lúc chờ.
-
-Bản bàn giao sau góp ý Hùng: đã biên tập bằng chứng 6 mục từ quan sát có thật; giữ 10 quan sát P1, chỉ 9 mục đang xác nhận, 1 mục chưa chắc đã bỏ tích. Bản draft_Hai.json và SHA-256 đã đổi, thay bản 10/10 trước. Dương đọc lại phần sửa và giữ trạng thái mở cho mục chưa đối chiếu xong; không tự tích cho đủ số. Không nhập các bản khác vào bàn kiểm Hải.
-
-Bàn giao hiện hành sau phản biện P1 là cặp tệp ban_nhom_sau_Hai_phan_bien.json và nhận xét riêng trong Downloads; các hướng dẫn bàn giao draft_Hai.json bên trên là mốc trước khi nhận bản nhóm. Đã giữ40 dòng và mọi evidence/mã/dấu phụ trách. Không gửi chỉ JSON rồi bỏ nhận xét chưa chắc.
+Không setup, cài lại, chạy lại T2/T3 thật hoặc tạo lại sample40. Giữ evalkit/giao diện gốc/template/nguồn. Chỉ commit danh sách mã và hồ sơ tổng hợp đã kiểm; không dùng git add .; chưa tạo tag nộp khi thiếu hồ sơ/kênh chi tiết.

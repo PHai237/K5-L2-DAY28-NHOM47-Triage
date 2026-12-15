@@ -16,6 +16,21 @@ from audit_aggregates import audit
 ROOT=Path(__file__).resolve().parent
 
 
+def parse_review_summary(document):
+    """Read only the public aggregate snapshot, never an episode export."""
+    causes=re.findall(r'^\| (MDL|LBL|SNS|PRC) \| (\d+) \| 40 \|',document,re.M)
+    roles=re.findall(r'^\| (P[1-4]) \| (\d+) \| 10 \| (\d+) \| 10 \|',document,re.M)
+    if (len(causes)!=4 or len(dict(causes))!=4 or
+            sum(int(n) for _,n in causes)!=40):
+        raise ValueError('Invalid current provisional cause table')
+    if (len(roles)!=4 or len({p for p,_,_ in roles})!=4 or
+            any(not 0<=int(n)<=10 for _,a,b in roles for n in (a,b))):
+        raise ValueError('Invalid current review flag table')
+    return dict(causes={c:int(n) for c,n in causes},
+                owners={p:int(a) for p,a,_ in roles},
+                peer_flags_by_owner={p:int(b) for p,_,b in roles})
+
+
 def bar(label, numerator, denominator, color):
     value=100*numerator/denominator
     return f'<div class="bar-row"><span>{html.escape(label)}</span><div class="bar"><i style="width:{value:.6f}%;background:{color}"></i></div><b>{value:.4f}%</b><small>{numerator}/{denominator}</small></div>'
@@ -25,7 +40,7 @@ def slide(number,eyebrow,title,body,source):
     return f'<section class="slide"><header><span>NHOM47 / DAY 28</span><span>{eyebrow}</span></header><h1>{title}</h1>{body}<footer><span>{source}</span><span>{number:02d} / 06 · T4/T5 CHỜ XÁC NHẬN</span></footer></section>'
 
 
-def build_html(summary, numeric_review=None):
+def build_html(summary, numeric_review=None, review_state=None):
     wn,wa,wb=summary['weighted']
     bodies=[]
     bodies.append(slide(1,'GIẢ THUYẾT & PHƯƠNG PHÁP','V2 giảm recall.<br><em>Nguyên nhân chưa chốt.</em>',
@@ -96,6 +111,29 @@ def build_html(summary, numeric_review=None):
 <p>Chưa có kiểm tay/precision hoặc demo trước lớp ≤2 phút. <b>Chưa tuyên bố đủ bonus B.</b></p></aside></div>''',
             'Nguồn: Track Health Monitor chạy trên bảng số; phần quan sát trực tiếp kiểm riêng.')
         bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT') for body in bodies]
+    if review_state is not None:
+        owners=review_state['owners']
+        peers=review_state['peer_flags_by_owner']
+        counts=review_state['causes']
+        owner_total=sum(owners.values())
+        peer_total=sum(peers.values())
+        cause_table='<table><tr><th>Mã tạm</th><th>Episode / mẫu số</th><th>Trong mẫu</th></tr>'+''.join(
+            f'<tr><td>{c}</td><td>{counts[c]}/40</td><td>{100*counts[c]/40:.1f}%</td></tr>' for c in ('MDL','LBL','SNS','PRC'))+'</table>'
+        bodies[0]=bodies[0].replace(
+            'T4: 40 mã tạm; bản P4 báo phụ trách và phản biện 10/10, chờ đối chiếu.',
+            f'T4: bản Dương0230, {owner_total}/40 cờ phụ trách; đang hợp nhất.')
+        bodies[3]=slide(4,'T4 · BẢN NHÓM DƯƠNG0230','Mã tạm và tiến độ được tách riêng.',
+            '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
+            '<p>40/40 mục đúng mẫu, evidence có số. Tỷ lệ trên mẫu ưu tiên không ước lượng nguyên nhân của 245 TP mất.</p></div>'+
+            f'<aside><h2>Phụ trách {owner_total}/40</h2><p>'+ ' · '.join(f'{p}: {owners[p]}/10' for p in ('P1','P2','P3','P4'))+
+            f'</p><p><b>{peer_total}/40 cờ phản biện</b>; cờ không ghi danh tính. Hải đã kiểm 5 mục P2; 2 nhận xét chưa chắc giữ riêng.</p>'+
+            '<p>P4 đã báo hoàn thành ở bản riêng, chưa có tệp để gộp. P1 giữ 1 mục chưa chắc, chưa tích.</p>'+
+            '<hr><p>T5 giữ <b>0 thao tác</b>; 2 ứng viên chưa duyệt, chưa có điểm coach.</p></aside></div>',
+            'Nguồn: current_review_summary.md; không suy cờ thành đồng ý nguyên nhân hoặc người phản biện.')
+        bodies[4]=bodies[4].replace('P4 báo 10/10 phụ trách, 10/10 phản biện; chờ đối chiếu phạm vi',
+            'Gộp bản P4 đã làm; cập nhật báo cáo và kiểm hồ sơ')
+        bodies=[body.replace('P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT','BẢN DƯƠNG0230 · CHƯA CHỐT') for body in bodies]
+        bodies[3]=bodies[3].replace('T4/T5 CHỜ XÁC NHẬN','BẢN DƯƠNG0230 · CHƯA CHỐT')
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 · Day 28 · Đánh giá độc lập</title><style>
@@ -124,7 +162,9 @@ def main(argv=None):
         if set(numeric_review)!=set(('MDL','LBL','SNS','PRC')) or sum(numeric_review.values())!=40:
             raise ValueError('Invalid aggregate provisional cause table')
     path=ROOT/'report/team/present.html'
-    path.write_text(build_html(summary,numeric_review),encoding='utf-8')
+    current_path=ROOT/'report/team/current_review_summary.md'
+    current_review=parse_review_summary(current_path.read_text(encoding='utf-8')) if current_path.is_file() else None
+    path.write_text(build_html(summary,numeric_review,current_review),encoding='utf-8')
     if args.pdf:
         candidates=[shutil.which('chrome'),r'C:\Program Files\Google\Chrome\Application\chrome.exe',
                     r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe']

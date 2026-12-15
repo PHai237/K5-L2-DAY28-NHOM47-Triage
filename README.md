@@ -16,9 +16,9 @@
 
 ## Tiến độ NHOM47
 
-T1 có phân công 4 người; T2/T3 có số tổng hợp và weighted recall. T4 đã có bản phân tích bảng số ban đầu: 40 mã tạm MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Track Health đã chạy bảng số thật, 347/1763 track có cờ. Bộ kiểm thử giả lập đạt 52/52; slide gồm 5 trang chính và 1 bonus. Người dùng cho phép push mã/hồ sơ tổng hợp ngày 15/12/2026.
+T1 đã phân công 4 người; T2/T3 có số tổng hợp, weighted recall và kiểm độ nhạy. Bản nhóm hiện hành là **Dương0230**, không phải bản Hải trả trước đó: 40/40 mục đúng mẫu/schema/evidence số; mã tạm MDL/LBL/SNS/PRC=18/8/12/2. Có29/40 cờ phụ trách (P1=9,P2=10,P3=10,P4=0 trong tệp) và24/40 cờ phản biện. P4 đã báo hoàn thành ở bản riêng, còn nhận đúng tệp để gộp. Xem [bảng tổng hợp hiện hành](report/team/current_review_summary.md).
 
-Hải đã cung cấp quan sát thực tế của đủ 10 mục P1; đã lưu hộ vào bản nháp nhóm theo yêu cầu. Đã kiểm nhất quán số 40/40 mục (262 dòng GT, 330 cặp khớp); Hải xác nhận Hạ và Dương mỗi người đã đối chiếu 5 mục P1 trên lớp, thống nhất và không có ý kiến bổ sung. Đã nhập bản nhóm Dương gửi giữ P2/P3 mỗi vai 10/10; Hải đã trực tiếp kiểm và cung cấp quan sát cho 5 mục P2, đã lưu phần phản biện kèm nhận xét, 2 mục còn chưa chắc. Sau góp ý Hùng đã biên tập bằng chứng 6 mục; P1 giữ 10 quan sát, hiện 9/10 xác nhận và 1 mục chưa chắc được mở lại. Bản trả hiện tại là ban_nhom_sau_Hai_phan_bien.json đủ 40 mục, gửi kèm nhận xét riêng; bản draft_Hai.json trước đó là lịch sử. Xem [tiến độ và bản bàn giao đang dùng](report/team/review_progress.md).
+Hải giữ10 quan sát P1 và5 lượt trực tiếp phản biện P2;1 mục P1 chưa tích,2 nhận xét P2 còn chưa chắc. Không tự gán người phản biện hoặc sự đồng ý nguyên nhân từ cờ boolean. Báo cáo/decision/PDF đã cập nhật theo0230; phân tích ban đầu18/7/13/2 được giữ riêng làm lịch sử. Bộ kiểm thử giả lập đạt58/58 (24 T3,28 offline,6 trình bày); slide gồm5 trang chính+1 bonus. Track Health có347/1763 track được gắn cờ, chưa phải số lỗi thật đã xác nhận.
 
 **Chưa hoàn tất các bước con người:** 40 mã T4 còn tạm, cần phản biện; T5 chọn giữ nhãn (0 thao tác), 2 ứng viên nội bộ cần đối chiếu trực tiếp. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
 

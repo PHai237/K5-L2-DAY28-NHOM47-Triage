@@ -43,3 +43,13 @@ Báo cáo cá nhân và exit ticket còn phần từng người đọc/xác nh�
 Đã nhập đúng byte bản mới0230 từ Downloads.40 ID/mã/evidence/dấu phụ trách không đổi so với bản Hải trả; chỉ5 cờ phản biện P1 tăng, giữ nguyên5 lượt Hải kiểm P2. Tổng hiện29 cờ phụ trách/24 phản biện, P1=9,P2=10,P3=10,P4=0 trong tệp. Mục chưa chắc vẫn chưa tích;10 mục P4 vẫn cần bản riêng, không đổi thành đã làm chỉ dựa vào tổng báo cáo. Nguồn Downloads giữ nguyên; bản19 cờ và biên nhận cũ giữ làm lịch sử.
 
 Đã cập nhật gói tiếp nhận10 entry/18297 byte dùng master0230; kiểm CRC/từng entry và bản master khớp byte nguồn. Đây là bản tiếp nhận để hợp nhất nốt, chưa phải hồ sơ nộp cuối.
+
+## Đồng bộ báo cáo và đóng gói từ0230
+
+Báo cáo nhóm,decision,lời dẫn và PDF hiện dùng cùng mã tạm18/8/12/2,29 cờ phụ trách và24 cờ phản biện. Thêm nguồn [tổng hợp hiện hành](current_review_summary.md); trình dựng slide đọc bảng tổng hợp này, không dùng bảng lịch sử18/7/13/2 khi đã có bản nhóm mới.
+
+Kiểm lại ba bộ giả lập:24 T3+28 offline+6 dựng slide=58/58 đạt. Sáu kiểm mới dùng số tổng hợp giả, phát hiện bảng thiếu/trùng vai hoặc nguyên nhân, tổng sai, cờ vượt giới hạn và hồi quy dùng nhầm thống kê cũ. Audit tổng hợp5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt. PDF6 trang/161654 byte,không có đối tượng ảnh raster; đo Chrome cả6 trang không chạm footer,khoảng cách nhỏ nhất89,94px.
+
+Lệnh unittest discover toàn thư mục đã gặp1 lỗi nạp test_evalkit vì môi trường chưa có pytest; không cài thêm hoặc thay đổi setup. Kết quả58/58 ở trên là ba bộ giả lập đã chạy riêng, không phải tuyên bố toàn bộ test gốc đều đã chạy.
+
+Đã tạo local/finalization_candidate và ZIP nội bộ:triage chuyển đúng3 trường từ master0230,40/40 đạt checker định dạng; fixes0 thao tác; master/mẫu/nguồn Downloads giữ nguyên byte. Bản xuất kỹ thuật này chưa phải export sau xác nhận40 người kiểm:không bypass cổng xuất,không thêm cờ và final_ready=false. SHA-256/CRC/từng entry kiểm riêng trong gói; không có student_pack,ảnh,điểm LiDAR hoặc nhãn nguồn. Cần gộp đúng bản P4 và xử lý phạm vi phản biện/nhận xét trước chốt. Không tạo tag hoặc xác nhận coach/LMS.

@@ -1,7 +1,7 @@
-# Phân tích T4 bằng bảng số và rà T5 — NHOM47
+# Phân tích số ban đầu T4 và rà T5 — NHOM47
 
-Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, giữ P2/P3 mỗi vai 10/10. Hải đã trực tiếp kiểm 5 mục P2 và cung cấp quan sát; đã lưu 5 lượt phản biện, trong đó 2 mục còn chưa chắc. Bản trả đủ 40 mục, chỉ thêm 5 cờ phản biện; P1 phụ trách vẫn 9/10, 1 mục mở lại. Dương tiếp tục hợp nhất và đọc nhận xét riêng, chưa chốt nguyên nhân hoặc hồ sơ cuối.
-Trạng thái bản Hải trước hợp nhất: các số 40 mã tạm dưới đây thuộc bản Hải. Dương giữ việc gộp theo chủ mục; chưa nhập các bản T4 riêng và chưa chốt thống kê nguyên nhân của bản nhóm cuối.
+Bảng 18/7/13/2 và các phân tổ dưới đây là **mốc phân tích số ban đầu**, không phải bản nhóm hiện hành. Bản Dương0230 hiện có 18/8/12/2, 29 cờ phụ trách và 24 cờ phản biện; xem [tổng hợp hiện hành](current_review_summary.md). Giữ mốc này để không ghi đè lịch sử phân tích.
+
 Bản phân tích số đọc bảng hộp/track/episode bằng API chính thức trong phạm vi được cho phép, giữ nguyên mẫu NHOM47 và nguồn số. Phần xem LiDAR/BEV do thành viên thực hiện trực tiếp; các mã tạm cần đối chiếu bằng quan sát, giả thuyết cạnh tranh và phản biện.
 
 ## T4: 40 mục đã được phân tích số
