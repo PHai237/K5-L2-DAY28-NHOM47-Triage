@@ -36,6 +36,21 @@ Tổng cộng **52/52 bài kiểm thử giả lập đạt**. Lượt bổ sung 
 
 Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC; có 0 xác nhận con người và 0 lượt phản biện được ghi nhận, không tự điền thay các vai.
 
+## Bổ sung bốn prompt và thực hiện phần kỹ thuật theo vai
+
+Người dùng yêu cầu một prompt chi tiết cho mỗi thành viên và làm tiếp phần có thể thực hiện. Đã tạo `prompts/day28/README.md` cùng bốn prompt độc lập P1–P4, phân phạm vi tệp và vòng phản biện theo TEAM. Không chạy bốn phiên AI cùng ghi triage hoặc commit; kiểm kỹ thuật trong phiên điều phối, giữ phần kiểm con người chưa xác nhận.
+
+| Vai | Công việc đã thực hiện trong lượt này | Kết quả/giới hạn |
+| --- | --- | --- |
+| P1 | Đối soát độc lập 4 bảng số lịch sử trong metrics bằng phân số; audit báo cáo slices | 24 hàng, 48 tỉ lệ và 4 phép cộng ALL đạt; T3 5 phân hoạch/130 tỉ lệ/30 hàng thời gian đạt. Không chạy lại T2/T3 trên pack. |
+| P2 | Checker trên triage hiện có; tạo phiếu phân công từ mẫu cố định cho cả 4 vai | 40/40 đúng mẫu/schema. Mỗi vai 10 mục phụ trách + 10 mục được giao phản biện; cần kiểm ≥5 mục phản biện. Mã/evidence tạm được giữ, không tạo xác nhận. |
+| P3 | Checker trên fixes hiện có và 2 ứng viên, trạng thái sao chép từ API chính thức | Fixes 0/0, ứng viên 2/2 hợp lệ kỹ thuật; nhãn gốc không sửa, ứng viên vẫn NOT_APPROVED và thiếu căn cứ trực tiếp. |
+| P4 | Soạn lời dẫn slide, kiểm PDF hiện có và hồ sơ cá nhân | 5 slide chính 360 giây + Q&A 120 giây; demo bonus riêng ≤120 giây. PDF vẫn 6 trang/163179 byte/không raster; 4 báo cáo đúng tên/MSSV/heading, 4 exit ticket có 3 câu. Không dựng lại PDF khi slide không đổi, không xác nhận trình bày thay người. |
+
+Phiếu chi tiết và biên bản theo vai nằm ở `local/roles/`, bị Git bỏ qua. Đã đóng 4 gói ZIP nội bộ theo danh sách tệp cụ thể: prompt, phiếu kiểm và kết quả kỹ thuật của đúng vai; kiểm CRC và từng entry khớp byte với nguồn. Không có nhãn nguồn, ảnh hoặc tệp điểm trong ZIP. Các gói có ID/evidence theo episode nên không push/chia sẻ công khai. Prompt và lời dẫn công khai đã kiểm UTF-8, đường dẫn và không chứa ID episode thật trong mẫu.
+
+Lượt này chỉ thêm tài liệu và hồ sơ cục bộ; không đổi mã đánh giá/công cụ, nên không chạy lại 52 kiểm thử giả lập đã đạt ở lượt trước. Các phép kiểm mới là đối soát tài liệu, schema/thứ tự trên bản hiện tại và kiểm gói bàn giao, không phải điểm coach hoặc kiểm trực tiếp của thành viên.
+
 ## Phạm vi phát hành đã được phép
 
 Ngày 15/12/2026, người dùng xác nhận nhóm đồng ý và yêu cầu push. `gh repo view` xác nhận đúng repo NHOM47, visibility PUBLIC, viewerPermission ADMIN, nhánh mặc định main; remote main khớp HEAD ban đầu `38e15f3e0b464d27388055fb0954ebce2ce1908c`. Phát hành theo danh sách tệp cụ thể gồm mã, báo cáo tổng hợp, phân công và PDF; loại `student_pack/`, `local/`, sample/triage/fixes thật khỏi commit. `.gitignore` được cập nhật cho phạm vi repo công khai, không sửa giao thức evalkit. Đồng ý push không được ghi thành xác nhận đã phân loại hoặc xem LiDAR.
@@ -58,6 +73,8 @@ Ngày 15/12/2026, người dùng xác nhận nhóm đồng ý và yêu cầu pus
 - `report/team/rubric_status.md`, `report/team/verification.md`: đối chiếu rubric, kết quả và tồn đọng.
 - `report/team/numeric_review.md`: tổng hợp T4 tạm, rà T5 và benchmark bảng số thật; không chứa ID episode/track.
 - Bốn `report/team/exit_ticket_<MSSV>_<HoTen>.md`: bản nháp lý thuyết/số tổng hợp, từng người đọc/sửa/xác nhận và tự nộp; không ghi nhận trải nghiệm hoặc nộp bài thay cá nhân.
+- `prompts/day28/README.md`, bốn `prompts/day28/P1_...md` đến `P4_...md`: prompt độc lập và cách bàn giao không ghi đè.
+- `report/team/presentation_notes.md`: lời dẫn, lịch nói và câu hỏi chuẩn bị, chưa ghi nhận hoạt động trình bày.
 
 ## Việc bắt buộc cần con người
 

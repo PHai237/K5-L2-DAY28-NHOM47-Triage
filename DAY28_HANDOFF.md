@@ -13,6 +13,12 @@ Người dùng đã đồng ý phân công và cho phép commit/push bản tiế
 
 Vai: P1 Phạm Hải; P2 Phạm Văn Dương; P3 Nguyễn Nhật Hạ; P4 Lê Trần Phi Hùng. Toàn bộ mã/evidence hiện có là phân tích số tạm; không tự biến ô xác nhận thành bằng chứng đã xem LiDAR. Phần tự xác nhận trong bàn kiểm không phải xác thực danh tính hoặc điểm độ đúng của coach.
 
+Mỗi người có [một prompt đầy đủ](prompts/day28/README.md) để dùng trong phiên AI riêng. Các prompt chia phạm vi tệp, ghi đúng 10 mục/chu kỳ phản biện, lệnh kiểm và đầu ra bàn giao. Phần số/soạn thảo có thể làm độc lập; phần T4 dùng một bản nhóm theo lượt, không nhập đè nhiều bản toàn mẫu cũ.
+
+Phiên điều phối đã làm phần kỹ thuật của cả bốn prompt: kiểm 24 hàng số T2/48 tỉ lệ và 4 phép cộng ALL; audit T3; checker T4 40/40, fixes hiện 0/0 và ứng viên 2/2; kiểm PDF 6 trang và định danh/heading của 4 báo cáo, 4 exit ticket. Không chạy lại T2/T3 thật, không xem ảnh/điểm. Phiếu `local/roles/P1/` đến `P4/` có 10 mục phụ trách và 10 mục được giao phản biện mỗi người, evidence tạm và chỗ ghi quan sát còn trống; kèm biên bản kỹ thuật theo vai. Bốn ZIP `<vai>_DAY28_INTERNAL.zip` tại từng thư mục vai chứa prompt và hồ sơ nội bộ tương ứng, đã kiểm nội dung; không push hoặc chia sẻ công khai.
+
+Đã soạn [lời dẫn trình bày](report/team/presentation_notes.md) 360 giây cho 5 slide chính, Q&A 120 giây và kế hoạch demo bonus riêng ≤120 giây. Đây là bản nháp chuẩn bị, không ghi nhận thành viên đã trình bày hoặc kiểm trực tiếp.
+
 ## P1 — Evaluation
 
 T2: số đếm tổng hợp khớp, recall −3,5945 đpt, precision −0,9732 đpt; IoU 0,5 và consecutive IDSW giữ hướng suy giảm. T3: 19 lát trong 5 phân hoạch, mỗi nhóm GT=6816, TP v1=5683, TP v2=5438. Weighted 7231/8658→6762/8658, −5,4170 đpt. Class 5 mất ròng 210/245 TP giảm; không phải “85,7143% suy giảm do một nguyên nhân”. Kiểm lại các phép tính bằng `audit_aggregates.py`, không đọc pack.
