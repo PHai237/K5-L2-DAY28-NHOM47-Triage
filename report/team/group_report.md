@@ -17,7 +17,7 @@ T3 offline đã được người dùng chạy và báo PASS; năm nhóm lát đ
 | SNS tạm | 13 | 40 mục được phân tích số |
 | PRC tạm | 2 | 40 mục được phân tích số |
 
-Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp, nhưng mọi mã đều tạm, đã nhận xác nhận từ Hải về việc Hạ/Dương cùng đối chiếu 10 mục P1 và thống nhất, chưa có chấm độ đúng. Phần phản biện P1 và quan sát phụ trách của ba vai còn lại chưa nhận xác nhận. Đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp; đây không phải kiểm trực tiếp thay thành viên. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
+Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp, nhưng mọi mã đều tạm, đã nhận xác nhận từ Hải về việc Hạ/Dương cùng đối chiếu 10 mục P1 và thống nhất, chưa có chấm độ đúng. P4 đã xác nhận 10/10 mục phụ trách và 10/10 mục phản biện theo bản nháp Hùng tải về; các vai còn lại cần giữ trạng thái chờ xác nhận. Đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp; đây không phải kiểm trực tiếp thay thành viên. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
 
 ## Căn cứ sửa nhãn
 

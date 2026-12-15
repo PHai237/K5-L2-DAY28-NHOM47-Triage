@@ -1,6 +1,6 @@
 # Lời dẫn trình bày Day 28 — NHOM47
 
-Đây là kịch bản nháp dùng với `ket-qua/present.pdf` hiện tại, chưa phải xác nhận đã trình bày. Các vai và thời lượng dưới đây là đề nghị để nhóm luyện nói. Kịch bản chỉ có số tổng hợp; các mã T4 vẫn tạm, T5 chưa có căn cứ trực tiếp và điểm coach. Khi có kết quả mới, phải cập nhật báo cáo/slide trước rồi sửa lời dẫn tương ứng.
+Đây là kịch bản nháp dùng với `ket-qua/present.pdf` hiện tại, chưa phải xác nhận đã trình bày. Các vai và thời lượng dưới đây là đề nghị để nhóm luyện nói. Kịch bản chỉ có số tổng hợp; các mã T4 vẫn tạm, P4 đã xác nhận 10/10 phụ trách và 10/10 phản biện, còn T5 chưa có căn cứ trực tiếp và điểm coach. Khi có kết quả mới, phải cập nhật báo cáo/slide trước rồi sửa lời dẫn tương ứng.
 
 | Slide | Người nói đề nghị | Thời gian | Nội dung |
 | --- | --- | --- | --- |

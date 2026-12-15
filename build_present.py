@@ -75,7 +75,7 @@ def build_html(summary, numeric_review=None):
     if numeric_review is not None:
         counts=numeric_review
         bodies[0]=bodies[0].replace('T4/T5: chưa có kết quả xác nhận.',
-            'T4: 40 mã tạm từ bảng số.<br>T5: 0 thao tác; 2 ứng viên chờ kiểm.').replace('T3: người dùng chạy offline, đã kiểm số tổng hợp.',
+            'T4: 40 mã tạm từ bảng số; P4 đã xác nhận 10/10 phụ trách và 10/10 phản biện.<br>T5: 0 thao tác; 2 ứng viên chờ kiểm.').replace('T3: người dùng chạy offline, đã kiểm số tổng hợp.',
             'T3: offline, đã kiểm số tổng hợp.')
         cause_table='<table><tr><th>Mã tạm</th><th>Episode / mẫu số</th><th>Trong mẫu</th></tr>'+''.join(
             f'<tr><td>{c}</td><td>{counts[c]}/40</td><td>{100*counts[c]/40:.1f}%</td></tr>' for c in ('MDL','LBL','SNS','PRC'))+'</table>'
