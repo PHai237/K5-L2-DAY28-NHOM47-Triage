@@ -25,7 +25,7 @@ def slide(number,eyebrow,title,body,source):
     return f'<section class="slide"><header><span>NHOM47 / DAY 28</span><span>{eyebrow}</span></header><h1>{title}</h1>{body}<footer><span>{source}</span><span>{number:02d} / 06 · T4/T5 CHỜ XÁC NHẬN</span></footer></section>'
 
 
-def build_html(summary):
+def build_html(summary, numeric_review=None):
     wn,wa,wb=summary['weighted']
     bodies=[]
     bodies.append(slide(1,'GIẢ THUYẾT & PHƯƠNG PHÁP','V2 giảm recall.<br><em>Nguyên nhân chưa chốt.</em>',
@@ -72,6 +72,30 @@ def build_html(summary):
 <div class="big">2 / 3</div><p>track có cờ</p><p>1 size jump · 1 yaw jump<br>1 khoảng thiếu frame · 1 IDSW</p>
 <p>+179° → −179°: lệch 2°, không cảnh báo.</p><hr><p>Chưa chạy dữ liệu thật, đo hiệu quả trước/sau hoặc demo trước lớp. <b>Chưa tuyên bố đạt bonus B.</b></p></aside></div>''',
         'src/tinh-nang/track_health.py · số trên slide này hoàn toàn giả lập, không phải kết quả lab.'))
+    if numeric_review is not None:
+        counts=numeric_review
+        bodies[0]=bodies[0].replace('T4/T5: chưa có kết quả xác nhận.',
+            'T4: 40 mã tạm từ bảng số.<br>T5: 0 thao tác; 2 ứng viên chờ kiểm.').replace('T3: người dùng chạy offline, đã kiểm số tổng hợp.',
+            'T3: offline, đã kiểm số tổng hợp.')
+        cause_table='<table><tr><th>Mã tạm</th><th>Episode / mẫu số</th><th>Trong mẫu</th></tr>'+''.join(
+            f'<tr><td>{c}</td><td>{counts[c]}/40</td><td>{100*counts[c]/40:.1f}%</td></tr>' for c in ('MDL','LBL','SNS','PRC'))+'</table>'
+        bodies[3]=slide(4,'T4 BẢNG SỐ & RÀ T5','40 mục đã có bằng chứng số.',
+            '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
+            '''<p>Giữ mẫu NHOM47, 40/40 evidence có số, giả thuyết cạnh tranh và phép kiểm tiếp theo.</p>
+<p>Trong một cửa sổ 7 frame: 6/92 dự đoán khớp cùng frame, 92/92 khớp nhãn frame trước. Chỉ là chẩn đoán PRC; không đổi baseline, chưa bù ego.</p></div>
+<aside><h2>Giới hạn cần giữ</h2><p>Cả 40 mã đều <b>tạm từ Codex</b>; chưa có phản biện trực tiếp của thành viên hoặc điểm coach.</p>
+<p>T5 chọn <b>0 thao tác</b>; 2 ứng viên nội bộ chưa đủ căn cứ giữ/xóa ID. Nhãn nguồn không đổi.</p>
+<hr><p>Không xem ảnh LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
+            'Nguồn: numeric_review.md; tệp episode chi tiết chỉ lưu ở máy nhóm, không công khai.')
+        bodies[5]=slide(6,'BONUS · ĐÃ CHẠY BẢNG SỐ THẬT','Track Health Monitor',
+            '''<div class="columns"><div><p class="lead">Cờ để ưu tiên kiểm,<br>không phải lỗi nhãn đã xác nhận.</p>
+<div class="hypotheses"><div><b>SIZE</b><p>398 chuyển tiếp tỉ số &gt;1,3</p></div><div><b>YAW</b><p>137 chuyển tiếp góc quấn &gt;90°</p></div><div><b>CONTINUITY</b><p>2 khoảng thiếu frame</p></div><div><b>ID</b><p>94 lần đổi pred ID phía GT</p></div></div>
+<p>Một lượt: <b>2,2833 s</b> · <b>772,14 track/s</b>, gồm đọc/matching/xuất HTML. Không phải thời gian người kiểm tiết kiệm.</p></div>
+<aside><h2>5 sequence · bảng số thật</h2><div class="big">347 / 1763</div><p>track có ít nhất một cờ</p>
+<p>Cờ có thể chồng lặp. Báo cáo track chỉ lưu trong local/; không sửa evalkit hoặc nhãn.</p><hr>
+<p>Chưa có kiểm tay/precision hoặc demo trước lớp ≤2 phút. <b>Chưa tuyên bố đủ bonus B.</b></p></aside></div>''',
+            'Nguồn: Track Health Monitor chạy thật sau xác nhận phạm vi AI; không xem ảnh LiDAR.')
+        bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','T4 SỐ · CHỜ KIỂM TRỰC TIẾP') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 · Day 28 · Đánh giá độc lập</title><style>
@@ -93,8 +117,14 @@ def main(argv=None):
     parser.add_argument('--pdf',action='store_true')
     args=parser.parse_args(argv)
     summary=audit((ROOT/'ket-qua/slices.md').read_text(encoding='utf-8'))
+    review_path=ROOT/'report/team/numeric_review.md'
+    numeric_review=None
+    if review_path.is_file():
+        numeric_review={c:int(n) for c,n in re.findall(r'^\| (MDL|LBL|SNS|PRC) \| (\d+) \| 40 \|',review_path.read_text(encoding='utf-8'),re.M)}
+        if set(numeric_review)!=set(('MDL','LBL','SNS','PRC')) or sum(numeric_review.values())!=40:
+            raise ValueError('Invalid aggregate provisional cause table')
     path=ROOT/'report/team/present.html'
-    path.write_text(build_html(summary),encoding='utf-8')
+    path.write_text(build_html(summary,numeric_review),encoding='utf-8')
     if args.pdf:
         candidates=[shutil.which('chrome'),r'C:\Program Files\Google\Chrome\Application\chrome.exe',
                     r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe']

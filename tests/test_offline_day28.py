@@ -234,5 +234,19 @@ document.body.setAttribute('data-synthetic-test',JSON.stringify({blockedEmpty,ex
                 status=offline.main(['check','--only','triage','--sample',str(path),'--out',str(path)])
             self.assertEqual(status,2);self.assertEqual(path.read_text(encoding='utf-8'),content)
 
+    def test_apply_draft_preserves_answers_but_resets_human_checks(self):
+        items=[dict(ep=ep,checked=True,peer_checked=True) for ep in sample()['sample']]
+        answers=triage()
+        for answer in answers:answer.update(checked=True,peer_checked=True)
+        result=offline.apply_draft(items,answers,sample())
+        self.assertEqual(len(result),40)
+        self.assertTrue(all(r['root_cause']=='MDL' and r['evidence'] for r in result))
+        self.assertTrue(all(not r['checked'] and not r['peer_checked'] for r in result))
+
+    def test_apply_draft_rejects_incomplete_or_wrong_queue(self):
+        items=[dict(ep=ep) for ep in sample()['sample']]
+        with self.assertRaises(ValueError):offline.apply_draft(items,triage()[:-1],sample())
+        with self.assertRaises(ValueError):offline.apply_draft(items[:-1],triage(),sample())
+
 
 if __name__=='__main__':unittest.main()

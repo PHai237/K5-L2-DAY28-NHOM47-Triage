@@ -16,13 +16,14 @@
 
 ## Tiến độ NHOM47
 
-T1 đã có danh sách và phân công 4 người; T2/T3 đã có số liệu tổng hợp, weighted recall và báo cáo kiểm chứng. Bộ công cụ offline đạt 49/49 bài kiểm thử giả lập; slide gồm 5 trang chính và 1 trang bonus. Người dùng đã đồng ý phân công và cho phép push bản tiến độ ngày 15/12/2026.
+T1 có phân công 4 người; T2/T3 có số tổng hợp và weighted recall. T4 đã được Codex phân tích bảng số theo phạm vi coach cho phép do người dùng xác nhận: 40 mã tạm MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Track Health đã chạy bảng số thật, 347/1763 track có cờ. Bộ kiểm thử giả lập đạt 51/51; slide gồm 5 trang chính và 1 bonus. Người dùng cho phép push mã/hồ sơ tổng hợp ngày 15/12/2026.
 
-**Chưa hoàn tất toàn bộ lab:** T4 cần phân loại và phản biện mẫu 40; T5 cần căn cứ LiDAR cho thao tác sửa; cá nhân cần ghi phần đã thực hiện/điều học; sau đó cập nhật hồ sơ cuối, nộp và trình bày. Bonus còn cần chạy thật và đo hiệu quả. Không coi kiểm thử công cụ là xác nhận các phần này.
+**Chưa hoàn tất các bước con người:** 40 mã T4 còn tạm, cần phản biện; T5 chọn giữ nhãn (0 thao tác), 2 ứng viên nội bộ cần đối chiếu trực tiếp. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Không coi phân tích của AI hoặc checker PASS là hoạt động thủ công đã diễn ra.
 
 - [Bàn giao P1–P4 và lệnh chạy offline](DAY28_HANDOFF.md).
 - [Đối chiếu rubric](report/team/rubric_status.md) và [kết quả kiểm chứng](report/team/verification.md).
 - [Báo cáo nhóm](report/team/group_report.md), [quyết định có điều kiện](ket-qua/decision.md), [slide PDF](ket-qua/present.pdf).
+- [Tổng hợp phân tích số T4/T5 và chạy bonus thật](report/team/numeric_review.md).
 
 Repo này công khai: chỉ đưa mã và số tổng hợp đã được phép lên Git. `student_pack/`, `local/` và các bản xuất `sample40.json`, `triage.json`, `fixes.csv` giữ tại máy nhóm; hồ sơ chi tiết nộp qua nơi nội bộ/private do coach duyệt. Chưa tạo các tag nộp `fixes-d28` hoặc `nop-d28`.
 

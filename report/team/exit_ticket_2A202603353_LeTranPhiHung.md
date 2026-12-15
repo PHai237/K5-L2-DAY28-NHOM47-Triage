@@ -1,0 +1,17 @@
+# Exit ticket — Lê Trần Phi Hùng, nhóm NHOM47
+
+MSSV: 2A202603353. Bản nháp lý thuyết/số tổng hợp do Codex hỗ trợ; thành viên tự đọc, sửa và xác nhận, chưa nộp exit ticket hoặc ghi nhận trải nghiệm cá nhân.
+
+1. Một phép đo phân biệt lỗi do nhãn với lỗi do mô hình khi cả hai cùng cho ra một episode miss, và vì sao:
+
+Em sẽ kết hợp ba phép đối chiếu: cùng GT ở v1/v2, support/độ ổn định nhãn và vị trí lỗi so với gap. Cần bằng chứng độc lập từ vật thật trước khi kết luận nhãn sai; tỉ lệ recall giảm chỉ cho biết hành vi đo được, chưa chỉ ra nguyên nhân.
+
+2. Vì sao dùng episode thay cho từng frame lỗi làm đơn vị phân tích? Ví dụ trong dữ liệu của nhóm mà đếm theo frame cho kết luận khác với đếm theo episode:
+
+Episode gom các frame cùng loại/cùng track thành một diễn biến lỗi, giúp tránh để một lỗi kéo dài lấn át các lỗi khác khi chỉ đếm frame. Trong mẫu nhóm: id có 18 episode/22 lượt episode-frame; size có 5 episode/34 lượt. Đếm episode thì id nhiều hơn, đếm lượt frame thì size nhiều hơn. Các lượt có thể chồng nhau, không coi là số frame duy nhất hoặc GT độc lập.
+
+3. Một kết luận của nhóm mà bạn chưa chắc chắn, và phép đo nào sẽ làm nó chắc chắn hơn:
+
+Chưa đủ chứng cứ quy 245 TP mất cho từng nguyên nhân từ tỉ lệ mẫu 40. Em sẽ yêu cầu phương pháp so cùng GT/frame, giải thích mẫu ưu tiên và đối chiếu trực tiếp trước khi thay Hold bằng Release hoặc Rework.
+
+Nguồn tổng hợp: [numeric_review.md](numeric_review.md), [báo cáo nhóm](group_report.md).

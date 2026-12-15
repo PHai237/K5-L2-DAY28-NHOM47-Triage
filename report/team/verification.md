@@ -1,25 +1,40 @@
 # Kiểm chứng kỹ thuật và danh sách hồ sơ — NHOM47
 
-Ngày 15/12/2026 (GMT+7). Chỉ dùng mã nguồn công khai, số tổng hợp đã được người dùng cung cấp/chạy offline và dữ liệu giả lập. Không đọc `student_pack`, `sample40.json`, `triage.json`, `fixes.csv` thật, ảnh LiDAR hoặc dữ liệu chi tiết trong AI. Không setup/cài thư viện/chạy lại T2/T3 thật/tạo lại mẫu 40. Lượt chuẩn bị trước chưa commit/push/tag; lượt tiếp tục đã được người dùng cho phép commit/push mã và hồ sơ tổng hợp, chưa tạo tag nộp.
+Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng hợp/giả lập. Sau đó người dùng xác nhận coach cho AI đọc số chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR: đã đọc bảng số bằng API, phân tích mẫu 40 và tạo triage mã tạm, fixes 0 thao tác. Không mở ảnh, tệp điểm BEV hoặc trình xem LiDAR. Không setup/cài thư viện/chạy lại T2/T3 thật/tạo lại mẫu. Người dùng đã cho phép push mã/hồ sơ tổng hợp; bản trước đã đẩy ở commit `efd6a22`, không có tag nộp.
 
 ## Kết quả đã chạy
 
 | Phép kiểm | Kết quả | Giới hạn |
 | --- | --- | --- |
 | `python tests/test_run_t3.py -q` bằng `.venv` | 24/24 đạt | Dữ liệu giả lập; không xác nhận pack thật |
-| `python tests/test_offline_day28.py -q` bằng `.venv` | 25/25 đạt | Dữ liệu giả lập; không xác nhận T4/T5 thật |
+| `python tests/test_offline_day28.py -q` bằng `.venv` | 27/27 đạt | Giả lập; có thêm kiểm nhập draft và đặt lại xác nhận người kiểm/phản biện |
 | JavaScript bàn kiểm, Node `--check` | Đạt trong bộ test offline | Kiểm cú pháp mã sinh, không phải mọi hành vi trình duyệt |
 | Trình duyệt Chrome trên 40 mục giả lập | Đạt trong bộ test offline | Chặn thiếu xác nhận; xuất đúng schema; sửa nội dung làm mất xác nhận cũ |
 | Parity checker fixes với `fixErrors/checkFixRows` giao diện gốc | Đạt trên chuỗi giả lập merge/split/yaw/ID không còn tồn tại | Không chứng minh mọi trường hợp hoặc chất lượng sửa nhãn; tham số thừa/va chạm ID được kiểm nghiêm hơn UI |
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
 | `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF 6 trang, 163608 byte, 5 slide chính + 1 bonus; không ảnh raster | Không thay xác nhận trình bày/T4/T5 |
-| Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; đã xem ảnh slide 3 và 6 | Ảnh xem trước từ HTML số tổng hợp/giả lập, không phải ảnh LiDAR |
+| `build_present.py --pdf` | PDF 6 trang, 163179 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
+| Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; đã xem ảnh cập nhật slide 4 và 6 | Ảnh xem trước chỉ là bảng/thống kê tổng hợp, không phải ảnh LiDAR |
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
 
-Tổng cộng **49/49 bài kiểm thử giả lập đạt**, đã chạy lại trước khi chuẩn bị push. Không chạy `tests/test_evalkit.py` vì có bài có thể tự đọc pack thật. Cảnh báo Git LF→CRLF ở Markdown chỉ là chuẩn hóa xuống dòng, không phải lỗi test. `local/` được kiểm là ignored. Tệp mẫu 40 đã có từ trước; không mở, stage hoặc sửa tệp này trong phiên, đã bổ sung ignore cho bản xuất chi tiết vì repo công khai.
+Tổng cộng **51/51 bài kiểm thử giả lập đạt**. Không chạy toàn bộ `tests/test_evalkit.py` hoặc lệnh T2/T3 thật; chỉ chạy các phép đối chiếu cần cho T4/bonus trong phạm vi mới. Cảnh báo Git LF→CRLF ở Markdown là chuẩn hóa xuống dòng. `local/` và các bản xuất chi tiết đều ignored, không stage/push. Tệp mẫu gốc đã đọc trong phạm vi được phép, SHA-256 không đổi; nhãn nguồn giữ nguyên.
+
+## Kiểm trên số liệu thật trong phạm vi mới
+
+| Phép kiểm | Kết quả | Giới hạn |
+| --- | --- | --- |
+| `offline_day28.py prepare --draft ket-qua/triage.json` | Dựng bàn kiểm từ mẫu gốc và 40 mã/evidence số, đặt lại mọi xác nhận trực tiếp/phản biện | Không tạo mẫu mới, không xác nhận thay con người |
+| `offline_day28.py check --only triage` và `check` | 40/40 mục đúng mẫu/schema/evidence số, không thiếu/trùng; fixes 0/0 thao tác hợp lệ | T4 đều mã tạm; không phải độ đúng coach hoặc chứng cứ đã kiểm LiDAR |
+| Hai ứng viên sửa nội bộ | 2/2 qua checker thứ tự; không đưa vào fixes đã chọn | Cần xác định vật/class/ID giữ; không áp dụng vào nguồn |
+| Track Health Monitor trên 5 sequence | 1763 track; 347 có cờ; size=398, yaw=137, thiếu frame=2, IDSW=94 | Cờ không đồng nghĩa lỗi nhãn; một track có thể nhiều cờ |
+| Một lượt có đo thời gian | 2,2833 s, 772,14 track/s gồm đọc/matching/xuất HTML | Một lượt trên máy hiện tại, không phải precision hoặc thời gian người kiểm tiết kiệm |
+| Phép thử PRC chẩn đoán | Cùng 92 dự đoán trong cửa sổ 7 frame: 6/92 khớp nhãn cùng frame, 92/92 khớp nhãn frame trước | Mẫu số phía dự đoán; chưa bù ego, không sửa matching/baseline hoặc kết luận chắc chắn lệch frame |
+| SHA-256 nguồn số và mẫu | 25 tệp CSV/ego giữ nguyên; mẫu cố định giữ nguyên | Chỉ băm tệp số được phép, không đọc/băm ảnh hoặc điểm BEV |
+| Gói nháp nội bộ | ZIP 6 mục, 8327 byte; `testzip` đạt và nội dung khớp byte với tệp cục bộ | Có ID nội bộ, không push; fixes ứng viên tách khỏi fixes 0 thao tác; không phải hồ sơ cuối |
+
+Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC; có 0 xác nhận con người và 0 lượt phản biện được ghi nhận, không tự điền thay các vai.
 
 ## Phạm vi phát hành đã được phép
 
@@ -41,9 +56,11 @@ Ngày 15/12/2026, người dùng xác nhận nhóm đồng ý và yêu cầu pus
 - `build_present.py`, `report/team/present.html`, `ket-qua/present.pdf`: nguồn và PDF 6 slide.
 - `ket-qua/cvat_features.md`, `src/tinh-nang/track_health.py`, `src/tinh-nang/README.md`: 6 đề xuất và prototype bonus đã kiểm giả lập.
 - `report/team/rubric_status.md`, `report/team/verification.md`: đối chiếu rubric, kết quả và tồn đọng.
+- `report/team/numeric_review.md`: tổng hợp T4 tạm, rà T5 và benchmark bảng số thật; không chứa ID episode/track.
+- Bốn `report/team/exit_ticket_<MSSV>_<HoTen>.md`: bản nháp lý thuyết/số tổng hợp, từng người đọc/sửa/xác nhận và tự nộp; không ghi nhận trải nghiệm hoặc nộp bài thay cá nhân.
 
 ## Việc bắt buộc cần con người
 
-P2 kiểm 40 mục cố định, mã/bằng chứng thật và giả thuyết cạnh tranh; cả nhóm phản biện ít nhất 5 mục/người. P3 kiểm LiDAR/ảnh trực tiếp từng sửa, hoàn thiện ≤30 thao tác, chạy checker và nhận điểm coach. P4 cập nhật số nguyên nhân đã xác nhận, căn cứ T5, điều kiện quyết định và slide; từng thành viên xác nhận đóng góp/điều học. Key Coach xác nhận nơi nộp chi tiết và quyền truy cập, chốt hồ sơ cuối trước các tag nộp. Trình bày, chất vấn, exit ticket và LMS vẫn chưa xác nhận. Bonus B còn cần chạy thật, đo hiệu quả và demo ≤2 phút.
+P2 cùng nhóm rà lại 40 mã tạm, phản biện ít nhất 5 mục/người và chốt giả thuyết còn cạnh tranh. P3 kiểm trực tiếp hai ứng viên và các tình huống LBL, chỉ chuyển sửa đã có căn cứ vào fixes, nhận điểm coach. Cá nhân đọc/sửa/xác nhận báo cáo và bản nháp exit ticket, không nhận phần Codex làm thành quan sát của mình. Key Coach xác nhận nơi nộp chi tiết/quyền truy cập; chốt hồ sơ trước tag. Trình bày, chất vấn và LMS chưa xác nhận. Bonus đã chạy bảng số thật, còn kiểm tay/đo hiệu quả người kiểm và demo ≤2 phút.
 
 Các lệnh tiếp theo nằm trong [DAY28_HANDOFF.md](../../DAY28_HANDOFF.md); không yêu cầu chạy lại các bước đã hoàn thành.

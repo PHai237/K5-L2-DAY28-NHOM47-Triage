@@ -16,4 +16,6 @@ Ngưỡng: tỉ số bất kỳ kích thước `l,w,h` giữa hai dòng liên ti
 
 Demo có 3 track: 2 track có cờ; đúng 1 size jump, 1 yaw jump, 1 khoảng thiếu frame và 1 IDSW. Chuyển yaw +179° → −179° chỉ lệch 2°, không cảnh báo. Đây là số đo kiểm thử, không phải hiệu quả trên dữ liệu lab.
 
-Đối chiếu bonus B: đã có mã và demo giả lập; **chưa** chạy trên dữ liệu thật, chưa đo trước/sau hoặc đối chiếu đếm tay, chưa demo ≤2 phút trước lớp. Chưa tuyên bố đạt +6 điểm. Khi chạy thật, nhóm ghi tổng track/cờ, số cờ đúng qua kiểm tay và thời gian kiểm; chỉ chia sẻ số tổng hợp được coach duyệt.
+Đã chạy trên bảng số thật sau khi người dùng xác nhận coach cho phép: 1763 track, 347 có cờ; size=398, yaw=137, khoảng thiếu=2, IDSW=94. Lượt có ghi thời gian: 2,2833 s, 772,14 track/s gồm đọc/matching/xuất báo cáo; không phải thời gian người kiểm tiết kiệm hoặc precision. Báo cáo chi tiết vẫn ở local/, không đưa lên repo công khai.
+
+Đối chiếu bonus B: mã, demo giả lập và chạy bảng số thật đã có; chưa có đối chiếu đếm tay, thời gian người kiểm trước/sau hoặc demo ≤2 phút trước lớp. Chưa tuyên bố đủ điều kiện +6 điểm; chỉ bổ sung số tổng hợp được coach duyệt sau kiểm trực tiếp.

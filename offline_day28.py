@@ -287,7 +287,7 @@ body{font:16px system-ui;max-width:1150px;margin:32px auto;background:#f5f7fa;co
 </style><h1>NHOM47 · Kiểm chứng T4 tại máy nhóm</h1>
 <p>Dữ liệu nội bộ: không tải trang này hoặc nội dung từng episode vào AI/Git. Mẫu gốc không thay đổi.
 Không tự lưu trình duyệt: tải bản nháp thường xuyên và nhập lại khi tiếp tục.</p>
-<p>SHA-256 mẫu gốc: HASH</p><p>Tất cả mã nguyên nhân và bằng chứng bắt đầu rỗng. Thứ tự ưu tiên chỉ để kiểm trước, không gợi ý đáp án.
+<p>SHA-256 mẫu gốc: HASH</p><p>DRAFT_STATUS Thứ tự ưu tiên chỉ để kiểm trước, không gợi ý đáp án.
 MDL/LBL/SNS/PRC phải được phân biệt bằng số đo của từng episode. Dùng thẻ 3/4 của error_triage.html để xem trực tiếp; không bấm lấy mẫu mới.</p>
 <button id="draft">Tải bản nháp nội bộ</button><input id="import" type="file" accept=".json">
 <button id="export">Xuất triage.json sau kiểm chứng</button><span id="status"></span><div id="list"></div>
@@ -311,11 +311,26 @@ function status(){document.querySelector('#status').textContent=`Đã kiểm có
 function download(name,obj){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 document.querySelector('#draft').onclick=()=>download('review_draft_INTERNAL.json',items.map(e=>({ep:e.ep,root_cause:e.root_cause,evidence:e.evidence,checked:!!e.checked,peer_checked:!!e.peer_checked})));
 document.querySelector('#import').onchange=async ev=>{try{const incoming=JSON.parse(await ev.target.files[0].text());if(!Array.isArray(incoming)||new Set(incoming.map(e=>e.ep)).size!==incoming.length)throw Error();const byId=new Map(items.map(e=>[e.ep,e]));if(incoming.some(e=>!byId.has(e.ep)||typeof e.evidence!=='string'||!['','MDL','LBL','SNS','PRC'].includes(e.root_cause)))throw Error();if(items.some(e=>e.evidence||e.root_cause)&&!confirm('Nhập bản nháp sẽ thay các trường trùng. Đã tải bản hiện tại?'))return;for(const e of incoming){const dest=byId.get(e.ep);Object.assign(dest,{root_cause:e.root_cause,evidence:e.evidence,checked:e.checked===true,peer_checked:e.peer_checked===true})}draw()}catch(e){alert('Bản nhập không hợp lệ; giữ nguyên dữ liệu.')}};
-document.querySelector('#export').onclick=()=>{if(!items.every(valid)){alert('Cần đủ 40 mục được người kiểm xác nhận, mã hợp lệ và bằng chứng có số.');return}if(['P1','P2','P3','P4'].some(p=>items.filter(e=>e.peer===p&&e.peer_checked).length<5)){alert('Mỗi người cần phản biện ít nhất 5 episode của người khác.');return}download('triage.json',items.slice().sort((a,b)=>a.position-b.position).map(e=>({ep:e.ep,root_cause:e.root_cause,evidence:e.evidence.trim()})))};draw();</script></html>""".replace("HASH", html.escape(sample_hash)).replace("DATA", data)
+document.querySelector('#export').onclick=()=>{if(!items.every(valid)){alert('Cần đủ 40 mục được người kiểm xác nhận, mã hợp lệ và bằng chứng có số.');return}if(['P1','P2','P3','P4'].some(p=>items.filter(e=>e.peer===p&&e.peer_checked).length<5)){alert('Mỗi người cần phản biện ít nhất 5 episode của người khác.');return}download('triage.json',items.slice().sort((a,b)=>a.position-b.position).map(e=>({ep:e.ep,root_cause:e.root_cause,evidence:e.evidence.trim()})))};draw();</script></html>""".replace("DRAFT_STATUS", "Đã nhập mã/evidence từ bản phân tích có sẵn; mọi xác nhận trực tiếp và phản biện được đặt lại về chưa kiểm." if any(item.get("root_cause") for item in items) else "Tất cả mã nguyên nhân và bằng chứng bắt đầu rỗng.").replace("HASH", html.escape(sample_hash)).replace("DATA", data)
 
 
 def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8-sig"))
+
+
+def apply_draft(items, document, sample):
+    """Reuse analyst text while requiring fresh human/peer verification."""
+    validation = check_triage(document, sample)
+    if validation["errors"]:
+        raise ValueError("draft_does_not_match_fixed_sample")
+    answers = {row["ep"]: row for row in document}
+    if {item["ep"] for item in items} != set(answers):
+        raise ValueError("draft_queue_mismatch")
+    for item in items:
+        answer = answers[item["ep"]]
+        item.update(root_cause=answer["root_cause"], evidence=answer["evidence"],
+                    checked=False, peer_checked=False)
+    return items
 
 
 def main(argv=None):
@@ -324,6 +339,7 @@ def main(argv=None):
     prepare = sub.add_parser("prepare", help="Chỉ người dùng chạy offline; giữ nguyên mẫu đã có")
     prepare.add_argument("--pack")
     prepare.add_argument("--sample", type=Path, default=Path("ket-qua/sample40.json"))
+    prepare.add_argument("--draft", type=Path, help="Bản phân tích có sẵn; nhập mã/evidence, không xác nhận thay người kiểm")
     prepare.add_argument("--out", type=Path, default=Path("local/day28_review.html"))
     check = sub.add_parser("check", help="Kiểm export thật offline, chỉ xuất thống kê tổng hợp")
     check.add_argument("--pack")
@@ -335,6 +351,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         inputs = [args.sample]
+        if args.command == "prepare" and args.draft is not None:
+            inputs.append(args.draft)
         if args.command == "check":
             inputs += [args.triage, args.fixes]
         if args.out.resolve() in {path.resolve() for path in inputs}:
@@ -359,6 +377,8 @@ def main(argv=None):
                 sequences[name] = seq
                 catalog.extend(build_episodes(seq, matches))
             items = make_review_items(sample, catalog, sequences)
+            if args.draft is not None:
+                items = apply_draft(items, read_json(args.draft), sample)
             output = review_html(items, hashlib.sha256(sample_bytes).hexdigest())
             code = 0
         else:

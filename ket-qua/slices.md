@@ -178,4 +178,4 @@ Theo thời gian, sequence_03 giữa có recall 181/305→166/305; v2 có FN=139
 
 Gần gap v2 đạt 1274/1495=85,2174%, ngoài vùng đạt 4164/5321=78,2560%; mức gộp không cho thấy recall gần gap thấp hơn. Cần kiểm cùng class/khoảng cách/số điểm và timestamps trực tiếp trước khi quy PRC. <8 điểm có recall thấp ở cả hai bản (73/888 và 71/888), nhưng ≥40 điểm vẫn giảm (3548/3695→3402/3695), nên số điểm riêng lẻ không phân biệt hết MDL/LBL/SNS/PRC.
 
-Kiểm bằng `audit_aggregates.py`: 19 lát, 5 phân hoạch, 130 tỉ lệ hiển thị và 30 hàng thời gian đối chiếu đúng số đếm; weighted kiểm lại từ 5 class là 7231/8658 và 6762/8658. Chỉ dùng báo cáo tổng hợp do người dùng chạy offline; không đọc lại pack, sample hoặc dữ liệu từng track trong phiên AI.
+Kiểm bằng `audit_aggregates.py`: 19 lát, 5 phân hoạch, 130 tỉ lệ hiển thị và 30 hàng thời gian đối chiếu đúng số đếm; weighted kiểm lại từ 5 class là 7231/8658 và 6762/8658. Phần đối soát T3 chỉ dùng báo cáo tổng hợp, không chạy lại T3. Lượt tiếp tục T4 đã đọc bảng chi tiết sau khi người dùng xác nhận coach cho phép, vẫn không xem ảnh LiDAR; xem tổng hợp mã tạm và giới hạn trong `report/team/numeric_review.md`.

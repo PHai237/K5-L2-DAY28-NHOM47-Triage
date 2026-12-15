@@ -15,10 +15,14 @@ Em phụ trách điều phối phân loại và tổng hợp kết quả T4:
 
 ## Việc đã thực hiện
 
-Chưa có xác nhận cá nhân cho Day 28. Thành viên tự ghi chặng, thao tác đã trực tiếp làm, đường dẫn kết quả và phần do AI hỗ trợ sau khi kiểm lại. Vai được phân công không đồng nghĩa việc đã hoàn thành.
+Phần kỹ thuật của vai P2 đã được Codex hỗ trợ sau xác nhận phạm vi AI: phân tích số 40/40 mục trong mẫu cố định, tạo triage.json nội bộ và kiểm đúng mẫu/evidence số. Mã tạm MDL/LBL/SNS/PRC=18/7/13/2; chưa có xác nhận hoặc phản biện trực tiếp của thành viên.
+
+Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; không nhận phần AI thực hiện là quan sát LiDAR hoặc đóng góp thủ công của mình.
 
 ## Kiểm chứng và điều đã học
 
-Chờ thành viên tự ghi một kết quả đã trực tiếp kiểm, cách kiểm và điều đã học. Chỉ dùng số tổng hợp; không sao chép nhận xét kỹ thuật thành trải nghiệm cá nhân khi chưa thực hiện.
+Kết quả để em tự kiểm lại: 18 episode id có 22 lượt episode-frame, còn 5 episode size có 34 lượt; đơn vị đếm đổi thứ tự ưu tiên. Mã nguyên nhân tạm không phải loại episode hoặc độ chính xác.
 
-Mẫu được Codex chuẩn bị từ template chính thức, nhận diện đối chiếu TEAM.md Day 26–27 theo chỉ dẫn người dùng. Chưa được thành viên xác nhận đóng góp hoặc quan sát; không thay exit ticket.
+Phần kiểm trực tiếp và điều em tự rút ra: chờ thành viên bổ sung sau khi đọc/đối chiếu; chưa ghi nhận thay cá nhân.
+
+Bản nháp được Codex hỗ trợ từ template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.

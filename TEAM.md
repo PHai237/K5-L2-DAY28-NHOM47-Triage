@@ -37,8 +37,10 @@ Phân công cân đối: mỗi người có một đầu việc chính, 10/40 m�
 
 Các vị trí trên chỉ là thứ tự trong mẫu NHOM47 hiện có, không tạo mẫu mới. Mỗi chủ mục tự cung cấp căn cứ cho đề xuất sửa từ phần mình kiểm; Hạ kiểm và tổng hợp, không mặc định phải tìm toàn bộ lỗi nhãn một mình. Ngày 15/12/2026, người dùng đồng ý phân công và cho phép commit/push mã cùng hồ sơ tổng hợp. Các tag nộp chờ đủ hồ sơ và điều kiện của coach.
 
-Người dùng xác nhận đã setup, chạy 6 cấu hình T2, chạy T3 PASS và tạo mẫu 40 NHOM47. Không mặc định gán các thao tác đó cho người có vai tương ứng. Codex hỗ trợ mã công khai, số tổng hợp, kiểm thử giả lập và hồ sơ kỹ thuật; không xem dữ liệu chi tiết hoặc kiểm LiDAR thay nhóm. Từng thành viên tự ghi công việc thật vào báo cáo cá nhân và xác nhận trước khi nộp.
+Người dùng xác nhận đã setup, chạy 6 cấu hình T2, chạy T3 PASS và tạo mẫu 40 NHOM47. Không mặc định gán các thao tác đó cho người có vai tương ứng. Lượt đầu Codex chỉ dùng mã/số tổng hợp; lượt tiếp tục 15/12/2026, người dùng xác nhận coach cho đọc số chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR. Codex đã phân tích số 40 mục, tạo mã tạm/bằng chứng và chạy checker/Track Health; không ghi các việc này thành kiểm LiDAR hoặc phản biện của bốn thành viên. Từng người đọc, tự đối chiếu và xác nhận phần đã trực tiếp làm trước nộp.
 
 T4: chia theo vị trí trong mẫu gốc, vị trí 1/5/9… cho P1, 2/6/10… cho P2, 3/7/11… cho P3, 4/8/12… cho P4; mỗi người 10 mục. Vòng phản biện: P1 kiểm P2, P2 kiểm P3, P3 kiểm P4, P4 kiểm P1, ít nhất 5 mục/người. Đây là kế hoạch, chưa phải lượt kiểm đã thực hiện. Script offline chỉ đổi thứ tự xem theo mức cần kiểm, không thay mẫu hoặc chủ sở hữu.
+
+Đã có `triage.json` nội bộ 40/40 mục, tất cả mã tạm; bàn kiểm được nạp sẵn để các vai rà lại, mọi ô xác nhận người kiểm/phản biện vẫn chưa đánh dấu. `fixes.csv` có 0 thao tác; 2 ứng viên chưa được xác nhận giữ riêng trong local/. Bốn báo cáo và bản nháp exit ticket đã được cập nhật phần AI hỗ trợ/lý thuyết, chưa nhận thay đóng góp hoặc trải nghiệm cá nhân.
 
 Hướng dẫn và checklist: [DAY28_HANDOFF.md](DAY28_HANDOFF.md). Đã kiểm tài khoản có quyền Admin với repo công khai. Phương án nộp hồ sơ chi tiết/quyền coach, kết quả T4/T5, đóng góp cá nhân, trình bày và LMS vẫn cần xác nhận theo từng phần.

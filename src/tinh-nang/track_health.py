@@ -8,6 +8,7 @@ from collections import Counter
 import html
 from pathlib import Path
 import sys
+import time
 
 import numpy as np
 
@@ -93,11 +94,14 @@ def main(argv=None):
     if not args.out.resolve().is_relative_to(Path('local').resolve()):
         print('Dừng: đầu ra chi tiết phải ở local/.');return 2
     try:
+        started=time.perf_counter()
         sequences=[synthetic()] if args.demo else (load_seq(s,pack=args.pack) for s in SEQS)
         body,counts=report([(s['name'],monitor(s)) for s in sequences],args.demo)
         args.out.parent.mkdir(parents=True,exist_ok=True)
         args.out.write_text(body,encoding='utf-8')
+        elapsed=time.perf_counter()-started
         print(('SYNTHETIC ONLY: ' if args.demo else 'Offline tổng hợp: ')+str(counts))
+        print(f'Elapsed {elapsed:.4f} s; {counts["tracks"]/elapsed:.2f} tracks/s. Processing throughput, not measured human time saved.')
         return 0
     except Exception as error:
         print(f'Dừng ({type(error).__name__}); không in dữ liệu nguồn.');return 2

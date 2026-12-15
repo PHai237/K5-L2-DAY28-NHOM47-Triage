@@ -23,5 +23,6 @@ Start-Process .\local\track_health.html
 ```
 
 - Kiểm giả lập: 3 track, 2 track có cờ; 1 size jump, 1 yaw jump, 1 khoảng thiếu frame, 1 IDSW; +179°→−179° không bị báo nhầm. Không phải số hiệu quả trên dữ liệu lab.
-- Chưa có thời gian trước/sau, đếm tay hoặc kết quả chạy thật. Chưa demo ≤2 phút trước lớp. Không tuyên bố hoàn thành bonus B/+6; nhóm chạy offline, kiểm cờ và bổ sung số tổng hợp được coach cho phép.
+- Đã chạy trên bảng số thật sau khi người dùng xác nhận coach cho phép: 1763 track, 347 track có cờ; 398 chuyển tiếp size, 137 yaw, 2 khoảng thiếu và 94 IDSW. Một lượt đo: 2,2833 s, khoảng 772,14 track/s; chưa phải thời gian người kiểm tiết kiệm được hoặc số cờ đúng. Không xem ảnh LiDAR, không sửa nhãn.
+- Chưa có đếm tay/precision, thời gian người kiểm trước–sau hoặc demo ≤2 phút trước lớp. Phần kỹ thuật đã chạy thật, chưa tuyên bố hoàn thành toàn bộ bonus B/+6; coach quyết định điểm.
 - Slide 6 minh họa prototype và nêu các giới hạn này; không chứa ảnh LiDAR. Chưa có video demo, không ghi link giả.

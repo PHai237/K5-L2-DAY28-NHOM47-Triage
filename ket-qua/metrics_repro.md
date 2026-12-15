@@ -153,4 +153,4 @@ Chỉ đếm lần khớp kề frame làm IDSW v1 giảm 22/49 = 44,8980%, v2 gi
 
 ## Giới hạn và bước tiếp theo
 
-T2 xác nhận suy giảm tổng thể và tính nhạy với giao thức trên số đếm nhóm cung cấp. T3 đã được người dùng chạy offline, PASS GT=6816, TP v1=5683, TP v2=5438; đã kiểm lại số liệu tổng hợp trong slices.md, không đọc lại pack. T4 chưa có kết quả được nhóm xác nhận; không xem mẫu chi tiết trong AI. Chưa xác nhận kết luận “nguyên nhân là nhãn dữ liệu”, chưa sửa nhãn và chưa quyết định T6. Không ghi nhận đóng góp cá nhân khi chưa được người thực hiện xác nhận.
+T2 xác nhận suy giảm tổng thể và tính nhạy với giao thức trên số đếm nhóm cung cấp. T3 do người dùng chạy offline, PASS GT=6816, TP v1=5683, TP v2=5438; phần đối soát T2/T3 chỉ dùng số tổng hợp, không chạy lại. Sau khi người dùng xác nhận coach cho AI đọc số chi tiết, T4 đã có 40 mã tạm từ bảng số và chưa có phản biện trực tiếp; không xem ảnh LiDAR. Nhãn nguồn giữ nguyên, T6 giữ đề nghị Hold. Xem `report/team/numeric_review.md`; không xác nhận nguyên nhân chung là nhãn hoặc đóng góp cá nhân chưa được người thực hiện xác nhận.

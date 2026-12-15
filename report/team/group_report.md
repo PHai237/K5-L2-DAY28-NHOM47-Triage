@@ -2,7 +2,7 @@
 
 ## Kết luận ngắn (2 câu)
 
-V2 giảm recall 3,5945 điểm phần trăm, IDSW tăng 49 → 94; lát class 5 đóng góp 210/245 TP giảm ròng, nên cần ưu tiên kiểm lát này. Đề nghị **Hold** v2 và giữ nhãn hiện tại đến khi nhóm xác nhận T4/T5; số liệu tổng hợp chưa chứng minh nguyên nhân là nhãn.
+V2 giảm recall 3,5945 điểm phần trăm, IDSW tăng 49 → 94; lát class 5 đóng góp 210/245 TP giảm ròng, nên cần ưu tiên kiểm lát này. T4 đã có 40 mã tạm từ phân tích số của Codex; đề nghị **Hold** v2 và giữ nhãn gốc đến khi kiểm trực tiếp T4/T5, chưa kết luận nhãn là nguyên nhân chung.
 
 ## Suy giảm recall và phân loại nguyên nhân
 
@@ -12,16 +12,16 @@ T3 offline đã được người dùng chạy và báo PASS; năm nhóm lát đ
 
 | Nguyên nhân | Số episode trong mẫu v2 | Số đã phân loại dùng làm mẫu số |
 | --- | --- | --- |
-| MDL | Chưa có thống kê đã được nhóm xác nhận | Chưa xác nhận |
-| LBL | Chưa có thống kê đã được nhóm xác nhận | Chưa xác nhận |
-| SNS | Chưa có thống kê đã được nhóm xác nhận | Chưa xác nhận |
-| PRC | Chưa có thống kê đã được nhóm xác nhận | Chưa xác nhận |
+| MDL tạm | 18 | 40 mục được phân tích số |
+| LBL tạm | 7 | 40 mục được phân tích số |
+| SNS tạm | 13 | 40 mục được phân tích số |
+| PRC tạm | 2 | 40 mục được phân tích số |
 
-Mẫu cố định có 40 episode: id=18, miss=14, size=5, fp=2, cls=1 (người dùng cung cấp); loại lỗi không phải mã nguyên nhân. **Chưa đủ chứng cứ để quy phần chênh lệch recall**. Mẫu ưu tiên lỗi cấu trúc, không phải mẫu ngẫu nhiên của GT; không nhân tỉ lệ nguyên nhân trong mẫu với 245 TP mất, không ngoại suy sang toàn bộ dữ liệu. Cần đối chiếu cùng hộp/frame offline và giải thích xác suất chọn mẫu trước mọi quy kết định lượng.
+Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; mọi mã đều tạm, chưa có phản biện thành viên hoặc chấm độ đúng. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
 
 ## Căn cứ sửa nhãn
 
-Chưa có thao tác T5 hoặc số đo LiDAR được xác nhận trong phiên này. Không tạo `fixes.csv` thay nhóm và không coi việc chưa kiểm là 0 thao tác. P3 ghi số thứ tự thao tác, loại sửa, số đo LiDAR đã kiểm và người phản biện tại máy nhóm; chỉ chia sẻ số tổng hợp. Mức cải thiện nhãn chờ coach chấm một lần; checker cú pháp không đo chất lượng nhãn.
+Sau rà bảng số, chọn giữ nguyên nhãn: `fixes.csv` có 0 thao tác; 2 ứng viên xóa nhãn chồng ngắn chỉ nằm trong hồ sơ nội bộ, chưa áp dụng/nộp. Checker xác nhận 2/2 ứng viên đúng thứ tự, nhưng chưa chứng minh vật/class/ID nào phải giữ. Không xem ảnh hoặc điểm LiDAR trực tiếp, nên chưa đủ căn cứ chuyển ứng viên thành sửa đã xác nhận; mức cải thiện và điểm coach chưa đo.
 
 ## Phát hiện
 
@@ -46,4 +46,4 @@ Delta có trọng số =100×(6762−7231)/8658=−5,4170 đpt; giảm mạnh h�
 
 Ưu tiên hoàn thành 40 mục T4, phản biện ít nhất 5 mục/người; chỉ sửa T5 có bằng chứng trực tiếp, ≤30 thao tác, rồi nhận điểm coach. Chỉ đổi quyết định khi có nguyên nhân và biện pháp đã kiểm, tiêu chí chất lượng do nhóm/coach chốt trước. Người dùng đã cho phép push mã/hồ sơ tổng hợp; bản xuất chi tiết và tag nộp chờ đủ điều kiện. Chi tiết: [decision.md](../../ket-qua/decision.md).
 
-Giới hạn: T2 lấy số nhóm cung cấp; T3 chỉ kiểm tổng hợp, không đọc lại dữ liệu gốc; chưa kiểm ý nghĩa thống kê hoặc kiểm soát nhiễu giữa class/khoảng cách/số điểm. Codex hỗ trợ tính toán, mã và soạn hồ sơ; đóng góp và quan sát cá nhân chưa được xác nhận. Bảng nguyên nhân, căn cứ T5 và điểm coach là các phần còn thiếu có chủ đích, không phải kết quả bằng 0.
+Giới hạn: T2/T3 từ số tổng hợp; T4 đọc bảng chi tiết sau khi người dùng xác nhận coach cho phép, không xem ảnh LiDAR. Chưa kiểm ý nghĩa thống kê/nhiễu thành phần; mã tạm không phải nguyên nhân chuẩn. Codex thực hiện phân tích số và soạn hồ sơ; chưa ghi nhận thay thành viên việc xem LiDAR, phản biện hoặc trải nghiệm cá nhân. Điểm coach chưa có, không suy thành 0.

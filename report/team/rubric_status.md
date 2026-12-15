@@ -4,12 +4,12 @@
 | --- | --- | --- |
 | Tái lập 12 điểm | `ket-qua/metrics_repro.md`: 6 cấu hình, 20 hàng sequence, pooling, tử/mẫu số, delta và độ nhạy | Đã kiểm số tổng hợp; không chạy lại T2 |
 | Cắt lát/thời gian 15 điểm | `ket-qua/slices.md`, `audit_aggregates.py` | Người dùng chạy T3 PASS; đã kiểm số tổng hợp, có nhận xét class/khoảng cách/gap/thời gian; chưa xác nhận nguyên nhân |
-| Nguyên nhân 30 điểm | `offline_day28.py prepare/check`, mẫu gốc hiện có | Đã chuẩn bị công cụ; chưa kiểm `triage.json` thật hoặc xác nhận độ đúng T4 |
-| Sửa nhãn 15 điểm | Checker tuần tự và hướng dẫn P3 | Đã kiểm giả lập/parity UI; chưa kiểm `fixes.csv` thật, căn cứ LiDAR hay điểm coach |
+| Nguyên nhân 30 điểm | `triage.json` nội bộ và `numeric_review.md` tổng hợp | Đã phân tích số 40/40 mục, MDL/LBL/SNS/PRC tạm=18/7/13/2; checker đạt, chưa có phản biện con người hoặc độ đúng coach |
+| Sửa nhãn 15 điểm | `fixes.csv` nội bộ, 2 ứng viên local/ | Đã rà số, chọn 0 thao tác; 2/2 ứng viên qua checker nhưng chưa đủ căn cứ vật/class/ID; nhãn gốc giữ nguyên, điểm coach chưa có |
 | Weighted recall 8 điểm | `report/team/group_report.md`, slices | 7231/8658→6762/8658, −5,4170 đpt; có lý do trọng số, so recall thường và IDSW riêng |
 | Báo cáo/quyết định 12 điểm | `group_report.md`, `decision.md` | Đã viết phần độc lập và đề nghị Hold; bảng nguyên nhân/căn cứ T5/điểm coach chờ bằng chứng, không dùng số 0 |
-| Trình bày/exit ticket 8 điểm | `ket-qua/present.pdf`: 5 slide chính + 1 bonus | PDF đã dựng; chưa trình bày, chất vấn, exit ticket hoặc LMS |
+| Trình bày/exit ticket 8 điểm | PDF 5 slide chính + 1 bonus; 4 bản nháp exit ticket | Đã cập nhật T4 tạm/bonus thật và soạn lý thuyết; thành viên cần đọc/xác nhận, chưa trình bày/chất vấn/nộp exit ticket/LMS |
 | Bonus A tối đa +4 | `ket-qua/cvat_features.md`: 6 tính năng, mỗi dòng có sequence/số/hành vi/ưu tiên/cách đo | Đã chuẩn bị; điểm do coach quyết định |
-| Bonus B tối đa +6 | `src/tinh-nang/track_health.py`, README, slide 6 | Mã/demo giả lập đã kiểm; chưa chạy thật, đo hiệu quả hoặc demo ≤2 phút; chưa đạt trọn điều kiện B |
+| Bonus B tối đa +6 | Track Health Monitor và slide 6 | Đã chạy bảng số thật: 347/1763 track có cờ, 2,2833 s; chưa đo precision/thời gian người kiểm trước–sau hoặc demo lớp ≤2 phút |
 
-Sản phẩm theo SUBMISSION: TEAM đã có nhận diện thật; 4 báo cáo cá nhân có phân công cân đối, phần việc thực tế/điều học chờ chính thành viên. Mẫu 40 hiện có giữ nguyên, không đọc/tạo lại trong AI; triage/fixes thật không được AI tạo. Ngày 15/12/2026, người dùng đồng ý phân công và cho phép push mã/hồ sơ tổng hợp. Đã kiểm repo PUBLIC và quyền ADMIN; bản xuất episode/track giữ ngoài Git. Hai tag nộp chờ T4/T5 và nơi nộp hồ sơ chi tiết được coach duyệt. Không thay xác nhận coach bằng đồng ý push hoặc checker PASS; không tự tính điểm dự kiến.
+Sản phẩm theo SUBMISSION: TEAM có nhận diện/phân công; 4 báo cáo và bản nháp exit ticket có phần kỹ thuật/lý thuyết do AI hỗ trợ, phần tự kiểm/xác nhận chờ thành viên. Mẫu 40 giữ nguyên; sau khi người dùng xác nhận coach cho phép số chi tiết, AI đã tạo triage mã tạm và fixes 0 thao tác tại máy nhóm, không xem ảnh LiDAR. Người dùng cho phép push, repo PUBLIC và quyền ADMIN đã kiểm; các bản xuất chi tiết nằm ngoài Git. Tag nộp và nơi nộp chi tiết cần chốt theo coach. Không tự tính điểm hoặc coi checker là xác nhận độ đúng.
