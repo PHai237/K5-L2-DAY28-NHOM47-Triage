@@ -1,5 +1,6 @@
 # Đối chiếu rubric và sản phẩm — NHOM47
 
+Cập nhật sau góp ý Hùng: giữ 10 quan sát P1, đã biên tập bằng chứng 6 mục; hiện 9/10 xác nhận phụ trách và 1 mục chưa chắc mở lại. Dương đọc lại/hợp nhất theo chủ mục; chưa duyệt thay người phản biện hoặc nhập các bản khác vào bản Hải.
 | Tiêu chí | Sản phẩm / bằng chứng | Trạng thái thật |
 | --- | --- | --- |
 | Tái lập 12 điểm | `ket-qua/metrics_repro.md`: 6 cấu hình, 20 hàng sequence, pooling, tử/mẫu số, delta và độ nhạy | Đã kiểm số tổng hợp; không chạy lại T2 |

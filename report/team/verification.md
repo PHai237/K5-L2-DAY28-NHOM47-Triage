@@ -15,7 +15,7 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
 | `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF hiện tại 6 trang, 162369 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
+| `build_present.py --pdf` | PDF hiện tại 6 trang, 163114 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
 | Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; lượt hiện tại đo vị trí nội dung cả 6 slide trong Chrome | Kiểm bố cục chỉ dùng HTML tổng hợp; không mở LiDAR |
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
@@ -110,3 +110,11 @@ Hải sửa lại Hạ và Dương mỗi người phản biện5 mục P1, khôn
 Trong lúc làm có2 commit công khai của P4 trên remote; đã cập nhật nhánh theo fast-forward, giữ báo cáo cá nhân P4 khớp byte nguồn remote và giữ thông tin P4 tự báo10/10 phụ trách/phản biện trong các báo cáo tổng hợp. Không dùng nguồn này để tự quyết định phạm vi khi có mâu thuẫn. Nguồn/phạm vi và các số của từng bản phải được Dương đối chiếu khi hợp nhất.
 
 Chrome xác nhận bản Hải40 mục, P1 phụ trách10/10,0 cờ phản biện từng mục chưa được ánh xạ;6 slide không chạm footer. PDF6 trang/162369 byte/không raster. Không đổi logic công cụ hoặc evalkit/UI gốc; không chạy lại T2/T3, không xem LiDAR hoặc sửa nhãn nguồn. Các mốc kiểm chứng và ZIP cũ giữ làm lịch sử, không dùng làm trạng thái hiện tại.
+
+## Sửa bằng chứng theo góp ý Hùng — 16/12/2026
+
+Đã biên tập6 bằng chứng P1 từ quan sát thực tế của Hải; một đoạn frame thiếu mô tả được Hải xác nhận thêm trong hội thoại trước khi ghi. Không bịa quan sát cho các frame chưa được báo. Một mục còn chưa chắc giữa BEV và support được ghi rõ chưa chắc, bỏ tích xác nhận; giữ nguyên mã cũ như giả thuyết tạm, không thêm mã ngoài schema.9 xác nhận khác giữ theo quan sát đã ghi, không đặt cờ phản biện thay người đọc bản sửa. Có góp ý Hùng trên6 mục không đồng nghĩa đã chốt tổng phạm vi kiểm5 P2 hay10/10.
+
+Đã kiểm so với bản sao trước sửa: bản nháp đủ40 ID, đúng6 dòng đổi,34 dòng khác và40 mã nguyên nhân giữ nguyên; chỉ1 cờ phụ trách mở lại, hiện P1=9/10. SHA-256 bản bàn giao khớp biên nhận và đúng byte bản Hải; mẫu cố định không đổi. Checker triage40/40 đạt schema/evidence, chưa xác nhận nguyên nhân hoặc đủ điều kiện nộp. Bản10/10 trước được sao lưu và thay bằng bản sau góp ý. Dương giữ hợp nhất theo chủ mục; không nhập các bản T4 riêng.
+
+Chrome xác nhận40 mục, P1=9/10,0 cờ phản biện sau sửa; mục mở lại có trạng thái chưa chắc và chưa tích. Bố cục6 slide không chạm footer. PDF6 trang/163114 byte/không raster. Chỉ sửa nội dung, không đổi logic công cụ; không chạy lại52 kiểm thử giả lập, không setup hoặc chạy lại T2/T3, không xem LiDAR và không sửa nhãn nguồn.

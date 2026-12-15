@@ -1,5 +1,6 @@
 # Quyết định — Nhóm NHOM47
 
+Cập nhật sau góp ý Hùng: giữ 10 quan sát P1, đã biên tập bằng chứng 6 mục; hiện 9/10 xác nhận phụ trách và 1 mục chưa chắc mở lại. Dương đọc lại/hợp nhất theo chủ mục; chưa duyệt thay người phản biện hoặc nhập các bản khác vào bản Hải.
 Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nêu phép đo cần làm; Rework = lỗi đã xác nhận, nêu phần phải làm lại và ai làm.
 
 | Đối tượng (bản mô hình / sequence) | Quyết định | Lý do (kèm số liệu) | Điều kiện / việc cần làm |

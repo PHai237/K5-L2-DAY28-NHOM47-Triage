@@ -1,5 +1,6 @@
 # Phân tích T4 bằng bảng số và rà T5 — NHOM47
 
+Cập nhật sau góp ý Hùng: giữ 10 quan sát P1, đã biên tập bằng chứng 6 mục; hiện 9/10 xác nhận phụ trách và 1 mục chưa chắc mở lại. Dương đọc lại/hợp nhất theo chủ mục; chưa duyệt thay người phản biện hoặc nhập các bản khác vào bản Hải.
 Trạng thái bản Hải trước hợp nhất: các số 40 mã tạm dưới đây thuộc bản Hải. Dương giữ việc gộp theo chủ mục; chưa nhập các bản T4 riêng và chưa chốt thống kê nguyên nhân của bản nhóm cuối.
 Ngày 15/12/2026, người dùng xác nhận coach đã cho AI đọc số liệu chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR. Codex đã dùng quyền này để đọc các bảng số qua API chính thức, giữ nguyên mẫu NHOM47 và không mở ảnh, điểm BEV hoặc trình xem LiDAR. Quyền mở rộng được ghi theo xác nhận của người dùng, không phải xác nhận độc lập từ coach.
 

@@ -6,9 +6,9 @@ Người dùng đã đồng ý phân công và cho phép commit/push bản tiế
 
 ## Điều phối hiện tại — 16/12/2026
 
-Dương đang hợp nhất các nhánh theo chủ mục. Hải chỉ bàn giao `local/draft_Hai.json` có P1 10/10, không nhập bản khác vào bàn kiểm trong lúc chờ Dương trả một bản nhóm duy nhất. File có đủ 40 dòng nhưng chỉ phần P1 là nguồn cập nhật; 30 dòng khác là nội dung cũ, không dùng đè bản Dương/Hạ/Hùng. Hướng dẫn và SHA-256 ở hai tệp `local/draft_Hai_README_INTERNAL.md`, `local/draft_Hai_HANDOFF_INTERNAL.json`.
+Dương đang hợp nhất các nhánh theo chủ mục. Hải chỉ bàn giao `local/draft_Hai.json` sau góp ý Hùng: P1 còn 9/10 xác nhận, 1 mục chưa chắc, không nhập bản khác vào bàn kiểm trong lúc chờ Dương trả một bản nhóm duy nhất. File có đủ 40 dòng nhưng chỉ phần P1 là nguồn cập nhật; 30 dòng khác là nội dung cũ, không dùng đè bản Dương/Hạ/Hùng. Hướng dẫn và SHA-256 ở hai tệp `local/draft_Hai_README_INTERNAL.md`, `local/draft_Hai_HANDOFF_INTERNAL.json`.
 
-Đính chính: Hạ và Dương mỗi người phản biện 5 mục P1, không phải 10. Chưa có ID 5 mục của từng người, nên các cờ phản biện từng mục bị gán quá thành 10 đã bỏ; 10 xác nhận phụ trách P1 vẫn nguyên. Hùng 5 mục P2 hay 10/10 đang mâu thuẫn, cần Hùng/Dương đối chiếu. Không ghi thay câu trả lời. [Tiến độ hiện tại](report/team/review_progress.md) thay các mô tả trạng thái cũ bên dưới.
+Đính chính: Hạ và Dương mỗi người phản biện 5 mục P1, không phải 10. Chưa có ID 5 mục của từng người, nên các cờ phản biện từng mục bị gán quá thành 10 đã bỏ; quan sát 10 mục vẫn nguyên; sau góp ý Hùng đã mở lại 1 mục và còn 9/10 xác nhận. Hùng 5 mục P2 hay 10/10 đang mâu thuẫn, cần Hùng/Dương đối chiếu. Không ghi thay câu trả lời. [Tiến độ hiện tại](report/team/review_progress.md) thay các mô tả trạng thái cũ bên dưới.
 
 Vai: P1 Phạm Hải; P2 Phạm Văn Dương; P3 Nguyễn Nhật Hạ; P4 Lê Trần Phi Hùng. Mọi mã nguyên nhân vẫn tạm; evidence P1 đã thêm quan sát thực tế do Hải cung cấp, 30 mục khác giữ phân tích số ban đầu; không tự biến ô xác nhận thành bằng chứng đã xem LiDAR. Phần tự xác nhận trong bàn kiểm không phải xác thực danh tính hoặc điểm độ đúng của coach.
 
@@ -87,3 +87,5 @@ Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy
 Gói cục bộ `local/NHOM47_Day28_numeric_DRAFT_INTERNAL.zip` đã được chuẩn bị để nhóm kiểm nội bộ: mẫu gốc, triage 40 mã tạm, fixes 0 thao tác, 2 ứng viên đánh dấu NOT_APPROVED, nhật ký xác nhận còn trống và README. ZIP không có CSV nhãn nguồn/điểm/ảnh, không phải hồ sơ nộp cuối và không được push công khai. Đã kiểm 6 mục ZIP khớp đúng các tệp cục bộ.
 
 Cập nhật cuối 16/12: chỉ dùng bản P1 `local/draft_Hai.json` để bàn giao cho Dương theo chủ mục. Các ZIP nháp trước đã cũ về số lượng kiểm chéo; giữ làm lịch sử, không dùng thay bản bàn giao. Hạ và Dương mỗi người 5 mục P1; chưa ánh xạ ID và chưa biết hai tập trùng nhau hay không. Cần đối chiếu Hùng 5 P2 hay 10/10. Dương hợp nhất bản nhóm, Hải dừng nhập bản khác trong lúc chờ.
+
+Bản bàn giao sau góp ý Hùng: đã biên tập bằng chứng 6 mục từ quan sát có thật; giữ 10 quan sát P1, chỉ 9 mục đang xác nhận, 1 mục chưa chắc đã bỏ tích. Bản draft_Hai.json và SHA-256 đã đổi, thay bản 10/10 trước. Dương đọc lại phần sửa và giữ trạng thái mở cho mục chưa đối chiếu xong; không tự tích cho đủ số. Không nhập các bản khác vào bàn kiểm Hải.
