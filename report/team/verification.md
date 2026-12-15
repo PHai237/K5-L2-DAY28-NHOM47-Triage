@@ -1,6 +1,6 @@
 # Kiểm chứng kỹ thuật và danh sách hồ sơ — NHOM47
 
-**Đính chính hiện hành:** Hải sửa tên người kiểm 10 mục P1 thành Dương, cùng Hạ; Hùng kiểm 5 mục P2, chờ Dương cập nhật chi tiết. Các mốc bên dưới ghi Hùng kiểm P1 là thông tin cũ đã bị đính chính, không dùng làm trạng thái hiện tại. Nguồn hiện hành ở [review_progress.md](review_progress.md) và biên bản nội bộ đã sửa.
+**Đính chính hiện hành 16/12:** Hạ và Dương mỗi người phản biện 5 mục P1, không phải 10. Chưa có ID của hai tập 5, nên không khẳng định cả 10 mục đều kiểm chéo. Thông tin Hùng 5 P2 và bản chuyển lại 10/10 cần đối chiếu. Các mốc cũ bên dưới đã bị đính chính về số lượng/người kiểm; trạng thái hiện tại ở [review_progress.md](review_progress.md).
 Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng hợp/giả lập. Sau đó người dùng xác nhận coach cho AI đọc số chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR: đã đọc bảng số bằng API, phân tích mẫu 40 và tạo triage mã tạm, fixes 0 thao tác. Không mở ảnh, tệp điểm BEV hoặc trình xem LiDAR. Không setup/cài thư viện/chạy lại T2/T3 thật/tạo lại mẫu. Người dùng đã cho phép push mã/hồ sơ tổng hợp; bản trước đã đẩy ở commit `efd6a22`, không có tag nộp.
 
 ## Kết quả đã chạy
@@ -15,7 +15,7 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
 | `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF hiện tại 6 trang, 162475 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
+| `build_present.py --pdf` | PDF hiện tại 6 trang, 162369 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
 | Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; lượt hiện tại đo vị trí nội dung cả 6 slide trong Chrome | Kiểm bố cục chỉ dùng HTML tổng hợp; không mở LiDAR |
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
@@ -100,3 +100,13 @@ Chrome xác nhận bản nháp vẫn40 mục,10 phụ trách P1,10 cờ phản b
 Hải sửa người kiểm P1 từ Hùng thành Dương; Hạ giữ nguyên. Biên bản hiện hành ghi Dương10 mục P1, Hạ10 mục P1, Hùng5 mục P2 chờ ID/chi tiết từ Dương. Lưu25 lượt người–mục được báo,20 lượt có đủ ID và5 lượt chưa có ID. Không chọn tùy ý5 mục, không đánh dấu hoàn tất phần phụ trách P2. Đã sao lưu biên bản/HTML trước sửa; nguyên nhân/evidence,40 mục mẫu và30 mục khác không đổi. Không chạy lại T2/T3 hoặc xem LiDAR.
 
 Chrome xác nhận40 mục,10 phụ trách P1,10 cờ phản biện chính thuộc P2 Dương,0 cờ thuộc P4 Hùng và0 xác nhận phụ trách của ba vai còn lại.10 lượt Hạ và5 lượt Hùng được giữ riêng trong biên bản, không bị bỏ. PDF6 trang/162475 byte/không raster, bố cục6 trang không chạm footer. Gói mới24 entry/68488 byte, CRC và nội dung khớp; giữ gói trước làm lịch sử đã bị đính chính. Không đổi logic công cụ; không chạy lại52 kiểm thử giả lập đã đạt trước đây.
+
+## Đính chính số lượng và bàn giao P1 — 16/12/2026
+
+Hải sửa lại Hạ và Dương mỗi người phản biện5 mục P1, không phải10. Chưa nhận5 ID của từng người, không biết hai tập có trùng nhau hay không; rút lại khẳng định10 mục duy nhất đều được kiểm chéo. Bỏ10 cờ phản biện từng mục bị gán quá, giữ nguyên10 xác nhận phụ trách P1 và nguyên nhân/evidence. Biên bản giữ5 lượt/người theo số lượng; không coi cờ bằng0 là họ chưa thực hiện. Hùng5 P2 và thông tin Hùng ghi10/10 đang cần đối chiếu phạm vi, chưa chốt thay.
+
+Đã chuẩn bị local/draft_Hai.json đúng byte bản Hải sau sửa:40 ID duy nhất, P1 checked10/10,30 dòng khác giữ nguyên. Kiểm JSON, mã/evidence có số, SHA-256 theo biên nhận và mẫu cố định không đổi đều đạt. Chỉ phần P1 dùng để hợp nhất theo chủ mục; không đọc/nhập các bản T4 riêng, không tự gộp hoặc gửi qua kênh nội bộ. Dương giữ việc hợp nhất và trả một bản nhóm duy nhất.
+
+Trong lúc làm có2 commit công khai của P4 trên remote; đã cập nhật nhánh theo fast-forward, giữ báo cáo cá nhân P4 khớp byte nguồn remote và giữ thông tin P4 tự báo10/10 phụ trách/phản biện trong các báo cáo tổng hợp. Không dùng nguồn này để tự quyết định phạm vi khi có mâu thuẫn. Nguồn/phạm vi và các số của từng bản phải được Dương đối chiếu khi hợp nhất.
+
+Chrome xác nhận bản Hải40 mục, P1 phụ trách10/10,0 cờ phản biện từng mục chưa được ánh xạ;6 slide không chạm footer. PDF6 trang/162369 byte/không raster. Không đổi logic công cụ hoặc evalkit/UI gốc; không chạy lại T2/T3, không xem LiDAR hoặc sửa nhãn nguồn. Các mốc kiểm chứng và ZIP cũ giữ làm lịch sử, không dùng làm trạng thái hiện tại.

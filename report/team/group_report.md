@@ -1,5 +1,6 @@
 # Báo cáo gửi đội mô hình — Nhóm NHOM47
 
+Trạng thái bản Hải trước hợp nhất: các số 40 mã tạm dưới đây thuộc bản Hải. Dương giữ việc gộp theo chủ mục; chưa nhập các bản T4 riêng và chưa chốt thống kê nguyên nhân của bản nhóm cuối.
 ## Kết luận ngắn (2 câu)
 
 V2 giảm recall 3,5945 điểm phần trăm, IDSW tăng 49 → 94; lát class 5 đóng góp 210/245 TP giảm ròng, nên cần ưu tiên kiểm lát này. T4 đã có 40 mã tạm từ phân tích số của Codex; đề nghị **Hold** v2 và giữ nhãn gốc đến khi kiểm trực tiếp T4/T5, chưa kết luận nhãn là nguyên nhân chung.
@@ -17,7 +18,7 @@ T3 offline đã được người dùng chạy và báo PASS; năm nhóm lát đ
 | SNS tạm | 13 | 40 mục được phân tích số |
 | PRC tạm | 2 | 40 mục được phân tích số |
 
-Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp, nhưng mọi mã đều tạm, đã nhận xác nhận từ Hải về việc Hạ/Dương cùng đối chiếu 10 mục P1 và thống nhất, chưa có chấm độ đúng. P4 đã xác nhận 10/10 mục phụ trách và 10/10 mục phản biện theo bản nháp Hùng tải về; các vai còn lại cần giữ trạng thái chờ xác nhận. Đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp; đây không phải kiểm trực tiếp thay thành viên. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
+Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không phải mã nguyên nhân. 40/40 mục có mã/evidence số và giả thuyết cạnh tranh; đã lưu 10 quan sát trực tiếp P1 do Hải cung cấp, nhưng mọi mã đều tạm, đã nhận xác nhận từ Hải về việc Hạ/Dương mỗi người đối chiếu 5 mục P1 và thống nhất, chưa có chấm độ đúng. Bản P4 trên repo ghi Hùng tự xác nhận 10/10 phụ trách và 10/10 phản biện; giữ riêng nguồn này, chưa suy ra phạm vi 10 mục phản biện trong khi Hải từng báo 5 mục P2. Dương đang hợp nhất các bản, chưa nhập chúng vào bản Hải. Phần phản biện của Hải chưa được xác nhận. Đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp; đây không phải kiểm trực tiếp thay thành viên. **Chưa đủ chứng cứ để quy phần chênh lệch recall**: mẫu ưu tiên cấu trúc, không nhân tỉ lệ trên với 245 TP mất. Chi tiết phương pháp/giới hạn: [phân tích số T4/T5](numeric_review.md).
 
 ## Căn cứ sửa nhãn
 

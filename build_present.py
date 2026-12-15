@@ -61,7 +61,7 @@ def build_html(summary, numeric_review=None):
         'Mẫu ưu tiên loại lỗi; không nhân tỷ lệ nguyên nhân trong 40 episode với 245 TP giảm.'))
     bodies.append(slide(5,'QUYẾT ĐỊNH & ĐIỀU KIỆN','HOLD <span class="subtle">· đề nghị kỹ thuật</span>',
         '''<div class="columns"><div><p class="lead">Giữ nhãn hiện tại.<br>Ưu tiên xác nhận class 5 và cụm lỗi theo thời gian.</p>
-<table><tr><th>Vai</th><th>Việc cần xác nhận</th></tr><tr><td>P1 · Hải</td><td>Đối chiếu cùng GT và số tổng hợp</td></tr><tr><td>P2 · Dương</td><td>40/40 triage, bằng chứng số, phản biện</td></tr><tr><td>P3 · Hạ</td><td>LiDAR cho từng sửa; ≤30 thao tác; thứ tự/ID</td></tr><tr><td>P4 · Hùng</td><td>Đã kiểm 10/10 phụ trách và 10/10 phản biện; còn hồ sơ cá nhân/trình bày</td></tr></table></div>
+<table><tr><th>Vai</th><th>Việc cần xác nhận</th></tr><tr><td>P1 · Hải</td><td>Đối chiếu cùng GT và số tổng hợp</td></tr><tr><td>P2 · Dương</td><td>40/40 triage, bằng chứng số, phản biện</td></tr><tr><td>P3 · Hạ</td><td>LiDAR cho từng sửa; ≤30 thao tác; thứ tự/ID</td></tr><tr><td>P4 · Hùng</td><td>P4 báo 10/10 phụ trách, 10/10 phản biện; chờ đối chiếu phạm vi</td></tr></table></div>
 <aside><h2>Trước khi đổi quyết định</h2><p>Nguyên nhân và biện pháp được kiểm trực tiếp; tiêu chí chấp nhận do nhóm/coach chốt.</p>
 <p>Coach chấm sửa nhãn một lần; checker PASS không thay chất lượng.</p><hr><p>Đã cho phép push <b>mã và số tổng hợp</b>; tag nộp chờ đủ hồ sơ T4/T5.</p><p>Chưa xác nhận trình bày, exit ticket hoặc LMS.</p></aside></div>''',
         'Nguồn: decision.md, group_report.md. Vai phân công không phải đóng góp đã được xác nhận.'))
@@ -75,7 +75,7 @@ def build_html(summary, numeric_review=None):
     if numeric_review is not None:
         counts=numeric_review
         bodies[0]=bodies[0].replace('T4/T5: chưa có kết quả xác nhận.',
-            'T4: 40 mã tạm từ bảng số; P4 đã xác nhận 10/10 phụ trách và 10/10 phản biện.<br>T5: 0 thao tác; 2 ứng viên chờ kiểm.').replace('T3: người dùng chạy offline, đã kiểm số tổng hợp.',
+            'T4: 40 mã tạm; bản P4 báo phụ trách và phản biện 10/10, chờ đối chiếu.<br>T5: 0 thao tác; 2 ứng viên chờ kiểm.').replace('T3: người dùng chạy offline, đã kiểm số tổng hợp.',
             'T3: offline, đã kiểm số tổng hợp.')
         cause_table='<table><tr><th>Mã tạm</th><th>Episode / mẫu số</th><th>Trong mẫu</th></tr>'+''.join(
             f'<tr><td>{c}</td><td>{counts[c]}/40</td><td>{100*counts[c]/40:.1f}%</td></tr>' for c in ('MDL','LBL','SNS','PRC'))+'</table>'
@@ -83,7 +83,7 @@ def build_html(summary, numeric_review=None):
             '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
             '''<p>Giữ mẫu NHOM47, 40/40 evidence có số, giả thuyết cạnh tranh và phép kiểm tiếp theo.</p>
 <p>Đối chiếu số 40/40 mục: 262 dòng GT, 330 cặp khớp. Đây là kiểm nhất quán, chưa thay kiểm trực tiếp hoặc phản biện.</p></div>
-<aside><h2>Giới hạn cần giữ</h2><p>Đã lưu <b>10/10 quan sát P1</b> do Hải cung cấp. Hạ/Dương đã cùng kiểm 10 mục P1 theo xác nhận của Hải. 40 mã vẫn tạm; chưa có điểm coach.</p>
+<aside><h2>Giới hạn cần giữ</h2><p>Đã lưu <b>10/10 quan sát P1</b> do Hải cung cấp. Hạ và Dương mỗi người kiểm 5 mục P1; chờ đối chiếu ID. 40 mã vẫn tạm; chưa có điểm coach.</p>
 <p>T5 chọn <b>0 thao tác</b>; 2 ứng viên nội bộ chưa đủ căn cứ giữ/xóa ID. Nhãn nguồn không đổi.</p>
 <hr><p>AI không xem LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
             'Nguồn: numeric_review.md; tệp episode chi tiết chỉ lưu ở máy nhóm, không công khai.')
@@ -95,7 +95,7 @@ def build_html(summary, numeric_review=None):
 <p>Cờ có thể chồng lặp. Báo cáo track chỉ lưu trong local/; không sửa evalkit hoặc nhãn.</p><hr>
 <p>Chưa có kiểm tay/precision hoặc demo trước lớp ≤2 phút. <b>Chưa tuyên bố đủ bonus B.</b></p></aside></div>''',
             'Nguồn: Track Health Monitor chạy thật sau xác nhận phạm vi AI; không xem ảnh LiDAR.')
-        bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','P1 ĐÃ KIỂM CHÉO · T4 CHƯA CHỐT') for body in bodies]
+        bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 · Day 28 · Đánh giá độc lập</title><style>

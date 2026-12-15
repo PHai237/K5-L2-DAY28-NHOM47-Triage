@@ -1,6 +1,6 @@
 # Lời dẫn trình bày Day 28 — NHOM47
 
-Đây là kịch bản nháp dùng với `ket-qua/present.pdf` hiện tại, chưa phải xác nhận đã trình bày. Các vai và thời lượng dưới đây là đề nghị để nhóm luyện nói. Kịch bản chỉ có số tổng hợp; các mã T4 vẫn tạm, P4 đã xác nhận 10/10 phụ trách và 10/10 phản biện, còn T5 chưa có căn cứ trực tiếp và điểm coach. Khi có kết quả mới, phải cập nhật báo cáo/slide trước rồi sửa lời dẫn tương ứng.
+Đây là kịch bản nháp dùng với `ket-qua/present.pdf` hiện tại, chưa phải xác nhận đã trình bày. Các vai và thời lượng dưới đây là đề nghị để nhóm luyện nói. Kịch bản chỉ có số tổng hợp; các mã T4 vẫn tạm; P4 báo 10/10 phụ trách và 10/10 phản biện, đang cần đối chiếu phạm vi với thông tin Hải từng báo 5 P2. T5 chưa có căn cứ trực tiếp và điểm coach. Khi có kết quả mới, phải cập nhật báo cáo/slide trước rồi sửa lời dẫn tương ứng.
 
 | Slide | Người nói đề nghị | Thời gian | Nội dung |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, đã có kiểm chéo 10 mục P1, chưa có điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; Hạ và Dương đã cùng thảo luận/đối chiếu cả 10 mục P1 trên lớp, thống nhất theo xác nhận của Hải; Hùng đã kiểm 5 mục của Dương, chờ Dương cập nhật chi tiết. Còn phản biện P1 và quan sát phụ trách của ba vai còn lại. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
+Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, đã nhận kiểm chéo 5 mục P1/người từ Hạ và Dương, chờ ID, chưa có điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; Hạ và Dương mỗi người đã thảo luận/đối chiếu 5 mục P1 trên lớp, thống nhất theo xác nhận của Hải; Thông tin Hùng kiểm 5 mục P2 đang mâu thuẫn với bản chuyển lại ghi 10/10, cần đối chiếu với Hùng/Dương. Còn phản biện P1 và quan sát phụ trách của ba vai còn lại. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
 
 Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
 

@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Tái lập 12 điểm | `ket-qua/metrics_repro.md`: 6 cấu hình, 20 hàng sequence, pooling, tử/mẫu số, delta và độ nhạy | Đã kiểm số tổng hợp; không chạy lại T2 |
 | Cắt lát/thời gian 15 điểm | `ket-qua/slices.md`, `audit_aggregates.py` | Người dùng chạy T3 PASS; đã kiểm số tổng hợp, có nhận xét class/khoảng cách/gap/thời gian; chưa xác nhận nguyên nhân |
-| Nguyên nhân 30 điểm | `triage.json` nội bộ và `numeric_review.md` tổng hợp | Đã phân tích số 40/40 mục, MDL/LBL/SNS/PRC tạm=18/7/13/2; checker đạt; P4 đã xác nhận 10/10 mục phụ trách và 10/10 mục phản biện; các vai khác và độ đúng coach còn chờ |
+| Nguyên nhân 30 điểm | `triage.json` nội bộ và `numeric_review.md` tổng hợp | Đã phân tích số 40/40 mục, MDL/LBL/SNS/PRC tạm=18/7/13/2; checker đạt; đã lưu 10 quan sát thực tế P1, đã ghi nhận Hạ/Dương mỗi người đối chiếu 5 mục P1 theo xác nhận của Hải; bản P4 báo 10/10 phụ trách và 10/10 phản biện, cần đối chiếu phạm vi; còn phản biện P1 và độ đúng coach |
 | Sửa nhãn 15 điểm | `fixes.csv` nội bộ, 2 ứng viên local/ | Đã rà số, chọn 0 thao tác; 2/2 ứng viên qua checker nhưng chưa đủ căn cứ vật/class/ID; nhãn gốc giữ nguyên, điểm coach chưa có |
 | Weighted recall 8 điểm | `report/team/group_report.md`, slices | 7231/8658→6762/8658, −5,4170 đpt; có lý do trọng số, so recall thường và IDSW riêng |
 | Báo cáo/quyết định 12 điểm | `group_report.md`, `decision.md` | Đã viết phần độc lập và đề nghị Hold; bảng nguyên nhân/căn cứ T5/điểm coach chờ bằng chứng, không dùng số 0 |

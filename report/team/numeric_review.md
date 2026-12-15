@@ -1,10 +1,11 @@
 # Phân tích T4 bằng bảng số và rà T5 — NHOM47
 
+Trạng thái bản Hải trước hợp nhất: các số 40 mã tạm dưới đây thuộc bản Hải. Dương giữ việc gộp theo chủ mục; chưa nhập các bản T4 riêng và chưa chốt thống kê nguyên nhân của bản nhóm cuối.
 Ngày 15/12/2026, người dùng xác nhận coach đã cho AI đọc số liệu chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR. Codex đã dùng quyền này để đọc các bảng số qua API chính thức, giữ nguyên mẫu NHOM47 và không mở ảnh, điểm BEV hoặc trình xem LiDAR. Quyền mở rộng được ghi theo xác nhận của người dùng, không phải xác nhận độc lập từ coach.
 
 ## T4: 40 mục đã được phân tích số
 
-Đã tạo `ket-qua/triage.json` tại máy nhóm: đúng 40 ID của mẫu gốc, không trùng/thiếu; 40/40 evidence có số đo, lập luận, giả thuyết cạnh tranh và phép kiểm tiếp theo. Mọi mã đều ghi rõ là **mã tạm từ phân tích số**, đã ghi nhận Hạ/Dương cùng đối chiếu 10 mục P1 theo xác nhận của Hải, chưa có chấm độ đúng từ coach. Tệp chi tiết bị Git bỏ qua; chỉ bảng tổng hợp dưới đây được công khai.
+Đã tạo `ket-qua/triage.json` tại máy nhóm: đúng 40 ID của mẫu gốc, không trùng/thiếu; 40/40 evidence có số đo, lập luận, giả thuyết cạnh tranh và phép kiểm tiếp theo. Mọi mã đều ghi rõ là **mã tạm từ phân tích số**, đã ghi nhận Hạ/Dương mỗi người đối chiếu 5 mục P1 theo xác nhận của Hải, chưa có chấm độ đúng từ coach. Tệp chi tiết bị Git bỏ qua; chỉ bảng tổng hợp dưới đây được công khai.
 
 | Mã tạm | Số episode | Mẫu số | Tỉ lệ trong mẫu |
 | --- | --- | --- | --- |
@@ -52,4 +53,4 @@ Lượt đo có ghi thời gian: 2,2833 giây, khoảng 772,14 track/giây, gồ
 
 ## Việc chưa được xác nhận
 
-Đã nhận và lưu đủ 10 quan sát trực tiếp P1 do Hải cung cấp trong hội thoại, theo yêu cầu lưu hộ; không cần nhập lại. Chưa nhận hồ sơ quan sát P2/P3 tại máy này. Bản nháp Hùng tải về ghi nhận P4 đã hoàn tất 10/10 mục phụ trách và 10/10 mục phản biện; đây là trạng thái bàn kiểm do Hùng cung cấp, không suy ra các vai khác. T4 vẫn có 40 mã tạm, chưa có độ đúng coach. AI đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp, không thay phản biện con người. T5, điểm coach, trình bày, exit ticket và LMS vẫn cần hoạt động thật. Bản nhóm hiện tại giữ các xác nhận đã có; xem [tiến độ và bản bàn giao](review_progress.md).
+Đã nhận và lưu đủ 10 quan sát trực tiếp P1 do Hải cung cấp trong hội thoại, theo yêu cầu lưu hộ; không cần nhập lại. Chưa nhập các bản T4 riêng vào bản Hải. Báo cáo P4 trên repo ghi Hùng tự xác nhận 10/10 phụ trách và 10/10 phản biện theo bản nháp Hùng tải; giữ nguyên nguồn này, chưa quyết định thay Hùng/Dương về phạm vi phản biện; Hải xác nhận Hạ và Dương mỗi người đã thảo luận 5 mục P1 trên lớp và thống nhất: 10 lượt người–mục P1 theo số lượng được báo; chưa biết số mục duy nhất vì thiếu ID của hai tập 5. Mỗi người đã đạt mức tối thiểu 5 mục phản biện của người khác. Chưa nhận xác nhận phản biện của P1. Hùng đang cần đối chiếu: Hải từng báo 5 mục P2, nhưng thông tin chuyển lại Hùng ghi 10/10; chưa chốt số lượng/chủ mục hoặc chọn ID thay. Dương giữ hợp nhất, không nhập bản khác vào bản Hải trong lúc chờ. T4 vẫn có 40 mã tạm, chưa có độ đúng coach. AI đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp, không thay phản biện con người. T5, điểm coach, trình bày, exit ticket và LMS vẫn cần hoạt động thật. Bản nhóm hiện tại giữ các xác nhận đã có; xem [tiến độ và bản bàn giao](review_progress.md).
