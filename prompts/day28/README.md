@@ -2,6 +2,8 @@
 
 Mỗi người mở đúng tệp của mình, sao chép **toàn bộ prompt** vào phiên AI có quyền đọc checkout Day 28 của nhóm. Bốn prompt độc lập, đã có bối cảnh, phạm vi được sửa, phép kiểm, 10 mục phụ trách, vòng phản biện và đầu ra bàn giao. Không cần dán lại gói dữ liệu hoặc ảnh vào chat.
 
+Dương cần agent mở giao diện trước thì dùng [prompt mở Error Triage cho P2](P2_mo_ErrorTriage.md). Tên đúng là `error_triage.html`; prompt này chỉ xử lý đường dẫn/tệp và mở trình duyệt cho Dương xem, không cho AI xem LiDAR. Trên trình duyệt mới, hiển thị lại mẫu cố định bằng đúng mã NHOM47 khác với việc tạo/ghi đè tệp mẫu gốc; giữ nguyên `sample40.json` và đối chiếu mẫu trước khi làm.
+
 | Người nhận | Prompt | Đầu việc chính | Vòng phản biện |
 | --- | --- | --- | --- |
 | Phạm Hải · P1 | [P1_PhamHai.md](P1_PhamHai.md) | Số liệu T2/T3, weighted và đối soát | Kiểm ≥5 mục của Dương |
