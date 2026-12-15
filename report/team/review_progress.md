@@ -2,6 +2,12 @@
 
 Cập nhật16/12/2026. Hải đã trực tiếp xem và cung cấp quan sát cho5 mục P2; đã lưu5 lượt phản biện, đủ mức tối thiểu5 mục người khác. **Đã kiểm không đồng nghĩa đã đồng ý nguyên nhân:** có2 mục còn chưa chắc. Không biến việc hộp giữ vị trí thành bằng chứng không đổi ID, và không đồng nhất số điểm ở mức khung hiển thị với support trong hộp khi chưa rõ phạm vi.
 
+## Bản bàn giao mới nhất của Dương — 0230
+
+Đã nhận và nhập nguyên trạng `ban_nhom_moi_nhat_0230.json`. So với bản Hải trả,40 mã/evidence/dấu phụ trách giữ nguyên; bản Dương bổ sung5 dấu phản biện trên phần P1. Tổng hiện có29 cờ phụ trách và24 cờ phản biện; cả5 lượt Hải kiểm P2 vẫn được giữ. P1=9/10,P2=10/10,P3=10/10,P4=0/10 trong tệp này; mục P1 chưa chắc vẫn chưa tích. Đây là bản bàn giao hiện hành, thay bản29/19 về trạng thái nhóm.
+
+Các mốc19 cờ bên dưới là bước Hải đã trả trước khi Dương cập nhật. Không gửi bản19 cờ cũ để đè bản0230. Người tiếp nhận chỉ cần lấy đúng bản P4 mới nhất để gộp10 mục chủ P4, giữ phần hiện có và đọc nhận xét còn chưa chắc. Chưa tìm thấy tệp P4 riêng tại máy này; không yêu cầu Dương hoặc các thành viên làm lại việc đã ghi nhận.
+
 ## Bản nhóm đã nhận và bản trả
 
 Đã nhập nguyên trạng `ban_nhom_moi_nhat_cho_Hai.json` Dương gửi, đối chiếu mẫu40 ID và sao lưu bản Hải trước nhập. Bản đầu vào có29 cờ phụ trách và14 cờ phản biện; các phần P2/P3 đều10/10. Bản trả `ban_nhom_sau_Hai_phan_bien.json` đủ40 dòng, **chỉ5 peer_checked trên mục P2 đổi false thành true**.40 mã,40 evidence,29 cờ phụ trách và14 cờ phản biện cũ giữ nguyên; tổng cờ phản biện hiện19. Đây là bản trả Dương, không phải hồ sơ nộp cuối.
@@ -21,4 +27,4 @@ Cờ trong bản nháp không mã hóa danh tính người phản biện. Giao d
 
 Không dùng lại `draft_Hai.json` hoặc ZIP cũ đè bản nhóm. Các bản trước đều giữ làm lịch sử. Không tự xuất triage cuối, áp dụng sửa nhãn hoặc tạo tag; P1 phụ trách vẫn9/10 và một mục cần đối chiếu BEV/support. Dương giữ việc hợp nhất, đọc nhận xét và quyết định cùng chủ mục/nhóm trước khi chốt.
 
-AI chỉ biên tập quan sát Hải báo và kiểm tệp, không xem LiDAR. Không chạy lại T2/T3, tạo lại mẫu hoặc sửa nguồn. Fixes vẫn0 thao tác; ứng viên và điểm coach chưa chốt. Trình bày/cá nhân/LMS chưa xác nhận.
+Quan sát trực tiếp được ghi theo lời Hải báo; các công cụ chỉ biên tập và kiểm tính toàn vẹn tệp. Không chạy lại T2/T3, tạo lại mẫu hoặc sửa nguồn. Fixes vẫn 0 thao tác; ứng viên và điểm coach chưa chốt. Trình bày/cá nhân/LMS chưa xác nhận.

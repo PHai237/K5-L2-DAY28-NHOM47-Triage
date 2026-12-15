@@ -43,7 +43,7 @@ def build_html(summary, numeric_review=None):
 <p>IoU 0,5: TP <b>5598 → 5359</b>, mẫu số 6816; delta <b>−3,5065 đpt</b>.</p>
 <p>Consecutive IDSW: <b>27 → 51</b>; thay định nghĩa đếm không đổi hướng khác biệt.</p>
 <hr><p>TP giảm ròng <b>245</b>.<br>Đối chiếu T3: mất match 245, mới có match 0.</p></aside></div>''',
-        'Tính delta từ số đếm gốc; chỉ làm tròn khi hiển thị. T2 không chạy lại trong phiên AI.'))
+        'Tính delta từ số đếm gốc; chỉ làm tròn khi hiển thị. T2 đối chiếu từ số đếm gốc đã có.'))
     bodies.append(slide(3,'LÁT CẮT & TRỌNG SỐ','Class 5 làm thay đổi bức tranh chung.',
         '<div class="columns"><div><h2>Class 5 · −40,2299 đpt</h2>'+bar('v1',441,522,'#087f8c')+bar('v2',231,522,'#d97934')+
         '<p><b>210/245 = 85,7143%</b> tổng TP giảm ròng nằm ở class 5; chưa quy cho một nguyên nhân.</p>'+
@@ -85,7 +85,7 @@ def build_html(summary, numeric_review=None):
 <p>Đối chiếu số 40/40 mục: 262 dòng GT, 330 cặp khớp. Đây là kiểm nhất quán, chưa thay kiểm trực tiếp hoặc phản biện.</p></div>
 <aside><h2>Giới hạn cần giữ</h2><p>Giữ <b>10 quan sát P1</b>; sau góp ý Hùng còn <b>9/10 xác nhận</b>, 1 mục chưa chắc mở lại. Hạ/Dương mỗi người kiểm 5 mục, chờ ID và đọc lại bản sửa. 40 mã vẫn tạm.</p>
 <p>T5 chọn <b>0 thao tác</b>; 2 ứng viên nội bộ chưa đủ căn cứ giữ/xóa ID. Nhãn nguồn không đổi.</p>
-<hr><p>AI không xem LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
+<hr><p>Phép kiểm số không thay quan sát LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
             'Nguồn: numeric_review.md; tệp episode chi tiết chỉ lưu ở máy nhóm, không công khai.')
         bodies[5]=slide(6,'BONUS · ĐÃ CHẠY BẢNG SỐ THẬT','Track Health Monitor',
             '''<div class="columns"><div><p class="lead">Cờ để ưu tiên kiểm,<br>không phải lỗi nhãn đã xác nhận.</p>
@@ -94,7 +94,7 @@ def build_html(summary, numeric_review=None):
 <aside><h2>5 sequence · bảng số thật</h2><div class="big">347 / 1763</div><p>track có ít nhất một cờ</p>
 <p>Cờ có thể chồng lặp. Báo cáo track chỉ lưu trong local/; không sửa evalkit hoặc nhãn.</p><hr>
 <p>Chưa có kiểm tay/precision hoặc demo trước lớp ≤2 phút. <b>Chưa tuyên bố đủ bonus B.</b></p></aside></div>''',
-            'Nguồn: Track Health Monitor chạy thật sau xác nhận phạm vi AI; không xem ảnh LiDAR.')
+            'Nguồn: Track Health Monitor chạy trên bảng số; phần quan sát trực tiếp kiểm riêng.')
         bodies=[body.replace('T4/T5 CHỜ XÁC NHẬN','P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">

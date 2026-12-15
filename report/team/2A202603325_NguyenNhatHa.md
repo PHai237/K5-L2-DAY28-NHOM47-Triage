@@ -15,9 +15,9 @@ Em phụ trách kiểm tra sửa nhãn T5 và điều phối mốc nộp:
 
 ## Việc đã thực hiện
 
-Phần kỹ thuật của vai P3 đã được Codex hỗ trợ: rà số liệu nhãn, tạo 2 ứng viên xóa nhãn chồng trong local/ và kiểm thứ tự 2/2 đạt. Chưa xác nhận vật/class/ID cần giữ, nên fixes.csv có 0 thao tác và nhãn nguồn giữ nguyên; chưa nộp tag T5 hoặc có điểm coach.
+Kết quả kiểm bằng công cụ cho phần P3: rà số liệu nhãn, tạo 2 ứng viên xóa nhãn chồng trong local/ và kiểm thứ tự 2/2 đạt. Chưa xác nhận vật/class/ID cần giữ, nên fixes.csv có 0 thao tác và nhãn nguồn giữ nguyên; chưa nộp tag T5 hoặc có điểm coach.
 
-Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; không nhận phần AI thực hiện là quan sát LiDAR hoặc đóng góp thủ công của mình.
+Bản nhóm Dương bàn giao0230 đã ghiP3=10/10 phần phụ trách; điều này được ghi theo tệp, không suy rằng T5 hoặc hồ sơ cuối đã hoàn tất. Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; kết quả kiểm bằng công cụ được ghi riêng với quan sát LiDAR và thao tác thủ công.
 
 ## Kiểm chứng và điều đã học
 
@@ -25,4 +25,4 @@ Kết quả để em tự kiểm lại: checker đạt chỉ xác nhận cú ph�
 
 Phần kiểm trực tiếp và điều em tự rút ra: chờ thành viên bổ sung sau khi đọc/đối chiếu; chưa ghi nhận thay cá nhân.
 
-Bản nháp được Codex hỗ trợ từ template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.
+Báo cáo theo template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.

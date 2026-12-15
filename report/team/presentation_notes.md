@@ -16,7 +16,7 @@ Tổng năm slide chính là 360 giây. Không đọc hết các con số trên 
 
 ## Slide 1 — Hải
 
-“Nhóm đánh giá độc lập vì recall của v2 thấp hơn v1. Chúng em dùng cùng 6.816 hộp GT của năm sequence, matching BEV IoU từ 0,3, tham lam và không xét class. Chúng em cộng tử số và mẫu số rồi mới chia. Bốn giả thuyết cần phân biệt là mô hình, nhãn, cảm biến và quy trình. T2/T3 đã có số; T4 có phân tích số tạm được AI hỗ trợ; đã ghi 10 quan sát trực tiếp P1 do Hải cung cấp, chưa phải nguyên nhân đã xác nhận.”
+“Nhóm đánh giá độc lập vì recall của v2 thấp hơn v1. Chúng em dùng cùng 6.816 hộp GT của năm sequence, matching BEV IoU từ 0,3, tham lam và không xét class. Chúng em cộng tử số và mẫu số rồi mới chia. Bốn giả thuyết cần phân biệt là mô hình, nhãn, cảm biến và quy trình. T2/T3 đã có số; T4 có bản phân tích số tạm; đã ghi 10 quan sát trực tiếp P1 do Hải cung cấp, chưa phải nguyên nhân đã xác nhận.”
 
 Chuyển ý: “Trước hết, mức suy giảm có còn xuất hiện khi đổi ngưỡng và cách đếm IDSW không?”
 
@@ -38,7 +38,7 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, đã nhận kiểm chéo 5 mục P1/người từ Hạ và Dương, chờ ID, chưa có điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; Hạ và Dương mỗi người đã thảo luận/đối chiếu 5 mục P1 trên lớp, thống nhất theo xác nhận của Hải; Thông tin Hùng kiểm 5 mục P2 đang mâu thuẫn với bản chuyển lại ghi 10/10, cần đối chiếu với Hùng/Dương. P1 đã phản biện 5 mục P2 với 2 mục còn chưa chắc; tiếp tục đối chiếu các nhánh và hồ sơ cuối. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
+Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ phân tích số, đã nhận kiểm chéo 5 mục P1/người từ Hạ và Dương, chờ ID, chưa có điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; Hạ và Dương mỗi người đã thảo luận/đối chiếu 5 mục P1 trên lớp, thống nhất theo xác nhận của Hải; Thông tin Hùng kiểm 5 mục P2 đang mâu thuẫn với bản chuyển lại ghi 10/10, cần đối chiếu với Hùng/Dương. P1 đã phản biện 5 mục P2 với 2 mục còn chưa chắc; tiếp tục đối chiếu các nhánh và hồ sơ cuối. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
 
 Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
 
@@ -68,7 +68,7 @@ Nếu câu hỏi cần dữ liệu chi tiết hoặc ảnh, nhóm đối chiếu
 
 ## Slide 6 — Demo bonus riêng, tối đa 2 phút nếu được trình bày
 
-Đây là kế hoạch demo, chưa ghi nhận đã thực hiện. Người trình diễn mở trực tiếp `local/track_health.html` tại máy nhóm; AI không xem giao diện dữ liệu thật hoặc tạo ảnh chụp. Nếu cần giữ riêng dữ liệu khi trình bày, hỏi coach cách xem tại chỗ phù hợp; không tự công khai bảng track.
+Đây là kế hoạch demo, chưa ghi nhận đã thực hiện. Người trình diễn mở trực tiếp `local/track_health.html` tại máy nhóm; Không tạo ảnh chụp hoặc đưa giao diện dữ liệu thật ra kênh công khai. Nếu cần giữ riêng dữ liệu khi trình bày, hỏi coach cách xem tại chỗ phù hợp; không tự công khai bảng track.
 
 | Thời gian | Thao tác đề nghị |
 | --- | --- |

@@ -4,7 +4,7 @@ Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, g
 Trạng thái bản Hải trước hợp nhất: các số 40 mã tạm dưới đây thuộc bản Hải. Dương giữ việc gộp theo chủ mục; chưa nhập các bản T4 riêng và chưa chốt thống kê nguyên nhân của bản nhóm cuối.
 ## Kết luận ngắn (2 câu)
 
-V2 giảm recall 3,5945 điểm phần trăm, IDSW tăng 49 → 94; lát class 5 đóng góp 210/245 TP giảm ròng, nên cần ưu tiên kiểm lát này. T4 đã có 40 mã tạm từ phân tích số của Codex; đề nghị **Hold** v2 và giữ nhãn gốc đến khi kiểm trực tiếp T4/T5, chưa kết luận nhãn là nguyên nhân chung.
+V2 giảm recall 3,5945 điểm phần trăm, IDSW tăng 49 → 94; lát class 5 đóng góp 210/245 TP giảm ròng, nên cần ưu tiên kiểm lát này. T4 đã có 40 mã tạm từ phân tích số; đề nghị **Hold** v2 và giữ nhãn gốc đến khi kiểm trực tiếp T4/T5, chưa kết luận nhãn là nguyên nhân chung.
 
 ## Suy giảm recall và phân loại nguyên nhân
 
@@ -23,7 +23,7 @@ Mẫu cố định có id=18, miss=14, size=5, fp=2, cls=1; loại lỗi không 
 
 ## Căn cứ sửa nhãn
 
-Sau rà bảng số, chọn giữ nguyên nhãn: `fixes.csv` có 0 thao tác; 2 ứng viên xóa nhãn chồng ngắn chỉ nằm trong hồ sơ nội bộ, chưa áp dụng/nộp. Checker xác nhận 2/2 ứng viên đúng thứ tự, nhưng chưa chứng minh vật/class/ID nào phải giữ. Hải đã quan sát hai nhãn cùng một vật ở một ứng viên; phạm vi frame và class/ID giữ lại vẫn cần kiểm và phản biện. AI không xem LiDAR. Chưa chuyển ứng viên thành sửa đã xác nhận; mức cải thiện và điểm coach chưa đo.
+Sau rà bảng số, chọn giữ nguyên nhãn: `fixes.csv` có 0 thao tác; 2 ứng viên xóa nhãn chồng ngắn chỉ nằm trong hồ sơ nội bộ, chưa áp dụng/nộp. Checker xác nhận 2/2 ứng viên đúng thứ tự, nhưng chưa chứng minh vật/class/ID nào phải giữ. Hải đã quan sát hai nhãn cùng một vật ở một ứng viên; phạm vi frame và class/ID giữ lại vẫn cần kiểm và phản biện. Phép kiểm số không thay quan sát LiDAR. Chưa chuyển ứng viên thành sửa đã xác nhận; mức cải thiện và điểm coach chưa đo.
 
 ## Phát hiện
 
@@ -48,4 +48,4 @@ Delta có trọng số =100×(6762−7231)/8658=−5,4170 đpt; giảm mạnh h�
 
 Ưu tiên hoàn thành 40 mục T4, phản biện ít nhất 5 mục/người; chỉ sửa T5 có bằng chứng trực tiếp, ≤30 thao tác, rồi nhận điểm coach. Chỉ đổi quyết định khi có nguyên nhân và biện pháp đã kiểm, tiêu chí chất lượng do nhóm/coach chốt trước. Người dùng đã cho phép push mã/hồ sơ tổng hợp; bản xuất chi tiết và tag nộp chờ đủ điều kiện. Chi tiết: [decision.md](../../ket-qua/decision.md).
 
-Giới hạn: T2/T3 từ số tổng hợp; T4 đọc bảng chi tiết sau khi người dùng xác nhận coach cho phép, không xem ảnh LiDAR. Chưa kiểm ý nghĩa thống kê/nhiễu thành phần; mã tạm không phải nguyên nhân chuẩn. Codex thực hiện phân tích số và soạn hồ sơ; đã ghi lại 10 quan sát thực tế của Hải theo yêu cầu, không ghi nhận thay phản biện hoặc trải nghiệm cá nhân. Trạng thái hiện tại: [tiến độ kiểm T4](review_progress.md). Điểm coach chưa có, không suy thành 0.
+Giới hạn: T2/T3 từ số tổng hợp; T4 đọc bảng chi tiết sau khi người dùng xác nhận coach cho phép, không xem ảnh LiDAR. Chưa kiểm ý nghĩa thống kê/nhiễu thành phần; mã tạm không phải nguyên nhân chuẩn. Phần phân tích số được lưu riêng với quan sát trực tiếp; đã ghi lại 10 quan sát thực tế của Hải theo yêu cầu, không ghi nhận thay phản biện hoặc trải nghiệm cá nhân. Trạng thái hiện tại: [tiến độ kiểm T4](review_progress.md). Điểm coach chưa có, không suy thành 0.

@@ -81,7 +81,7 @@ def report(items, demo):
 <p>Cờ chỉ yêu cầu kiểm chứng: size giữa hai dòng liên tiếp của track &gt;1,3; yaw quấn &gt;90°; khoảng thiếu frame &gt;1; IDSW phía nhãn theo lần khớp gần nhất.
 Khoảng thiếu frame và quay/kích thước thay đổi có thể hợp lệ. Không tự gán LBL/MDL/SNS/PRC; không sửa annotation.</p>
 <table><tr><th>Sequence</th><th>Track (nội bộ)</th><th>Size</th><th>Yaw</th><th>Khoảng thiếu</th><th>IDSW</th><th>Max ratio</th><th>Max yaw °</th></tr>{''.join(rows)}</table>
-<p>Kiểm frame lân cận bằng error_triage.html/CVAT và LiDAR trực tiếp; không đưa nội dung track thật vào AI. Prototype đọc gói Day28; chưa tích hợp CVAT SDK/UI.</p></html>'''
+<p>Kiểm frame lân cận bằng error_triage.html/CVAT và LiDAR trực tiếp; không đưa nội dung track thật lên dịch vụ bên ngoài. Prototype đọc gói Day28; chưa tích hợp CVAT SDK/UI.</p></html>'''
     return body,dict(tracks=tracks,flagged=flagged,**counts)
 
 

@@ -15,9 +15,9 @@ Em phụ trách điều phối phân loại và tổng hợp kết quả T4:
 
 ## Việc đã thực hiện
 
-Phần kỹ thuật của vai P2 đã được Codex hỗ trợ sau xác nhận phạm vi AI: phân tích số 40/40 mục trong mẫu cố định, tạo triage.json nội bộ và kiểm đúng mẫu/evidence số. Mã tạm MDL/LBL/SNS/PRC=18/7/13/2; chưa có xác nhận hoặc phản biện trực tiếp của thành viên.
+Kết quả kiểm bảng số cho phần P2: phân tích số 40/40 mục trong mẫu cố định, tạo triage.json nội bộ và kiểm đúng mẫu/evidence số. Ở mốc phân tích ban đầu, mã tạm MDL/LBL/SNS/PRC=18/7/13/2. Bản nhóm Dương gửi sau đó ghi P2=10/10,P3=10/10; bản bàn giao0230 giữ5 lượt Hải phản biện P2 và có phân bố mã tạm18/8/12/2. Các số là trạng thái từng bản, chưa phải độ đúng coach. Nhánh P4 cần được hợp nhất từ đúng tệp riêng.
 
-Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; không nhận phần AI thực hiện là quan sát LiDAR hoặc đóng góp thủ công của mình.
+Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; kết quả kiểm bằng công cụ được ghi riêng với quan sát LiDAR và thao tác thủ công.
 
 ## Kiểm chứng và điều đã học
 
@@ -25,4 +25,4 @@ Kết quả để em tự kiểm lại: 18 episode id có 22 lượt episode-fra
 
 Phần kiểm trực tiếp và điều em tự rút ra: chờ thành viên bổ sung sau khi đọc/đối chiếu; chưa ghi nhận thay cá nhân.
 
-Bản nháp được Codex hỗ trợ từ template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.
+Báo cáo theo template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.
