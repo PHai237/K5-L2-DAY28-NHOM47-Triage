@@ -60,6 +60,26 @@ class PresentationTests(unittest.TestCase):
         self.assertIn('cờ không ghi danh tính', slide)
         self.assertIn('chưa có quan sát được chấp nhận', slide)
 
+    def test_authorized_visual_counts_are_separate_from_human_flags(self):
+        content=FIXTURE+'| BEV được ủy quyền | 14 | 40 |\n| P4 trong lượt BEV | 10 | 10 |\n'
+        state=parse_review_summary(content)
+        self.assertEqual(state['visual_checked'],14)
+        self.assertEqual(sum(state['owners'].values()),16)
+        rendered=build_html(dict(weighted=(100,80,70)),dict(MDL=18,LBL=7,SNS=13,PRC=2),state)
+        self.assertIn('Đã kiểm BEV bổ sung 10/10 mục P4.',rendered)
+        self.assertIn('16/40 phụ trách, 20/40 phản biện',rendered)
+        self.assertIn('không ghi thành quan sát Hùng/Hạ',rendered)
+
+    def test_visual_requires_both_scope_counts(self):
+        with self.assertRaises(ValueError):
+            parse_review_summary(FIXTURE+'| BEV được ủy quyền | 14 | 40 |\n')
+
+    def test_visual_counts_must_fit_total_and_role_scope(self):
+        for total,p4 in ((5,10),(41,10),(14,11)):
+            text=FIXTURE+f'| BEV được ủy quyền | {total} | 40 |\n| P4 trong lượt BEV | {p4} | 10 |\n'
+            with self.subTest(total=total,p4=p4),self.assertRaises(ValueError):
+                parse_review_summary(text)
+
 
 if __name__ == '__main__':
     unittest.main()

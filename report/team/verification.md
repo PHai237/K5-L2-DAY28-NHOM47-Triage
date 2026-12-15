@@ -1,5 +1,8 @@
 # Kiểm chứng kỹ thuật — NHOM47
 
+**Cập nhật sau ủy quyền xem LiDAR:** đã kiểm BEV bổ sung 14 mục,gồm 10/10 P4;triage40/40 đạt checker. 73 kiểm thử giả lập đạt. Các dòng “không xem LiDAR/còn xem P4” ở mốc cũ bên dưới là lịch sử trước ủy quyền; xem [kết quả hiện hành](authorized_visual_review.md).
+
+
 Cập nhật16/12/2026. Giữ kết quả setup/T2/T3 và mẫu cố định đã có; không chạy lại để làm mới báo cáo. Dữ liệu nguồn, evalkit, giao diện gốc và template giữ nguyên. Quan sát trực tiếp được ghi theo thành viên thực hiện; kiểm số tự động không thay việc xem LiDAR, phản biện hoặc sửa nhãn.
 
 ## Các phép kiểm đã thực hiện
@@ -34,7 +37,7 @@ Báo cáo cá nhân và exit ticket còn phần từng người đọc/xác nh�
 
 ## Kiểm lượt biên tập và gói tiếp nhận
 
-Đã chạy lại24 kiểm T3 giả lập và28 kiểm offline:52/52 đạt. Audit số tổng hợp5 phân hoạch/130 tỉ lệ/30 hàng thời gian đạt. PDF dựng lại6 trang/163095 byte/không raster; đo bố cục Chrome cả6 trang không chạm footer.
+Đã chạy lại24 kiểm T3 giả lập và28 kiểm offline:52/52 đạt. Audit số tổng hợp 5 phân hoạch/130 tỉ lệ/30 hàng thời gian đạt. PDF dựng lại6 trang/163095 byte/không raster; đo bố cục Chrome cả 6 trang không chạm footer.
 
 Đối chiếu chốt:40 mục hợp lệ schema,29 cờ phụ trách,19 cờ phản biện;10 mục P4 đang ở nhánh chưa nhận và1 mục P1 chưa chắc. Không tự gán cờ theo báo cáo tổng. Gói tiếp nhận nội bộ10 entry/17993 byte, CRC và từng entry khớp nguồn; không có dữ liệu điểm/ảnh/nhãn nguồn. Bản nhóm và các quan sát không bị sửa khi biên tập văn bản; mẫu cố định giữ nguyên. Chưa đủ dữ liệu để coi nhánh P4 đã hợp nhất, chưa tạo tag hoặc xác nhận nộp bài.
 
@@ -48,7 +51,7 @@ Báo cáo cá nhân và exit ticket còn phần từng người đọc/xác nh�
 
 Báo cáo nhóm,decision,lời dẫn và PDF hiện dùng cùng mã tạm18/8/12/2,29 cờ phụ trách và24 cờ phản biện. Thêm nguồn [tổng hợp hiện hành](current_review_summary.md); trình dựng slide đọc bảng tổng hợp này, không dùng bảng lịch sử18/7/13/2 khi đã có bản nhóm mới.
 
-Kiểm lại ba bộ giả lập:24 T3+28 offline+6 dựng slide=58/58 đạt. Sáu kiểm mới dùng số tổng hợp giả, phát hiện bảng thiếu/trùng vai hoặc nguyên nhân, tổng sai, cờ vượt giới hạn và hồi quy dùng nhầm thống kê cũ. Audit tổng hợp5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt. PDF6 trang/161654 byte,không có đối tượng ảnh raster; đo Chrome cả6 trang không chạm footer,khoảng cách nhỏ nhất89,94px.
+Kiểm lại ba bộ giả lập:24 T3+28 offline+6 dựng slide=58/58 đạt. Sáu kiểm mới dùng số tổng hợp giả, phát hiện bảng thiếu/trùng vai hoặc nguyên nhân, tổng sai, cờ vượt giới hạn và hồi quy dùng nhầm thống kê cũ. Audit tổng hợp 5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt. PDF 6 trang/161654 byte, không có đối tượng ảnh raster; đo Chrome cả 6 trang không chạm footer,khoảng cách nhỏ nhất 89,94px.
 
 Lệnh unittest discover toàn thư mục đã gặp1 lỗi nạp test_evalkit vì môi trường chưa có pytest; không cài thêm hoặc thay đổi setup. Kết quả58/58 ở trên là ba bộ giả lập đã chạy riêng, không phải tuyên bố toàn bộ test gốc đều đã chạy.
 
@@ -61,3 +64,13 @@ Lệnh unittest discover toàn thư mục đã gặp1 lỗi nạp test_evalkit v
 Kiểm P4 bằng API chính thức đạt10/10 membership/cùng GT/support/matching so cache, chỉ đọc25 tệp thuộc5 loại số/metadata cho phép; các mở tệp khác bị chặn. Không đọc ảnh/điểm LiDAR, không chạy lệnh T2/T3 hoặc tạo mẫu. Một mục ID ở phía dự đoán được kiểm theo GT thật sự đã ghép trong cửa sổ, tránh nhầm ID dự đoán thành GT; tổng49 lượt episode-frame và50 lượt GT liên quan được báo riêng. Nguồn master và mẫu giữ nguyên byte, không thêm cờ người kiểm/phản biện.
 
 PDF dựng lại6 trang/161705 byte sau đính chính P4; kiểm hồi quy trình bày6/6 đạt. Hồ sơ nội bộ thêm phiếu số P4 và bàn kiểm lọc sẵn vai, chưa phải xác nhận quan sát Hùng hoặc phản biện Hạ. Các mốc PDF/gói cũ phía trên là lịch sử.
+
+## Kiểm hình ảnh sau ủy quyền
+
+Đã xem 28 trang nội bộ:114 panel ngữ cảnh và30 panel so v1/v2 hoặc phạm vi. Các so ID dùng cùng tâm GT và tách lớp dự đoán; không lấy khung chạy theo pred ID làm bằng chứng không tráo ID. Giải mã một frame thật được đối chiếu SHA-256 giữa NumPy và DataView/Float32Array của trình xem:khớp byte. Phép đo khoảng phủ dùng cả cạnh hộp,không chỉ khoảng cách tâm hoặc góc.
+
+Đối chiếu300 frame/900000 cặp XY hiển thị:bán kính quan sát lớn nhất 50,045m. Bốn hộp xa đã đo nằm hoàn toàn ngoài miền điểm của frame; không nhận vùng trống là support 0 hoặc nhãn sai. Mã tạm 14 mục có 2 độ chắc cao,5 vừa,7 thấp;không tự tăng cờ con người hoặc gán lượt bổ sung cho Hùng/Hạ.
+
+Bốn bộ giả lập chạy riêng đạt24 T3+28 offline+9 trình bày+12 phạm vi BEV=73/73. Kiểm mới bao gồm little-endian/Float32,base64/scale sai,hộp quay,khoảng cách tới cạnh,vùng rỗng vàbiên; không đọc pack thật trong kiểm thử. Audit tổng hợp 5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt;triage40/40 đúng mẫu/evidence số. PDF 6 trang/165205 byte, không raster; cả 6 bố cục không chạm footer,khoảng cách nhỏ nhất 89,94px.
+
+Mẫu cố định,master0230 và30 tệp đầu vào số/điểm giữ nguyên hash;ket-qua/triage.json được cập nhật 14 evidence có ledger riêng. Ảnh/HTML chứa điểm ởlocal chỉ phục vụ kiểm,không đưa vàoGit hoặcZIP hồ sơ. Fixes giữ 0 thao tác;điểm coach,phản biện đích danh,trình bày vàLMS chưa được ghi nhận thay.

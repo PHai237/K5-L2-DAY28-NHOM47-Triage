@@ -1,6 +1,6 @@
 # Lời dẫn trình bày Day 28 — NHOM47
 
-Dùng cùng PDF đã cập nhật theo bản Dương0230: mã tạm 18/8/12/2, 29/40 cờ phụ trách và 24/40 cờ phản biện. Đây là lời dẫn nháp, chưa xác nhận đã trình bày. T5 giữ 0 thao tác; chưa có điểm coach. Người nói/thời lượng chỉ là đề nghị luyện nói.
+Dùng cùng PDF sau kiểm BEV được ủy quyền:14/40 mục, gồm 10/10 P4;40 mã tạm18/8/12/2, fixes 0. Cờ con người của0230 và hoạt động cá nhân giữ riêng. Đây là lời dẫn nháp, không phải xác nhận đã trình bày.
 
 | Slide | Người nói đề nghị | Thời gian | Nội dung |
 | --- | --- | --- | --- |
@@ -37,9 +37,9 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản Dương0230 có 18 MDL, 8 LBL, 12 SNS và 2 PRC, đều là mã tạm. Bản đang giữ có 29 cờ phụ trách và 24 cờ phản biện; P1 là 9/10, P2/P3 mỗi vai 10/10. Bàn giao P2 xác nhận P4 chưa có quan sát được chấp nhận; phần kiểm số đã xong, còn Hùng xem 10 mục và Hạ phản biện ít nhất 5. Hải đã kiểm 5 mục P2, còn 2 nhận xét chưa chắc. Cờ không cho biết người phản biện hoặc mức đồng ý nguyên nhân; phải giữ biên bản phạm vi riêng. Nhóm đối chiếu v1/v2 trên cùng GT, support, nhãn và timeline, giữ giả thuyết còn lại cùng phép kiểm phân biệt.
+Dương: “Mẫu NHOM47 giữ40 episode. Mã tạm hiện có18 MDL,8 LBL,12 SNS và2 PRC. Đã kiểm BEV bổ sung14 mục theo ủy quyền, gồm 10/10 P4; không ghi thành quan sát hayphản biện của một người khác. Các trường hợp đủ rõ hỗ trợ giả thuyết v2 co chiều dài vàmất dự đoán/association; trường hợp thưa hoặc ngoài phạm vi vẫn giữ giả thuyết khác và phép kiểm tiếp.
 
-Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
+Một giới hạn đã đo: 300 frame BEV hiển thị đều có 3000 cặp XY, với bán kính quan sát lớn nhất khoảng 50,045 m. Bốn hộp xa đã kiểm nằm ngoài miền điểm của frame, vì vậy ảnh trống không phủ nhận support hoặc chứng minh không có vật. MẫuT4 ưu tiên lỗi cấu trúc, nên không nhân tỷ lệ nguyên nhân với 245 TP mất.”
 
 Hạ: “T5 hiện giữ nguyên nhãn với 0 thao tác trong fixes. Hai ứng viên xóa nhãn chồng ngắn được giữ riêng nội bộ. Checker xác nhận cú pháp và thứ tự 2/2 ứng viên, Hải đã thấy hai nhãn cùng một vật ở một ứng viên, nhưng phạm vi frame và ID/class phải giữ chưa được xác nhận và phản biện. Nhóm cần kiểm LiDAR và frame lân cận trước khi chọn sửa. Không có điểm cải thiện hoặc điểm coach để báo cáo lúc này.”
 

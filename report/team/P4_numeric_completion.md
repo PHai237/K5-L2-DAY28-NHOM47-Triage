@@ -1,5 +1,8 @@
 # Phần kỹ thuật P4 đã hoàn tất — NHOM47
 
+**Cập nhật mới sau ủy quyền:** đã [kiểm BEV bổ sung14 mục, gồm 10/10 P4](authorized_visual_review.md) và soạn bản triage 40 mục. Lượt này không ghi thành Hùng/Hạ thực hiện; cờ nguồn giữ riêng. Các hướng dẫn “còn xemP4” bên dưới là mốc trước khi được ủy quyền.
+
+
 Đã kiểm lại 10/10 mục P4 theo mẫu cố định bằng API chính thức `load_seq`, `match_all`, `build_episodes`. Không chạy lệnh T2/T3 hoặc tạo mẫu mới. Lượt đọc chỉ cho phép 25 tệp thuộc 5 loại bảng số/metadata đã biết; mọi mở tệp khác bị chặn. Không đọc ảnh, tệp điểm LiDAR hay giao diện BEV.
 
 | Nội dung | Kết quả |

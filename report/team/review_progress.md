@@ -1,5 +1,8 @@
 # Tiến độ T4 và bàn giao sau phản biện P1 — NHOM47
 
+**Cập nhật mới sau ủy quyền:** đã [kiểm BEV bổ sung14 mục, gồm 10/10 P4](authorized_visual_review.md) và soạn bản triage 40 mục. Lượt này không ghi thành Hùng/Hạ thực hiện; cờ nguồn giữ riêng. Các hướng dẫn “còn xemP4” bên dưới là mốc trước khi được ủy quyền.
+
+
 **Đính chính sau khi nhận nhánh P2:** [handoff_P2_T4.md](handoff_P2_T4.md) xác nhận P4 chưa có quan sát được chấp nhận; bản tích hàng loạt cũ đã bị loại. Không còn coi việc chỉ lấy tệp P4 là đủ. Cờ phản biện hiện hành do P2 bàn giao: Hùng kiểm 9 mục P1, Hải 5 mục P2, Dương 10 mục P3, P4 chưa có; giữ riêng thảo luận ngoài vòng đã được báo. Đã [kiểm số/soạn phiếu xong 10/10 P4](P4_numeric_completion.md), còn Hùng quan sát 10 mục và Hạ phản biện ít nhất 5. Các mô tả chờ bản riêng/10/10 P4 bên dưới là mốc trước khi nhận bàn giao này.
 
 
@@ -7,13 +10,13 @@ Cập nhật16/12/2026. Hải đã trực tiếp xem và cung cấp quan sát ch
 
 ## Bản bàn giao mới nhất của Dương — 0230
 
-Đã nhận và nhập nguyên trạng `ban_nhom_moi_nhat_0230.json`. So với bản Hải trả,40 mã/evidence/dấu phụ trách giữ nguyên; bản Dương bổ sung5 dấu phản biện trên phần P1. Tổng hiện có29 cờ phụ trách và24 cờ phản biện; cả5 lượt Hải kiểm P2 vẫn được giữ. P1=9/10,P2=10/10,P3=10/10,P4=0/10 trong tệp này; mục P1 chưa chắc vẫn chưa tích. Đây là bản bàn giao hiện hành, thay bản29/19 về trạng thái nhóm.
+Đã nhận và nhập nguyên trạng `ban_nhom_moi_nhat_0230.json`. So với bản Hải trả,40 mã/evidence/dấu phụ trách giữ nguyên; bản Dương bổ sung5 dấu phản biện trên phần P1. Tổng hiện có 29 cờ phụ trách và24 cờ phản biện; cả5 lượt Hải kiểm P2 vẫn được giữ. P1=9/10, P2=10/10, P3=10/10, P4=0/10 trong tệp này; mục P1 chưa chắc vẫn chưa tích. Đây là bản bàn giao hiện hành, thay bản29/19 về trạng thái nhóm.
 
-Các mốc19 cờ bên dưới là bước Hải đã trả trước khi Dương cập nhật. Không gửi bản19 cờ cũ để đè bản0230. Người tiếp nhận chỉ cần lấy đúng bản P4 mới nhất để gộp10 mục chủ P4, giữ phần hiện có và đọc nhận xét còn chưa chắc. Chưa tìm thấy tệp P4 riêng tại máy này; không yêu cầu Dương hoặc các thành viên làm lại việc đã ghi nhận.
+Các mốc19 cờ bên dưới là bước Hải đã trả trước khi Dương cập nhật. Không gửi bản19 cờ cũ để đè bản 0230. Người tiếp nhận chỉ cần lấy đúng bản P4 mới nhất để gộp10 mục chủ P4, giữ phần hiện có và đọc nhận xét còn chưa chắc. Chưa tìm thấy tệp P4 riêng tại máy này; không yêu cầu Dương hoặc các thành viên làm lại việc đã ghi nhận.
 
 ## Bản nhóm đã nhận và bản trả
 
-Đã nhập nguyên trạng `ban_nhom_moi_nhat_cho_Hai.json` Dương gửi, đối chiếu mẫu40 ID và sao lưu bản Hải trước nhập. Bản đầu vào có29 cờ phụ trách và14 cờ phản biện; các phần P2/P3 đều10/10. Bản trả `ban_nhom_sau_Hai_phan_bien.json` đủ40 dòng, **chỉ5 peer_checked trên mục P2 đổi false thành true**.40 mã,40 evidence,29 cờ phụ trách và14 cờ phản biện cũ giữ nguyên; tổng cờ phản biện hiện19. Đây là bản trả Dương, không phải hồ sơ nộp cuối.
+Đã nhập nguyên trạng `ban_nhom_moi_nhat_cho_Hai.json` Dương gửi, đối chiếu mẫu40 ID và sao lưu bản Hải trước nhập. Bản đầu vào có 29 cờ phụ trách và 14 cờ phản biện; các phần P2/P3 đều10/10. Bản trả `ban_nhom_sau_Hai_phan_bien.json` đủ 40 dòng, **chỉ5 peer_checked trên mục P2 đổi false thành true**.40 mã,40 evidence,29 cờ phụ trách và 14 cờ phản biện cũ giữ nguyên; tổng cờ phản biện hiện19. Đây là bản trả Dương, không phải hồ sơ nộp cuối.
 
 | Vai | Phụ trách trong bản nhóm đã nhận | Phản biện/giới hạn đã ghi nhận |
 | --- | --- | --- |

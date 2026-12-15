@@ -14,7 +14,7 @@ Tổng hợp báo cáo nhóm, decision, PDF và lời dẫn T6; kiểm 10 mục 
 
 **Phần kỹ thuật đã được phiên điều phối chuẩn bị:** báo cáo nhóm, decision, PDF 5 slide chính + 1 bonus, lời dẫn/Q&A đã cập nhật theo Dương0230. Kiểm lại bảng số 10/10 P4 bằng API chính thức, so support/matching với cache, giữ cùng GT; đã soạn phiếu từng mục và câu hỏi cần xem. Đây là kết quả hỗ trợ P4, không ghi thành quan sát hoặc công việc thủ công của Hùng. Xem [tổng hợp kỹ thuật P4](P4_numeric_completion.md).
 
-P4 vẫn cần cung cấp điều thực sự thấy ở 10 mục; Hạ phản biện ít nhất 5 mục sau đó. Mọi mã còn tạm; không tự tích thay người kiểm. Phần trình bày, exit ticket và LMS chưa được xác nhận.
+Sau ủy quyền, phiên điều phối đã kiểm BEV 10/10 P4 và soạn evidence; không nhận là Hùng đã xem hoặcHạ đã phản biện. Hùng cần đọc vàxác nhận phần thực hiện của mình trước khi nộp. Mọi mã còn tạm; không tự tích thay người kiểm. Phần trình bày, exit ticket và LMS chưa được xác nhận.
 
 ## Kiểm chứng và điều đã học
 

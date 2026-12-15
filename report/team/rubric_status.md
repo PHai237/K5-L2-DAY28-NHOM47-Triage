@@ -5,7 +5,7 @@ Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, g
 | --- | --- | --- |
 | Tái lập 12 điểm | `ket-qua/metrics_repro.md`: 6 cấu hình, 20 hàng sequence, pooling, tử/mẫu số, delta và độ nhạy | Đã kiểm số tổng hợp; không chạy lại T2 |
 | Cắt lát/thời gian 15 điểm | `ket-qua/slices.md`, `audit_aggregates.py` | Người dùng chạy T3 PASS; đã kiểm số tổng hợp, có nhận xét class/khoảng cách/gap/thời gian; chưa xác nhận nguyên nhân |
-| Nguyên nhân 30 điểm | Master0230, handoff_P2_T4.md, P4_numeric_completion.md | 40/40 đúng schema; mã tạm18/8/12/2;29 cờ phụ trách/24 phản biện. Đã kiểm số10/10 P4, còn quan sát10 mục và Hạ phản biện≥5; bản tích hàng loạt cũ bị loại. Chưa có độ đúng coach |
+| Nguyên nhân 30 điểm | triage nội bộ, authorized_visual_review.md | 40/40 đúng mẫu/evidence số;14 mục xem bổ sung, gồm 10 P4; mã tạm18/8/12/2. Không nhận lượt bổ sung là quan sát/phản biện của thành viên; độ đúng do coach chấm |
 | Sửa nhãn 15 điểm | `fixes.csv` nội bộ, 2 ứng viên local/ | Đã rà số, chọn 0 thao tác; 2/2 ứng viên qua checker nhưng chưa đủ căn cứ vật/class/ID; nhãn gốc giữ nguyên, điểm coach chưa có |
 | Weighted recall 8 điểm | `report/team/group_report.md`, slices | 7231/8658→6762/8658, −5,4170 đpt; có lý do trọng số, so recall thường và IDSW riêng |
 | Báo cáo/quyết định 12 điểm | `group_report.md`, `decision.md` | Đã viết phần độc lập và đề nghị Hold; bảng nguyên nhân/căn cứ T5/điểm coach chờ bằng chứng, không dùng số 0 |

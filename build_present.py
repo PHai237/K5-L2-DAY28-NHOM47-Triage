@@ -26,9 +26,16 @@ def parse_review_summary(document):
     if (len(roles)!=4 or len({p for p,_,_ in roles})!=4 or
             any(not 0<=int(n)<=10 for _,a,b in roles for n in (a,b))):
         raise ValueError('Invalid current review flag table')
-    return dict(causes={c:int(n) for c,n in causes},
+    result=dict(causes={c:int(n) for c,n in causes},
                 owners={p:int(a) for p,a,_ in roles},
                 peer_flags_by_owner={p:int(b) for p,_,b in roles})
+    visual=re.findall(r'^\| BEV được ủy quyền \| (\d+) \| 40 \|',document,re.M)
+    p4=re.findall(r'^\| P4 trong lượt BEV \| (\d+) \| 10 \|',document,re.M)
+    if visual or p4:
+        if len(visual)!=1 or len(p4)!=1 or not 0<=int(p4[0])<=10 or not int(p4[0])<=int(visual[0])<=40:
+            raise ValueError('Invalid authorized visual review coverage')
+        result.update(visual_checked=int(visual[0]),p4_visual_checked=int(p4[0]))
+    return result
 
 
 def bar(label, numerator, denominator, color):
@@ -134,6 +141,23 @@ def build_html(summary, numeric_review=None, review_state=None):
             'P4 xem 10 mục; P3 phản biện ≥5; cập nhật hồ sơ')
         bodies=[body.replace('P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT','BẢN DƯƠNG0230 · CHƯA CHỐT') for body in bodies]
         bodies[3]=bodies[3].replace('T4/T5 CHỜ XÁC NHẬN','BẢN DƯƠNG0230 · CHƯA CHỐT')
+        if 'visual_checked' in review_state:
+            visual,p4=review_state['visual_checked'],review_state['p4_visual_checked']
+            bodies[0]=bodies[0].replace(
+                f'T4: bản Dương0230, {owner_total}/40 cờ phụ trách; đang hợp nhất.',
+                f'T4: đã kiểm BEV bổ sung {visual}/40 mục, gồm {p4}/10 P4; mã còn tạm.')
+            bodies[3]=slide(4,'T4 · ĐÃ KIỂM BEV THEO ỦY QUYỀN',f'Đã kiểm BEV bổ sung {p4}/10 mục P4.',
+                '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
+                f'<p>{visual}/40 mục được xem bổ sung; bản triage có đủ 40 ID/evidence số. Không quy tỷ lệ mẫu thành nguyên nhân của 245 TP mất.</p>'+
+                f'<small>Cờ bàn giao0230 vẫn riêng: {owner_total}/40 phụ trách, {peer_total}/40 phản biện. Lượt bổ sung không ghi thành quan sát Hùng/Hạ hoặc phản biện độc lập.</small></div>'+
+                '<aside><h2>Điểm trống có thể do phạm vi</h2><p>300 frame hiển thị, mỗi frame 3000 điểm XY; bán kính quan sát tối đa <b>≈50,05 m</b>.</p>'+
+                '<p>4 trường hợp xa có toàn hộp nằm ngoài miền điểm hiển thị. Không dùng ảnh trống để kết luận không có vật hoặc support=0.</p>'+
+                '<hr><p>Giữ mã tạm khi chưa đủ rõ.<br>T5: <b>0 thao tác</b>; không xóa nhãn từ ảnh trống.</p></aside></div>',
+                'Nguồn: authorized_visual_review.md; ảnh/điểm chỉ dùng nội bộ, không đưa vào slide.')
+            bodies[4]=bodies[4].replace('P4 xem 10 mục; P3 phản biện ≥5; cập nhật hồ sơ',
+                'Đã có kiểm bổ sung; từng người xác nhận phần thực hiện')
+            bodies=[body.replace('BẢN DƯƠNG0230 · CHƯA CHỐT','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM').replace(
+                'T4/T5 CHỜ XÁC NHẬN','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 · Day 28 · Đánh giá độc lập</title><style>

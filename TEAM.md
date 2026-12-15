@@ -41,7 +41,7 @@ Các vị trí trên chỉ là thứ tự trong mẫu NHOM47 hiện có, không 
 
 T4: chia theo vị trí mẫu gốc P1=1/5/9…, P2=2/6/10…, P3=3/7/11…, P4=4/8/12…, mỗi người 10 mục. Vòng phản biện ban đầu là kế hoạch, lượt thực tế được ghi theo người kiểm. Đính chính 16/12/2026: Hạ và Dương mỗi người kiểm 5 mục P1, không phải 10; chưa có danh sách ID của từng người. Hùng đang cần đối chiếu thông tin 5 mục P2 và bản chuyển lại ghi 10/10. Không tự chọn ID hoặc gán lượt kiểm của một người cho người khác. Hải đã trực tiếp kiểm 5 mục P2, cung cấp quan sát và được lưu 5 lượt phản biện; 2 mục còn chưa chắc, chưa đồng ý nguyên nhân cuối.
 
-P1 giữ đủ 10 quan sát nhưng sau góp ý Hùng hiện còn 9/10 xác nhận phụ trách, 1 mục mở lại vì chưa chắc. Đã biên tập bằng chứng 6 mục từ quan sát có thật và xác nhận thêm của Hải, chưa thay người phản biện duyệt bản sửa. Sau đó đã nhập đúng bản nhóm Dương gửi theo yêu cầu Hải; giữ P2/P3 mỗi vai10/10 và chỉ thêm5 cờ phản biện P1 trên P2. Bản trả đủ40 mục là `ban_nhom_sau_Hai_phan_bien.json`, phải gửi kèm nhận xét riêng để không hiểu cờ đã kiểm thành đồng ý nguyên nhân. Không sửa40 evidence/mã/người phụ trách hoặc gộp thêm nhánh khác. Fixes 0 thao tác, 2 ứng viên chưa duyệt; không suy kiểm chéo thành chốt nguyên nhân hay hoàn tất toàn bộ hồ sơ. Xem [tiến độ hiện tại](report/team/review_progress.md).
+P1 giữ đủ 10 quan sát nhưng sau góp ý Hùng hiện còn 9/10 xác nhận phụ trách, 1 mục mở lại vì chưa chắc. Đã biên tập bằng chứng 6 mục từ quan sát có thật và xác nhận thêm của Hải, chưa thay người phản biện duyệt bản sửa. Sau đó đã nhập đúng bản nhóm Dương gửi theo yêu cầu Hải; giữ P2/P3 mỗi vai10/10 và chỉ thêm5 cờ phản biện P1 trên P2. Bản trả đủ 40 mục là `ban_nhom_sau_Hai_phan_bien.json`, phải gửi kèm nhận xét riêng để không hiểu cờ đã kiểm thành đồng ý nguyên nhân. Không sửa40 evidence/mã/người phụ trách hoặc gộp thêm nhánh khác. Fixes 0 thao tác, 2 ứng viên chưa duyệt; không suy kiểm chéo thành chốt nguyên nhân hay hoàn tất toàn bộ hồ sơ. Xem [tiến độ hiện tại](report/team/review_progress.md).
 
 Hướng dẫn và checklist: [DAY28_HANDOFF.md](DAY28_HANDOFF.md). Đã kiểm tài khoản có quyền Admin với repo công khai. Phương án nộp hồ sơ chi tiết/quyền coach, kết quả T4/T5, đóng góp cá nhân, trình bày và LMS vẫn cần xác nhận theo từng phần.
 
@@ -49,3 +49,8 @@ Hướng dẫn và checklist: [DAY28_HANDOFF.md](DAY28_HANDOFF.md). Đã kiểm 
 ## Bàn giao P2 mới nhất — thay trạng thái P4 cũ
 
 Theo [bàn giao Dương](report/team/handoff_P2_T4.md): Hùng đã phản biện 9 mục P1; Hải 5 mục P2; Dương 10 mục P3. P4 chưa có quan sát được chấp nhận, bản tích hàng loạt cũ bị loại. Phần kiểm số và soạn phiếu 10/10 P4 đã được điều phối hoàn tất, không ghi thành quan sát Hùng. Hùng còn xem 10 mục P4, Hạ phản biện ít nhất 5; giữ riêng xác nhận thảo luận 5 mục P1/người trước đây, không gán lại ID. Thông tin 10/10 P4 và tranh luận Hùng 5 P2/10/10 ở các mốc cũ không dùng để xác nhận tiến độ hiện hành.
+
+
+## Kiểm BEV bổ sung được ủy quyền
+
+Sau khi nhóm cho phép xem LiDAR, phiên điều phối đã kiểm số và hình ảnh14 mục gồm 10/10 P4, soạn bản triage 40 mục và cập nhật báo cáo/PDF. Không ghi phần này thành quan sát của Hùng hoặc phản biện của Hạ; nguồn 0230/cờ con người giữ nguyên. Phân công cá nhân và lượt phản biện thực tế cần đúng người, không suy từphần hỗ trợ đã chuẩn bị. [Kết quả](report/team/authorized_visual_review.md).

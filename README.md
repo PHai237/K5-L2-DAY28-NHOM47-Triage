@@ -16,11 +16,11 @@
 
 ## Tiến độ NHOM47
 
-T1 đã phân công 4 người; T2/T3 có số tổng hợp, weighted recall và kiểm độ nhạy. Bản nhóm hiện hành là **Dương0230**, không phải bản Hải trả trước đó: 40/40 mục đúng mẫu/schema/evidence số; mã tạm MDL/LBL/SNS/PRC=18/8/12/2. Có29/40 cờ phụ trách (P1=9,P2=10,P3=10,P4=0 trong tệp) và24/40 cờ phản biện. Bàn giao P2 mới xác nhận P4 chưa có quan sát được chấp nhận. Đã kiểm số xong 10/10 P4; còn quan sát trực tiếp và phản biện. Xem [bảng tổng hợp hiện hành](report/team/current_review_summary.md).
+T1–T3 đã có phân công, số tổng hợp, weighted và kiểm độ nhạy. Sau khi nhóm ủy quyền xem LiDAR, đã kiểm BEV bổ sung14/40 mục, gồm 10/10 P4; bản triage nội bộ hiện hành đủ 40 ID/evidence số, mã tạm18/8/12/2. [Kết quả vàgiới hạn hiển thị](report/team/authorized_visual_review.md):300 frame, mỗi frame 3000 điểm XY, bán kính quan sát≈50,045 m; không kết luận không có vật chỉ vì hộp xa trống điểm.
 
-Hải giữ10 quan sát P1 và5 lượt trực tiếp phản biện P2;1 mục P1 chưa tích,2 nhận xét P2 còn chưa chắc. Không tự gán người phản biện hoặc sự đồng ý nguyên nhân từ cờ boolean. Báo cáo/decision/PDF đã cập nhật theo0230; phân tích ban đầu18/7/13/2 được giữ riêng làm lịch sử. Bộ kiểm thử giả lập đạt58/58 (24 T3,28 offline,6 trình bày); slide gồm5 trang chính+1 bonus. Track Health có347/1763 track được gắn cờ, chưa phải số lỗi thật đã xác nhận.
+Lượt kiểm bổ sung được ghi riêng, không nhận là Hùng/Hạ đã xem hoặc phản biện độc lập. Bản nguồnDương0230 giữ nguyên 29 cờ phụ trách/24 phản biện; không tự tăng cờ để làm đẹp tiến độ. Các mục chưa chắc giữ số đo, giả thuyết khác và phép kiểm tiếp. Báo cáo/decision/PDF và gói nội bộ đã cập nhật; fixes giữ 0 thao tác.
 
-**Chưa hoàn tất các bước con người:** 40 mã T4 còn tạm, cần phản biện; T5 chọn giữ nhãn (0 thao tác), 2 ứng viên nội bộ cần đối chiếu trực tiếp. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
+**Chưa hoàn tất các bước con người:** mã T4 còn tạm; ghi nhận đóng góp/phạm vi phản biện cần đúng thực tế; T5 giữ nhãn (0 thao tác), 2 ứng viên chưa duyệt không áp dụng. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
 
 - [Bàn giao P1–P4 và lệnh chạy offline](DAY28_HANDOFF.md).
 - [Kiểm điều kiện chốt và gói tiếp nhận hợp nhất](report/team/finalization_audit.md): bản Dương0230 giữ29 cờ phụ trách/24 cờ phản biện, còn quan sát/phản biện P4 theo bàn giao P2.
