@@ -4,7 +4,7 @@ Ngày 15/12/2026, người dùng xác nhận coach đã cho AI đọc số liệ
 
 ## T4: 40 mục đã được phân tích số
 
-Đã tạo `ket-qua/triage.json` tại máy nhóm: đúng 40 ID của mẫu gốc, không trùng/thiếu; 40/40 evidence có số đo, lập luận, giả thuyết cạnh tranh và phép kiểm tiếp theo. Mọi mã đều ghi rõ là **mã tạm từ phân tích số**, đã ghi nhận Hạ/Hùng cùng đối chiếu 10 mục P1 theo xác nhận của Hải, chưa có chấm độ đúng từ coach. Tệp chi tiết bị Git bỏ qua; chỉ bảng tổng hợp dưới đây được công khai.
+Đã tạo `ket-qua/triage.json` tại máy nhóm: đúng 40 ID của mẫu gốc, không trùng/thiếu; 40/40 evidence có số đo, lập luận, giả thuyết cạnh tranh và phép kiểm tiếp theo. Mọi mã đều ghi rõ là **mã tạm từ phân tích số**, đã ghi nhận Hạ/Dương cùng đối chiếu 10 mục P1 theo xác nhận của Hải, chưa có chấm độ đúng từ coach. Tệp chi tiết bị Git bỏ qua; chỉ bảng tổng hợp dưới đây được công khai.
 
 | Mã tạm | Số episode | Mẫu số | Tỉ lệ trong mẫu |
 | --- | --- | --- | --- |
@@ -52,4 +52,4 @@ Lượt đo có ghi thời gian: 2,2833 giây, khoảng 772,14 track/giây, gồ
 
 ## Việc chưa được xác nhận
 
-Đã nhận và lưu đủ 10 quan sát trực tiếp P1 do Hải cung cấp trong hội thoại, theo yêu cầu lưu hộ; không cần nhập lại. Chưa nhận hồ sơ quan sát P2/P3/P4 tại máy này; Hải xác nhận Hạ và Hùng đã cùng thảo luận cả 10 mục P1 trên lớp và thống nhất: 20 lượt người–mục trên 10 mục duy nhất. Mỗi người đã đạt mức tối thiểu 5 mục phản biện của người khác. Chưa nhận xác nhận phản biện của P1/P2. T4 vẫn có 40 mã tạm, chưa có độ đúng coach. AI đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp, không thay phản biện con người. T5, điểm coach, trình bày, exit ticket và LMS vẫn cần hoạt động thật. Bản nhóm hiện tại giữ các xác nhận đã có; xem [tiến độ và bản bàn giao](review_progress.md).
+Đã nhận và lưu đủ 10 quan sát trực tiếp P1 do Hải cung cấp trong hội thoại, theo yêu cầu lưu hộ; không cần nhập lại. Chưa nhận hồ sơ quan sát P2/P3/P4 tại máy này; Hải xác nhận Hạ và Dương đã cùng thảo luận cả 10 mục P1 trên lớp và thống nhất: 20 lượt người–mục trên 10 mục duy nhất. Mỗi người đã đạt mức tối thiểu 5 mục phản biện của người khác. Chưa nhận xác nhận phản biện của P1. Hùng đã kiểm 5 mục của Dương theo xác nhận mới nhất của Hải; chờ Dương cập nhật chi tiết, chưa chọn ID hoặc đánh dấu hoàn tất nội dung P2. T4 vẫn có 40 mã tạm, chưa có độ đúng coach. AI đã đối chiếu nhất quán số 40/40 mục, 262 dòng GT và 330 cặp khớp, không thay phản biện con người. T5, điểm coach, trình bày, exit ticket và LMS vẫn cần hoạt động thật. Bản nhóm hiện tại giữ các xác nhận đã có; xem [tiến độ và bản bàn giao](review_progress.md).

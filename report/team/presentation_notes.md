@@ -37,7 +37,7 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, chưa có phản biện thành viên hoặc điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; Hạ và Hùng đã cùng thảo luận/đối chiếu cả 10 mục P1 trên lớp, thống nhất theo xác nhận của Hải; còn phản biện P1/P2 và quan sát phụ trách của ba vai còn lại. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
+Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, đã có kiểm chéo 10 mục P1, chưa có điểm độ đúng. Loại episode không phải nguyên nhân. Hải đã cung cấp đủ 10 quan sát P1, được lưu vào bản nhóm; Hạ và Dương đã cùng thảo luận/đối chiếu cả 10 mục P1 trên lớp, thống nhất theo xác nhận của Hải; Hùng đã kiểm 5 mục của Dương, chờ Dương cập nhật chi tiết. Còn phản biện P1 và quan sát phụ trách của ba vai còn lại. Nhóm tiếp tục đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
 
 Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
 

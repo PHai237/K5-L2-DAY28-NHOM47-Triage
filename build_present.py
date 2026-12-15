@@ -83,7 +83,7 @@ def build_html(summary, numeric_review=None):
             '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
             '''<p>Giữ mẫu NHOM47, 40/40 evidence có số, giả thuyết cạnh tranh và phép kiểm tiếp theo.</p>
 <p>Đối chiếu số 40/40 mục: 262 dòng GT, 330 cặp khớp. Đây là kiểm nhất quán, chưa thay kiểm trực tiếp hoặc phản biện.</p></div>
-<aside><h2>Giới hạn cần giữ</h2><p>Đã lưu <b>10/10 quan sát P1</b> do Hải cung cấp. Hạ/Hùng đã cùng kiểm 10 mục P1 theo xác nhận của Hải. 40 mã vẫn tạm; chưa có điểm coach.</p>
+<aside><h2>Giới hạn cần giữ</h2><p>Đã lưu <b>10/10 quan sát P1</b> do Hải cung cấp. Hạ/Dương đã cùng kiểm 10 mục P1 theo xác nhận của Hải. 40 mã vẫn tạm; chưa có điểm coach.</p>
 <p>T5 chọn <b>0 thao tác</b>; 2 ứng viên nội bộ chưa đủ căn cứ giữ/xóa ID. Nhãn nguồn không đổi.</p>
 <hr><p>AI không xem LiDAR. Không nhân tỷ lệ mẫu ưu tiên với 245 TP mất để quy nguyên nhân.</p></aside></div>''',
             'Nguồn: numeric_review.md; tệp episode chi tiết chỉ lưu ở máy nhóm, không công khai.')

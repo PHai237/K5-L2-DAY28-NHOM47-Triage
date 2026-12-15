@@ -1,5 +1,6 @@
 # Kiểm chứng kỹ thuật và danh sách hồ sơ — NHOM47
 
+**Đính chính hiện hành:** Hải sửa tên người kiểm 10 mục P1 thành Dương, cùng Hạ; Hùng kiểm 5 mục P2, chờ Dương cập nhật chi tiết. Các mốc bên dưới ghi Hùng kiểm P1 là thông tin cũ đã bị đính chính, không dùng làm trạng thái hiện tại. Nguồn hiện hành ở [review_progress.md](review_progress.md) và biên bản nội bộ đã sửa.
 Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng hợp/giả lập. Sau đó người dùng xác nhận coach cho AI đọc số chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR: đã đọc bảng số bằng API, phân tích mẫu 40 và tạo triage mã tạm, fixes 0 thao tác. Không mở ảnh, tệp điểm BEV hoặc trình xem LiDAR. Không setup/cài thư viện/chạy lại T2/T3 thật/tạo lại mẫu. Người dùng đã cho phép push mã/hồ sơ tổng hợp; bản trước đã đẩy ở commit `efd6a22`, không có tag nộp.
 
 ## Kết quả đã chạy
@@ -14,7 +15,7 @@ Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng 
 | `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
 | `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
 | `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF hiện tại 6 trang, 162472 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
+| `build_present.py --pdf` | PDF hiện tại 6 trang, 162475 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật 10 quan sát P1, T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
 | Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; lượt hiện tại đo vị trí nội dung cả 6 slide trong Chrome | Kiểm bố cục chỉ dùng HTML tổng hợp; không mở LiDAR |
 | Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
 | Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
@@ -93,3 +94,9 @@ Sau hợp nhất đã chạy lại checker: T4 40/40 hợp lệ, T5 0/0; không 
 Hải xác nhận Hạ và Hùng cùng thảo luận cả10 mục P1, thống nhất và không có ý kiến bổ sung. Đã ghi nguồn là xác nhận của Hải, lưu20 lượt người–mục trên10 episode duy nhất; không bịa trích dẫn, thời lượng hoặc kết luận nguyên nhân cuối. Giao diện người phản biện chính ghi Hùng10 mục;10 lượt bổ sung của Hạ được giữ trong biên bản riêng và tiến độ tổng hợp, vẫn đáp ứng mức tối thiểu5 mục người khác theo yêu cầu bài. Không yêu cầu lặp lại lượt thực tế để khớp vòng phân công dự kiến; cần đối chiếu biên bản này khi kiểm xuất cuối. Chưa nhận xác nhận Hải phản biện mục của Dương hoặc phần phụ trách P2/P3/P4.
 
 Chrome xác nhận bản nháp vẫn40 mục,10 phụ trách P1,10 cờ phản biện chính P4;30 mục khác và mọi mã/evidence giữ nguyên. Bố cục6 slide vẫn không chạm footer. PDF mới6 trang/162472 byte/không raster. Gói mới24 entry/67954 byte, CRC và từng entry khớp; gói trước giữ nguyên. Không đổi logic công cụ hoặc chạy lại T2/T3; nguồn số và mẫu không đổi, không xem LiDAR.
+
+## Đính chính người kiểm theo xác nhận mới nhất
+
+Hải sửa người kiểm P1 từ Hùng thành Dương; Hạ giữ nguyên. Biên bản hiện hành ghi Dương10 mục P1, Hạ10 mục P1, Hùng5 mục P2 chờ ID/chi tiết từ Dương. Lưu25 lượt người–mục được báo,20 lượt có đủ ID và5 lượt chưa có ID. Không chọn tùy ý5 mục, không đánh dấu hoàn tất phần phụ trách P2. Đã sao lưu biên bản/HTML trước sửa; nguyên nhân/evidence,40 mục mẫu và30 mục khác không đổi. Không chạy lại T2/T3 hoặc xem LiDAR.
+
+Chrome xác nhận40 mục,10 phụ trách P1,10 cờ phản biện chính thuộc P2 Dương,0 cờ thuộc P4 Hùng và0 xác nhận phụ trách của ba vai còn lại.10 lượt Hạ và5 lượt Hùng được giữ riêng trong biên bản, không bị bỏ. PDF6 trang/162475 byte/không raster, bố cục6 trang không chạm footer. Gói mới24 entry/68488 byte, CRC và nội dung khớp; giữ gói trước làm lịch sử đã bị đính chính. Không đổi logic công cụ; không chạy lại52 kiểm thử giả lập đã đạt trước đây.

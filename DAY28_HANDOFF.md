@@ -7,7 +7,7 @@ Người dùng đã đồng ý phân công và cho phép commit/push bản tiế
 ## Nhóm chỉ cần làm tiếp các bước này
 
 1. Bản nhóm hiện tại ở `local/review_draft_INTERNAL.json`; đã lưu 10 quan sát thực tế P1 do Hải cung cấp, không cần dán/tích lại. Mở `local/day28_review_P1_saved.html` để kiểm bản P1, hoặc `local/day28_review.html`, chọn vai P2–P4 và phần **Phụ trách** để làm tiếp. Ba vai còn lại kiểm 10 mục bằng dữ liệu trực tiếp trên máy nhóm; sửa mã/evidence khi cần rồi tự đánh dấu xác nhận. Có thể bật **Chỉ mục chưa kiểm xong**; mở phần số đo khi đối chiếu. Không cần chạy lại T2/T3 hoặc tạo mẫu.
-2. Hạ và Hùng đã cùng đối chiếu 10 mục P1 trên lớp, thống nhất theo xác nhận của Hải; đã ghi nhận, không yêu cầu làm lại. P1/P2 chọn phần **Phản biện** của vai mình và kiểm ít nhất 5 mục người khác nếu chưa thực hiện. Bảng tiến độ hiện phần còn thiếu của cả 4 vai. Bộ lọc chỉ đổi mục đang xem; bản nháp và kiểm xuất vẫn dùng toàn bộ 40 mục. Dùng một bản nhóm và bàn giao lần lượt, tải bản nháp sau mỗi lượt để tránh mất hoặc ghi đè phần người khác.
+2. Hạ và Dương đã cùng đối chiếu 10 mục P1 trên lớp, thống nhất theo xác nhận của Hải; đã ghi nhận, không yêu cầu làm lại. P1 chọn phần **Phản biện** của vai mình và kiểm ít nhất 5 mục người khác nếu chưa thực hiện. Bảng tiến độ hiện phần còn thiếu của cả 4 vai. Bộ lọc chỉ đổi mục đang xem; bản nháp và kiểm xuất vẫn dùng toàn bộ 40 mục. Dùng một bản nhóm và bàn giao lần lượt, tải bản nháp sau mỗi lượt để tránh mất hoặc ghi đè phần người khác.
 3. P3 cùng người phản biện kiểm trực tiếp 2 ứng viên trong `local/fixes_candidates.csv`, quyết định giữ hay loại từng ứng viên; chỉ đưa sửa đã có căn cứ vào `ket-qua/fixes.csv`. Chưa xác nhận thì giữ nguyên nhãn, không tích hoặc ghi thay là đã kiểm.
 4. Mỗi người đọc/sửa phần cá nhân và exit ticket của mình; nhóm trình bày/chất vấn. Coach xác nhận nơi nộp hồ sơ chi tiết, thang điểm sửa và quyền đọc; từng người nộp LMS bằng tài khoản của mình. Sau khi có kết quả thật, cập nhật tổng hợp và chốt hai tag theo hướng dẫn dưới.
 
@@ -40,7 +40,7 @@ Bàn kiểm còn đối chiếu số match/mất/mới có trên cùng GT giữa
 
 Chia 10 mục/người theo vị trí mẫu gốc, vòng phản biện như TEAM.md. Bàn kiểm có xác nhận thủ công, xuất bản nháp và nhập lại; không tự ghi localStorage, cần tải nháp thường xuyên. Xuất `triage.json` chính thức chỉ khi 40 mục có mã/evidence số/xác nhận và mỗi vai đã phản biện ≥5 mục người khác. Đặt bản xuất vào `ket-qua/` bằng người dùng; giữ mẫu 40 hiện có. Có thể nhập triage hợp lệ vào thẻ 3 của `error_triage.html`; giữ mã NHOM47, không chọn mẫu mới. Không sao chép số mà chưa đối chiếu. Với mã tạm, ghi giả thuyết còn lại và phép đo phân biệt.
 
-`check --only triage` đã chạy thật trên tệp nội bộ: 40/40 đúng schema/mẫu, có số và phép đo phân biệt, không trùng/thiếu. Tất cả mã vẫn tạm; chưa có phản biện thành viên hoặc điểm độ đúng từ coach. Không tự đánh dấu ô kiểm. Tổng hợp công khai và giới hạn nằm ở [numeric_review.md](report/team/numeric_review.md).
+`check --only triage` đã chạy thật trên tệp nội bộ: 40/40 đúng schema/mẫu, có số và phép đo phân biệt, không trùng/thiếu. Tất cả mã vẫn tạm; đã ghi nhận kiểm chéo theo xác nhận của Hải, chưa có điểm độ đúng từ coach. Không tự đánh dấu ô kiểm. Tổng hợp công khai và giới hạn nằm ở [numeric_review.md](report/team/numeric_review.md).
 
 ## P3 — Sửa nhãn và hai mốc nộp
 
@@ -73,7 +73,7 @@ Trước `nop-d28`: bổ sung thống kê MDL/LBL/SNS/PRC đã kiểm (chỉ t�
 Start-Process .\local\day28_review.html
 ```
 
-Nếu tab cũ còn mở từ trước hợp nhất, mở tệp mới `local/day28_review_P1_saved.html` để tránh nhầm với nội dung chưa lưu trong tab cũ. Bản hiện tại và lịch sử hợp nhất được mô tả tại [tiến độ kiểm T4](report/team/review_progress.md). Gói mới là `local/NHOM47_DAY28_P1_PEER_RECORDED_INTERNAL.zip`; các ZIP nháp cũ là ảnh chụp tiến độ trước khi nhận đủ quan sát P1.
+Nếu tab cũ còn mở từ trước hợp nhất, mở tệp mới `local/day28_review_P1_saved.html` để tránh nhầm với nội dung chưa lưu trong tab cũ. Bản hiện tại và lịch sử hợp nhất được mô tả tại [tiến độ kiểm T4](report/team/review_progress.md). Gói mới là `local/NHOM47_DAY28_PEER_CORRECTED_INTERNAL.zip`; các ZIP nháp cũ là ảnh chụp tiến độ trước khi nhận đủ quan sát P1.
 
 Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy prototype bonus nếu muốn:
 
@@ -87,4 +87,4 @@ Sau khi xuất T4/T5 vào đúng đường dẫn, kiểm tổng hợp và chạy
 
 Gói cục bộ `local/NHOM47_Day28_numeric_DRAFT_INTERNAL.zip` đã được chuẩn bị để nhóm kiểm nội bộ: mẫu gốc, triage 40 mã tạm, fixes 0 thao tác, 2 ứng viên đánh dấu NOT_APPROVED, nhật ký xác nhận còn trống và README. ZIP không có CSV nhãn nguồn/điểm/ảnh, không phải hồ sơ nộp cuối và không được push công khai. Đã kiểm 6 mục ZIP khớp đúng các tệp cục bộ.
 
-Cập nhật kiểm chéo: Hạ và Hùng mỗi người đã thảo luận/đối chiếu đủ 10 mục P1, đồng ý và không bổ sung theo xác nhận của Hải. Giao diện một người phản biện chính chỉ đếm Hùng cho các mục P1; 10 lượt bổ sung của Hạ đã được lưu riêng và được ghi nhận theo yêu cầu bài, cần đối chiếu biên bản này khi kiểm xuất cuối. Không suy việc này thành Hải đã phản biện mục của Dương hoặc ba vai đã xong phần phụ trách.
+Cập nhật kiểm chéo đã đính chính: Hạ và Dương mỗi người đã thảo luận/đối chiếu đủ 10 mục P1, đồng ý và không bổ sung theo xác nhận của Hải. Hùng kiểm 5 mục của Dương; chờ Dương cập nhật chi tiết, chưa biết 5 ID cụ thể và không tự chọn mục để tích. UI sửa người phản biện chính P1 thành Dương; biên bản bổ sung lưu 10 lượt của Hạ và tổng số 5 lượt của Hùng. Cần đối chiếu biên bản này khi kiểm xuất cuối. Phần phụ trách P2/P3/P4 và Hải phản biện mục người khác chưa được xác nhận hoàn tất. Các gói cũ giữ làm lịch sử, thông tin Hùng kiểm P1 đã được rút lại.
