@@ -1,6 +1,8 @@
 # Tổng hợp bản nhóm hiện hành — NHOM47
 
-Đối chiếu 16/12/2026 từ bản Dương bàn giao `ban_nhom_moi_nhat_0230.json`. Đây là trạng thái tệp đang giữ, chưa phải hồ sơ cuối, điểm coach hoặc xác nhận mọi nguyên nhân. Bản nguồn và biên nhận SHA-256 chỉ lưu nội bộ. Không thay đổi mã, evidence hay cờ của bản bàn giao.
+Đối chiếu 16/12/2026 từ bản Dương bàn giao `ban_nhom_moi_nhat_1310.json`. Đây là trạng thái tệp đang giữ, chưa phải hồ sơ cuối, điểm coach hoặc xác nhận mọi nguyên nhân. Bản nguồn và biên nhận SHA-256 chỉ lưu nội bộ. Không thay đổi mã, evidence hay cờ của bản bàn giao.
+
+Bản nguồn: Dương1310.
 
 ## Mã nguyên nhân tạm trong mẫu cố định
 
@@ -20,11 +22,13 @@
 | P1 | 9 | 10 | 9 | 10 |
 | P2 | 10 | 10 | 5 | 10 |
 | P3 | 10 | 10 | 10 | 10 |
-| P4 | 0 | 10 | 0 | 10 |
+| P4 | 8 | 10 | 0 | 10 |
 
-Tổng: **29/40 cờ phụ trách, 24/40 cờ phản biện**. Cột phản biện đếm cờ trên mục thuộc vai, không phải số lượt người đó thực hiện. JSON không ghi danh tính người phản biện; không suy các cờ thành bốn người đã đủ yêu cầu ≥5 mục/người.
+Tổng: **37/40 cờ phụ trách, 24/40 cờ phản biện**. Cột phản biện đếm cờ trên mục thuộc vai, không phải số lượt người đó thực hiện. JSON không ghi danh tính người phản biện; không suy các cờ thành bốn người đã đủ yêu cầu ≥5 mục/người.
 
-P1 giữ đủ 10 quan sát do Hải cung cấp, 1 mục chưa chắc trong bản nguồn vẫn chưa tích. Hải đã trực tiếp kiểm 5 mục P2; Dương bàn giao 10 phản biện P3 và 9 mục P1 do Hùng; Hạ/Dương mỗi người thảo luận 5 mục P1 theo xác nhận của Hải, chưa ánh xạ lại ID. Các cờ là trạng thái bản 0230, không tự coi là xác nhận bản evidence được bổ sung sau đó.
+P1 giữ 9 cờ phụ trách, mục 21 chưa chắc. P2/P3 mỗi vai 10/10; P4 có 8 cờ trong nguồn, còn 36/40. Giữ đủ 5 lượt Hải kiểm P2; P1 có 9 cờ Hùng, P3 có 10 cờ Dương; phản biệnP 4 chờ Hạ theo bàn giao. Các lượt thảo luận ngoài vòng trước đó không được tự gán lại ID.
+
+**Cảnh báo bổ sung:** evidence mục 24 mô tả nhầm lỗi kích thước của mục khác, dù cờ nguồn đang bật. Số 37 là tổng cờ nhận được, không phải 37 nội dung đã qua hậu kiểm. Cần chủ mục sửa và tự kiểm lại; cờ nguồn chưa bị tự đổi. [Chi tiết hợp nhất 1310](integration_1310.md).
 
 ## Kiểm hình ảnh bổ sung theo ủy quyền
 
@@ -33,7 +37,7 @@ P1 giữ đủ 10 quan sát do Hải cung cấp, 1 mục chưa chắc trong bả
 | BEV được ủy quyền | 14 | 40 |
 | P4 trong lượt BEV | 10 | 10 |
 
-Đã xem đủ 10 mục P4 và4 mục còn vướng, soạn bản triage hiện hành 40 mục; cờ con người không tăng. Không ghi lượt này thành Hùng đã xem hoặc Hạ đã phản biện. Độ chắc:2 cao,5 vừa,7 thấp; mã vẫn tạm với giả thuyết còn lại/phép kiểm phân biệt. [Kết quả và giới hạn phạm vi BEV](authorized_visual_review.md).
+Đã xem đủ 10 mục P4 và 4 mục còn vướng, soạn bản triage hiện hành 40 mục; cờ con người không tăng. Không ghi lượt này thành Hùng đã xem hoặc Hạ đã phản biện. Độ chắc:2 cao,5 vừa,7 thấp; mã vẫn tạm với giả thuyết còn lại/phép kiểm phân biệt. [Kết quả và giới hạn phạm vi BEV](authorized_visual_review.md).
 
 ## Phương án T5 hiện tại
 

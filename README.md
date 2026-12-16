@@ -16,9 +16,9 @@
 
 ## Tiến độ NHOM47
 
-T1–T3 đã có phân công, số tổng hợp, weighted và kiểm độ nhạy. Sau khi nhóm ủy quyền xem LiDAR, đã kiểm BEV bổ sung14/40 mục, gồm 10/10 P4; bản triage nội bộ hiện hành đủ 40 ID/evidence số, mã tạm18/8/12/2. [Kết quả vàgiới hạn hiển thị](report/team/authorized_visual_review.md):300 frame, mỗi frame 3000 điểm XY, bán kính quan sát≈50,045 m; không kết luận không có vật chỉ vì hộp xa trống điểm.
+Đã nhận bản nhóm **Dương1310**:37/40 cờ phụ trách,24/40 phản biện; P1=9, P2=10, P3=10, P4=8. Giữ đủ5 cờ Hải kiểm P2, còn21/36/40. Hậu kiểm phát hiện thêm evidence24 sai sự kiện, cần chủ mục sửa dù cờ nguồn đang bật. [Biên bản hợp nhất1310](report/team/integration_1310.md).
 
-Lượt kiểm bổ sung được ghi riêng, không nhận là Hùng/Hạ đã xem hoặc phản biện độc lập. Bản nguồnDương0230 giữ nguyên 29 cờ phụ trách/24 phản biện; không tự tăng cờ để làm đẹp tiến độ. Các mục chưa chắc giữ số đo, giả thuyết khác và phép kiểm tiếp. Báo cáo/decision/PDF và gói nội bộ đã cập nhật; fixes giữ 0 thao tác.
+Master/bàn kiểm tại máy đã nhập nguyên trạng1310, có sao lưu nguồn cũ. Giữ riêng kết quả kiểm BEV theo ủy quyền14 mục, gồm10 P4 và giới hạn điểm hiển thị≈50m; không gán lượt này cho Hùng/Hạ. Bản triage phân tích chưa phải export cuối từ1310. Mẫu, nguồn, T2/T3 giữ nguyên; fixes0 thao tác.
 
 **Chưa hoàn tất các bước con người:** mã T4 còn tạm; ghi nhận đóng góp/phạm vi phản biện cần đúng thực tế; T5 giữ nhãn (0 thao tác), 2 ứng viên chưa duyệt không áp dụng. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
 

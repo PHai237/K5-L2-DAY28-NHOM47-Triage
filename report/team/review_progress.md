@@ -1,5 +1,7 @@
 # Tiến độ T4 và bàn giao sau phản biện P1 — NHOM47
 
+**Mốc hiện hành — bản1310:** đã hợp nhất nhánh Dương và nhập JSON từ Downloads. Nguồn có 37/40 cờ phụ trách, 24/40 phản biện; còn 21/36/40. Phát hiện thêm evidence24 mô tả sai sự kiện; cần chủ mục sửa rồi tự kiểm lại. Hạ còn phản biện ≥5 P4. [Biên bản hiện hành](integration_1310.md). Các mốc0230 và trước đó bên dưới là lịch sử, không dùng để nhập đè bản1310.
+
 **Cập nhật mới sau ủy quyền:** đã [kiểm BEV bổ sung14 mục, gồm 10/10 P4](authorized_visual_review.md) và soạn bản triage 40 mục. Lượt này không ghi thành Hùng/Hạ thực hiện; cờ nguồn giữ riêng. Các hướng dẫn “còn xemP4” bên dưới là mốc trước khi được ủy quyền.
 
 
@@ -8,9 +10,9 @@
 
 Cập nhật16/12/2026. Hải đã trực tiếp xem và cung cấp quan sát cho5 mục P2; đã lưu5 lượt phản biện, đủ mức tối thiểu5 mục người khác. **Đã kiểm không đồng nghĩa đã đồng ý nguyên nhân:** có2 mục còn chưa chắc. Không biến việc hộp giữ vị trí thành bằng chứng không đổi ID, và không đồng nhất số điểm ở mức khung hiển thị với support trong hộp khi chưa rõ phạm vi.
 
-## Bản bàn giao mới nhất của Dương — 0230
+## Lịch sử bàn giao Dương — 0230
 
-Đã nhận và nhập nguyên trạng `ban_nhom_moi_nhat_0230.json`. So với bản Hải trả,40 mã/evidence/dấu phụ trách giữ nguyên; bản Dương bổ sung5 dấu phản biện trên phần P1. Tổng hiện có 29 cờ phụ trách và24 cờ phản biện; cả5 lượt Hải kiểm P2 vẫn được giữ. P1=9/10, P2=10/10, P3=10/10, P4=0/10 trong tệp này; mục P1 chưa chắc vẫn chưa tích. Đây là bản bàn giao hiện hành, thay bản29/19 về trạng thái nhóm.
+Đã nhận và nhập nguyên trạng `ban_nhom_moi_nhat_0230.json`. So với bản Hải trả,40 mã/evidence/dấu phụ trách giữ nguyên; bản Dương bổ sung5 dấu phản biện trên phần P1. Tổng hiện có 29 cờ phụ trách và24 cờ phản biện; cả5 lượt Hải kiểm P2 vẫn được giữ. P1=9/10, P2=10/10, P3=10/10, P4=0/10 trong tệp này; mục P1 chưa chắc vẫn chưa tích. Đây là mốc lịch sử trước1310, từng thay bản29/19.
 
 Các mốc19 cờ bên dưới là bước Hải đã trả trước khi Dương cập nhật. Không gửi bản19 cờ cũ để đè bản 0230. Người tiếp nhận chỉ cần lấy đúng bản P4 mới nhất để gộp10 mục chủ P4, giữ phần hiện có và đọc nhận xét còn chưa chắc. Chưa tìm thấy tệp P4 riêng tại máy này; không yêu cầu Dương hoặc các thành viên làm lại việc đã ghi nhận.
 

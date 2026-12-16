@@ -1,25 +1,28 @@
-# Bàn giao Day28 — NHOM47
+# Bàn giao Day 28 — NHOM47
 
-## Bản hiện hành sau kiểm BEV được ủy quyền
+## Dùng bản nhóm 1310 để tiếp tục
 
-Dùng `ket-qua/triage.json` nội bộ hiện hành: đã hợp nhất40 mục từ Dương0230 và 14 evidence bổ sung, gồm đủ 10 mục P4. Mã tạm MDL/LBL/SNS/PRC=18/8/12/2; giữ mức chắc và giả thuyết/phép kiểm phân biệt. Không dùng triage phân tích cũ hoặc bản JSON nguồn để ghi đè kết quả mới.
+Đã hợp nhất nhánh `p2-duong-ban-giao-t4-1310` và nhập nguyên trạng tệp Downloads `ban_nhom_moi_nhat_1310.json` vào master/bàn kiểm cục bộ. Cờ nguồn 37/40 phụ trách, 24/40 phản biện; P1=9, P2=10, P3=10, P4=8. Giữ đủ 5 cờ Hải kiểm P2; chưa tích 21/36/40. Bản 0230 và bàn kiểm trước đã sao lưu.
 
-`local/review_draft_INTERNAL.json` giữ nguyên bản nguồn 0230 và29/24 cờ của thành viên để đối chiếu, không coi các cờ đó là duyệt evidence mới. Ledger sau ủy quyền ở `local/lidar_review_20261216/visual_review_ledger_INTERNAL.json`; nhận xét trongMarkdown cùng thư mục. Lượt bổ sung không ghi thành quan sát Hùng/Hạ hoặc phản biện độc lập.
+**Cần đối chiếu thêm mục 24:** evidence nguồn mô tả nhầm lỗi kích thước của mục khác, trong khi mục 24 là đổi ID. Cờ nguồn chưa tự đổi; Hùng cần sửa đúng sự kiện rồi kiểm lại, Hạ chưa dùng evidence này để phản biện. [Biên bản nhập 1310](report/team/integration_1310.md).
 
-## Đã hoàn tất phần kỹ thuật
+## Việc còn lại theo Dương
 
-- T1–T3: phân công đúng4 thành viên; metrics6 lệnh; slices5 phân hoạch/19 lát, weighted và thời gian; không chạy lại.
-- T4:40 ID/evidence số đúng mẫu;14 mục được xem bổ sung qua114 panel ngữ cảnh+30 panel so sánh; không thay matching hoặc tạo mẫu.
-- Giới hạn mới đã đo: 300 frame BEV, mỗi frame 3000 điểm XY, bán kính quan sát≈50,045 m. Bốn trường hợp xa có toàn hộp ngoài miền điểm hiển thị, nên ảnh trống không chứng minh không có vật hoặc support=0.
-- T5:giữ fixes 0 thao tác;2 ứng viên chưa duyệt không áp dụng; dữ liệu nguồn giữ nguyên.
-- T6:báo cáo/decision/PDF5 slide chính+1 bonus, lời dẫn và dự thảo cá nhân đã có; không ghi thay trải nghiệm cá nhân hoặc việc trình bày.
+- Hùng: mục 36/40; thêm câu quan sát thực tế cho 16/28/32; sửa nhầm nội dung 24.
+- Hạ: phản biện ít nhất 5 mục P4 từ bản 1310 sau khi evidence phù hợp.
+- Hải: chốt cách ghi nhận 21, đọc phản hồi về 6/18; không đồng nhất vùng trống ngoài phạm vi BEV với support 0.
+- P2: hợp nhất theo chủ mục/người phản biện, xuất bản cuối khi đủ điều kiện; không nhập đè từ bản cũ.
 
-[Kiểm BEV bổ sung](report/team/authorized_visual_review.md), [tổng hợp hiện hành](report/team/current_review_summary.md) và[điều kiện chốt](report/team/finalization_audit.md) thay các hướng dẫn chờP4 ở mốc trước. Các tệp handoffP2, phiếu số hoặcZIP cũ vẫn là lịch sử đúng thời điểm.
+## Giữ kết quả đã kiểm
 
-## Gói nội bộ và nộp
+Mẫu, nguồn, evalkit, giao diện gốc và kết quả T2/T3 không đổi; không setup hoặc chạy lại. Mã tạm cả 40 vẫn 18/8/12/2. Fixes 0 thao tác,2 ứng viên chưa duyệt không áp dụng.
 
-`local/NHOM47_DAY28_HO_SO_CHUAN_BI_INTERNAL.zip` (bản sao trongDownloads) chứa triage hiện hành, mẫu, fixes, báo cáo/PDF và biên nhận theo ủy quyền. Không có ảnh, điểm hoặcnhãn nguồn. Gói có ID/evidence chi tiết, chỉ dùng kênh được lớp duyệt; không push công khai.
+`local/review_draft_INTERNAL.json` và `local/day28_review.html` hiện dùng 1310; có cảnh báo mục 24. Bản nhập không tự tăng/giảm cờ. `ket-qua/triage.json` là bản phân tích có kiểm BEV bổ sung theo ủy quyền, không phải export cuối từ 1310; giữ riêng để không mất 14 evidence đã kiểm. Ledger/nhận xét theo ủy quyền ở local/lidar_review_20261216. Lượt này không ghi thành Hùng/Hạ thực hiện.
 
-Các phần cần đúng người: xác nhận đóng góp/exit ticket, ghi danh tính/phạm vi phản biện thực tế, trình bày/chất vấn vànộp LMS. Theo bàn giao có Hải 5 P2, Dương 10 P3, Hùng 9 P1; giữ xác nhận Hải về Hạ/Dương mỗi người 5 P1, không tự ánh xạID hoặc tíchP4 thayHạ. Cờ nguồn không tăng do lượt kiểm được ủy quyền.
+[Kết quả BEV](report/team/authorized_visual_review.md) đã đo phạm vi điểm hiển thị≈50 m; các hộp ở ngoài miền không thể kiểm kích thước thật bằng cùng bộ điểm đó. [Tổng hợp hiện hành](report/team/current_review_summary.md) và [điều kiện chốt](report/team/finalization_audit.md) ghi trạng thái mới.
 
-Repo công khai chỉ có mã và số tổng hợp. Không tạo tag nộp trỏ tới một nhánh thiếu hồ sơ chi tiết; chốt kênh/quyền coach theo lớp. Điểm coach chưa có. Không setup, cài lại, chạy lạiT2/T3, đổi mẫu, evalkit, giao diện gốc hoặcnguồn.
+## Hồ sơ và nơi nộp
+
+Gói tiếp nhận `local/NHOM47_DAY28_HO_SO_CHUAN_BI_INTERNAL.zip` có bản sao trongDownloads; ghi rõ nguồn 1310 và phần phân tích riêng, chưa phải hồ sơ nộp cuối. Không có ảnh/điểm/nhãn nguồn; vẫn có ID/evidence nên chỉ dùng kênh được lớp duyệt.
+
+Giữ báo cáo cá nhân mới của Hạ/Hùng; không thay đóng góp hoặc lời tự rút ra. Điểm coach, trình bày/chất vấn, exit ticket, LMS và nơi nộp chi tiết cần xác nhận đúng thực tế. Không tạo tag trỏ tới nhánh công khai thiếu hồ sơ chi tiết.

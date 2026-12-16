@@ -23,7 +23,7 @@ IoU 0,5: TP 5598 → 5359 trên cùng 6816 GT, delta recall=−3,5065 đpt. Cons
 
 ## T4: bản nhóm đang hợp nhất
 
-Bản Dương0230 có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 evidence có số; checker định dạng đạt. Phân bố hiện hành:
+Bản Dương1310 có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 evidence có số; checker định dạng đạt. Phân bố hiện hành:
 
 | Mã tạm | Số episode | Mẫu số | Tỷ lệ |
 | --- | --- | --- | --- |
@@ -32,7 +32,9 @@ Bản Dương0230 có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 eviden
 | SNS | 12 | 40 | 30,0% |
 | PRC | 2 | 40 | 5,0% |
 
-Bản nguồn 0230 có 29/40 cờ phụ trách (P1=9, P2=10, P3=10, P4=0) và24/40 cờ phản biện. Sau khi được ủy quyền xem LiDAR, đã kiểm hình ảnh bổ sung14/40 mục, gồm 10/10 P4; bản triage hiện hành giữ đủ 40 ID/evidence số và không đổi mã tạm. Giữ riêng nguồn quan sát thành viên và lượt bổ sung, không ghi thành Hùng/Hạ đã thực hiện hoặc tự tăng cờ.
+Bản nguồn 1310 có 37/40 cờ phụ trách (P1=9, P2=10, P3=10, P4=8), 24/40 cờ phản biện, giữ đủ 5 lượt Hải kiểm P2. Còn 21/36/40 chưa tích; hậu kiểm phát hiện thêm evidence mục 24 sai sự kiện dù cờ đang bật, cần chủ mục sửa. Đã nhập nguồn 1310 nguyên trạng và giữ báo cáo cá nhân thành viên mới cập nhật. [Biên bản hợp nhất](integration_1310.md).
+
+Bản phân tích đã kiểm BEV bổ sung 14/40 mục gồm 10 P4 được giữ riêng, không lấy số 37 cờ nguồn để tuyên bố bản evidence bổ sung đã được người khác duyệt. Bản triage tại máy chưa phải export cuối theo quy trình 1310; không dùng lời sai sự kiện từ nguồn mới ghi đè kết quả đã kiểm.
 
 Lượt bổ sung có 114 panel ngữ cảnh và30 panel so mô hình/phạm vi, độ chắc2 cao/5 vừa/7 thấp. So ID tại cùng tâm GT phân biệt đổi đối ứng với khung hiển thị chạy theo pred ID. Điểm BEV của300 frame đều có 3000 cặp XY, bán kính quan sát lớn nhất≈50,045 m;4 lượt kiểm mục xa đã kiểm nằm hoàn toàn ngoài miền điểm frame. Vùng trống hiển thị không chứng minh vật không tồn tại hoặc support=0. Xem [kiểm BEV bổ sung](authorized_visual_review.md).
 

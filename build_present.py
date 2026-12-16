@@ -29,6 +29,10 @@ def parse_review_summary(document):
     result=dict(causes={c:int(n) for c,n in causes},
                 owners={p:int(a) for p,a,_ in roles},
                 peer_flags_by_owner={p:int(b) for p,_,b in roles})
+    versions=re.findall(r'^Bản nguồn: Dương(\d{4})\.$',document,re.M)
+    if len(versions)>1:
+        raise ValueError('Duplicate source version')
+    result['source_version']=versions[0] if versions else '0230'
     visual=re.findall(r'^\| BEV được ủy quyền \| (\d+) \| 40 \|',document,re.M)
     p4=re.findall(r'^\| P4 trong lượt BEV \| (\d+) \| 10 \|',document,re.M)
     if visual or p4:
@@ -122,14 +126,15 @@ def build_html(summary, numeric_review=None, review_state=None):
         owners=review_state['owners']
         peers=review_state['peer_flags_by_owner']
         counts=review_state['causes']
+        source_version=review_state.get('source_version','0230')
         owner_total=sum(owners.values())
         peer_total=sum(peers.values())
         cause_table='<table><tr><th>Mã tạm</th><th>Episode / mẫu số</th><th>Trong mẫu</th></tr>'+''.join(
             f'<tr><td>{c}</td><td>{counts[c]}/40</td><td>{100*counts[c]/40:.1f}%</td></tr>' for c in ('MDL','LBL','SNS','PRC'))+'</table>'
         bodies[0]=bodies[0].replace(
             'T4: 40 mã tạm; bản P4 báo phụ trách và phản biện 10/10, chờ đối chiếu.',
-            f'T4: bản Dương0230, {owner_total}/40 cờ phụ trách; đang hợp nhất.')
-        bodies[3]=slide(4,'T4 · BẢN NHÓM DƯƠNG0230','Mã tạm và tiến độ được tách riêng.',
+            f'T4: bản Dương{source_version}, {owner_total}/40 cờ phụ trách; đang hợp nhất.')
+        bodies[3]=slide(4,f'T4 · BẢN NHÓM DƯƠNG{source_version}','Mã tạm và tiến độ được tách riêng.',
             '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
             '<p>40/40 mục đúng mẫu, evidence có số. Tỷ lệ trên mẫu ưu tiên không ước lượng nguyên nhân của 245 TP mất.</p></div>'+
             f'<aside><h2>Phụ trách {owner_total}/40</h2><p>'+ ' · '.join(f'{p}: {owners[p]}/10' for p in ('P1','P2','P3','P4'))+
@@ -139,24 +144,24 @@ def build_html(summary, numeric_review=None, review_state=None):
             'Nguồn: current_review_summary.md; không suy cờ thành đồng ý nguyên nhân hoặc người phản biện.')
         bodies[4]=bodies[4].replace('P4 báo 10/10 phụ trách, 10/10 phản biện; chờ đối chiếu phạm vi',
             'P4 xem 10 mục; P3 phản biện ≥5; cập nhật hồ sơ')
-        bodies=[body.replace('P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT','BẢN DƯƠNG0230 · CHƯA CHỐT') for body in bodies]
-        bodies[3]=bodies[3].replace('T4/T5 CHỜ XÁC NHẬN','BẢN DƯƠNG0230 · CHƯA CHỐT')
+        bodies=[body.replace('P1 ĐÃ GHI 10 · ĐANG HỢP NHẤT',f'BẢN DƯƠNG{source_version} · CHƯA CHỐT') for body in bodies]
+        bodies[3]=bodies[3].replace('T4/T5 CHỜ XÁC NHẬN',f'BẢN DƯƠNG{source_version} · CHƯA CHỐT')
         if 'visual_checked' in review_state:
             visual,p4=review_state['visual_checked'],review_state['p4_visual_checked']
             bodies[0]=bodies[0].replace(
-                f'T4: bản Dương0230, {owner_total}/40 cờ phụ trách; đang hợp nhất.',
+                f'T4: bản Dương{source_version}, {owner_total}/40 cờ phụ trách; đang hợp nhất.',
                 f'T4: đã kiểm BEV bổ sung {visual}/40 mục, gồm {p4}/10 P4; mã còn tạm.')
             bodies[3]=slide(4,'T4 · ĐÃ KIỂM BEV THEO ỦY QUYỀN',f'Đã kiểm BEV bổ sung {p4}/10 mục P4.',
                 '<div class="columns"><div><h2>Phân loại tạm · chưa phải gold</h2>'+cause_table+
                 f'<p>{visual}/40 mục được xem bổ sung; bản triage có đủ 40 ID/evidence số. Không quy tỷ lệ mẫu thành nguyên nhân của 245 TP mất.</p>'+
-                f'<small>Cờ bàn giao0230 vẫn riêng: {owner_total}/40 phụ trách, {peer_total}/40 phản biện. Lượt bổ sung không ghi thành quan sát Hùng/Hạ hoặc phản biện độc lập.</small></div>'+
+                f'<small>Cờ bàn giao{source_version} vẫn riêng: {owner_total}/40 phụ trách, {peer_total}/40 phản biện. Cờ chưa bảo đảm evidence đúng. Lượt bổ sung không ghi thành quan sát Hùng/Hạ hoặc phản biện độc lập.</small></div>'+
                 '<aside><h2>Điểm trống có thể do phạm vi</h2><p>300 frame hiển thị, mỗi frame 3000 điểm XY; bán kính quan sát tối đa <b>≈50,05 m</b>.</p>'+
                 '<p>4 trường hợp xa có toàn hộp nằm ngoài miền điểm hiển thị. Không dùng ảnh trống để kết luận không có vật hoặc support=0.</p>'+
                 '<hr><p>Giữ mã tạm khi chưa đủ rõ.<br>T5: <b>0 thao tác</b>; không xóa nhãn từ ảnh trống.</p></aside></div>',
                 'Nguồn: authorized_visual_review.md; ảnh/điểm chỉ dùng nội bộ, không đưa vào slide.')
             bodies[4]=bodies[4].replace('P4 xem 10 mục; P3 phản biện ≥5; cập nhật hồ sơ',
                 'Đã có kiểm bổ sung; từng người xác nhận phần thực hiện')
-            bodies=[body.replace('BẢN DƯƠNG0230 · CHƯA CHỐT','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM').replace(
+            bodies=[body.replace(f'BẢN DƯƠNG{source_version} · CHƯA CHỐT','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM').replace(
                 'T4/T5 CHỜ XÁC NHẬN','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">

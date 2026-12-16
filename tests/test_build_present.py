@@ -80,6 +80,18 @@ class PresentationTests(unittest.TestCase):
             with self.subTest(total=total,p4=p4),self.assertRaises(ValueError):
                 parse_review_summary(text)
 
+    def test_latest_source_version_is_rendered_without_changing_flags(self):
+        text=FIXTURE+'Bản nguồn: Dương1310.\n| BEV được ủy quyền | 14 | 40 |\n| P4 trong lượt BEV | 10 | 10 |\n'
+        state=parse_review_summary(text)
+        self.assertEqual(state['source_version'],'1310')
+        rendered=build_html(dict(weighted=(100,80,70)),dict(MDL=18,LBL=7,SNS=13,PRC=2),state)
+        self.assertIn('Cờ bàn giao1310 vẫn riêng: 16/40 phụ trách',rendered)
+        self.assertNotIn('Cờ bàn giao0230',rendered)
+
+    def test_reject_duplicate_source_versions(self):
+        with self.assertRaises(ValueError):
+            parse_review_summary(FIXTURE+'Bản nguồn: Dương1310.\nBản nguồn: Dương0230.\n')
+
 
 if __name__ == '__main__':
     unittest.main()

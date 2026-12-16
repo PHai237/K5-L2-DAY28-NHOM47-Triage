@@ -1,6 +1,7 @@
 # Đối chiếu rubric và sản phẩm — NHOM47
 
-Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, giữ P2/P3 mỗi vai 10/10. Hải đã trực tiếp kiểm 5 mục P2 và cung cấp quan sát; đã lưu 5 lượt phản biện, trong đó 2 mục còn chưa chắc. Bản trả đủ 40 mục, chỉ thêm 5 cờ phản biện; P1 phụ trách vẫn 9/10, 1 mục mở lại. Dương tiếp tục hợp nhất và đọc nhận xét riêng, chưa chốt nguyên nhân hoặc hồ sơ cuối.
+Cập nhật bản1310: nguồn có 37/40 cờ phụ trách và 24/40 phản biện; còn 21/36/40, evidence24 sai sự kiện và phản biện P4. Giữ đủ5 lượt Hải kiểm P2, không suy dấu tích thành đồng ý nguyên nhân. Phần phân tích BEV bổ sung giữ riêng và không thay xác nhận thành viên. [Biên bản](integration_1310.md).
+
 | Tiêu chí | Sản phẩm / bằng chứng | Trạng thái thật |
 | --- | --- | --- |
 | Tái lập 12 điểm | `ket-qua/metrics_repro.md`: 6 cấu hình, 20 hàng sequence, pooling, tử/mẫu số, delta và độ nhạy | Đã kiểm số tổng hợp; không chạy lại T2 |
@@ -13,4 +14,4 @@ Cập nhật bàn giao: đã nhập nguyên trạng bản nhóm Dương gửi, g
 | Bonus A tối đa +4 | `ket-qua/cvat_features.md`: 6 tính năng, mỗi dòng có sequence/số/hành vi/ưu tiên/cách đo | Đã chuẩn bị; điểm do coach quyết định |
 | Bonus B tối đa +6 | Track Health Monitor và slide 6 | Đã chạy bảng số thật: 347/1763 track có cờ, 2,2833 s; chưa đo precision/thời gian người kiểm trước–sau hoặc demo lớp ≤2 phút |
 
-Sản phẩm theo SUBMISSION: TEAM có nhận diện/phân công; 4 báo cáo và bản nháp exit ticket có phần kỹ thuật/lý thuyết, phần tự kiểm/xác nhận chờ thành viên. Mẫu 40 giữ nguyên; sau khi người dùng xác nhận coach cho phép số chi tiết, đã có bản triage mã tạm từ kiểm số và fixes 0 thao tác tại máy nhóm, không xem ảnh LiDAR. Người dùng cho phép push, repo PUBLIC và quyền ADMIN đã kiểm; các bản xuất chi tiết nằm ngoài Git. Tag nộp và nơi nộp chi tiết cần chốt theo coach. Không tự tính điểm hoặc coi checker là xác nhận độ đúng.
+Sản phẩm theo SUBMISSION: TEAM có nhận diện/phân công; 4 báo cáo và bản nháp exit ticket có phần kỹ thuật/lý thuyết, phần tự kiểm/xác nhận chờ thành viên. Mẫu 40 giữ nguyên; sau khi người dùng xác nhận coach cho phép số chi tiết, đã có bản triage mã tạm từ kiểm số và fixes 0 thao tác tại máy nhóm, lượt kiểm BEV theo ủy quyền được ghi riêng trong authorized_visual_review.md. Người dùng cho phép push, repo PUBLIC và quyền ADMIN đã kiểm; các bản xuất chi tiết nằm ngoài Git. Tag nộp và nơi nộp chi tiết cần chốt theo coach. Không tự tính điểm hoặc coi checker là xác nhận độ đúng.

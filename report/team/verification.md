@@ -74,3 +74,11 @@ PDF dựng lại6 trang/161705 byte sau đính chính P4; kiểm hồi quy trìn
 Bốn bộ giả lập chạy riêng đạt24 T3+28 offline+9 trình bày+12 phạm vi BEV=73/73. Kiểm mới bao gồm little-endian/Float32,base64/scale sai,hộp quay,khoảng cách tới cạnh,vùng rỗng vàbiên; không đọc pack thật trong kiểm thử. Audit tổng hợp 5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt;triage40/40 đúng mẫu/evidence số. PDF 6 trang/165205 byte, không raster; cả 6 bố cục không chạm footer,khoảng cách nhỏ nhất 89,94px.
 
 Mẫu cố định,master0230 và30 tệp đầu vào số/điểm giữ nguyên hash;ket-qua/triage.json được cập nhật 14 evidence có ledger riêng. Ảnh/HTML chứa điểm ởlocal chỉ phục vụ kiểm,không đưa vàoGit hoặcZIP hồ sơ. Fixes giữ 0 thao tác;điểm coach,phản biện đích danh,trình bày vàLMS chưa được ghi nhận thay.
+
+## Hợp nhất bàn giao1310
+
+Đã nhận nhánh p2-duong-ban-giao-t4-1310 tại5bae3d3, giữ nguyên báo cáo cá nhân Hạ/Hùng mới cập nhật. Master và bản Downloads khớp byte; bốn bàn kiểm giữ nguyên cả40 mục theo ID,37 cờ phụ trách/24 phản biện, đủ5 cờ Hải kiểm P2. Chưa tích21/36/40. Evidence24 sai sự kiện được cảnh báo riêng, không âm thầm sửa cờ hoặc nhận là nội dung đã kiểm đúng. Các mốc0230 phía trên là lịch sử.
+
+Bốn bộ giả lập chạy riêng đạt24 T3+28 offline+11 trình bày+12 phạm vi BEV=75/75. Sau chỉnh lời chú thích slide, chạy lại11 kiểm trình bày vẫn đạt. Audit số tổng hợp đạt5 phân hoạch/130 tỷ lệ/30 hàng thời gian; không chạy lại T2/T3 thật hoặc setup. Trình duyệt kiểm tải bản nháp không đổi các trường và nút xuất cuối vẫn chặn khi chưa đủ điều kiện.
+
+PDF dựng lại6 trang/165232 byte, không raster; đo cả6 bố cục không chạm footer, khoảng cách nhỏ nhất89,94px. Mẫu và triage phân tích14 evidence bổ sung giữ nguyên SHA-256. Bản triage phân tích không phải export cuối từ1310. Gói tiếp nhận được làm mới với nguồn1310 và phần phân tích đặt riêng; không có ảnh/điểm/nhãn nguồn. Chưa tạo tag hoặc xác nhận coach/LMS.
