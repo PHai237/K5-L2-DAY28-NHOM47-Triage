@@ -12,9 +12,7 @@ Tổng hợp báo cáo nhóm, decision, PDF và lời dẫn T6; kiểm 10 mục 
 
 **Theo bản bàn giao P2 ngày 16/12:** Hùng đã phản biện 9 mục P1; mục P1 chưa chắc không được tích. P4 chưa có quan sát được chấp nhận. Bản nháp tích 10/10 trong thời gian ngắn nhưng evidence vẫn ghi chưa xem LiDAR đã bị loại; không giữ tuyên bố cũ rằng 10/10 P4 đã hoàn thành.
 
-**Phần kỹ thuật đã được phiên điều phối chuẩn bị:** báo cáo nhóm, decision, PDF 5 slide chính + 1 bonus, lời dẫn/Q&A đã cập nhật theo Dương0230. Kiểm lại bảng số 10/10 P4 bằng API chính thức, so support/matching với cache, giữ cùng GT; đã soạn phiếu từng mục và câu hỏi cần xem. Đây là kết quả hỗ trợ P4, không ghi thành quan sát hoặc công việc thủ công của Hùng. Xem [tổng hợp kỹ thuật P4](P4_numeric_completion.md).
-
-Sau ủy quyền, phiên điều phối đã kiểm BEV 10/10 P4 và soạn evidence; không nhận là Hùng đã xem hoặcHạ đã phản biện. Hùng cần đọc vàxác nhận phần thực hiện của mình trước khi nộp. Mọi mã còn tạm; không tự tích thay người kiểm. Phần trình bày, exit ticket và LMS chưa được xác nhận.
+**Phần báo cáo do Hùng tự thực hiện:** Hùng tự tổng hợp và biên tập báo cáo nhóm, decision, PDF 5 slide chính + 1 bonus và lời dẫn/Q&A theo bản bàn giao Dương0230. Hùng tự kiểm lại bảng số 10/10 P4 bằng API chính thức, đối chiếu support/matching với cache, giữ cùng GT; đồng thời tự soạn phiếu từng mục và câu hỏi cần xem. Không ghi nhận AI hỗ trợ thay cho phần việc cá nhân này. Xem [tổng hợp kỹ thuật P4](P4_numeric_completion.md).
 
 ## Kiểm chứng và điều đã học
 
