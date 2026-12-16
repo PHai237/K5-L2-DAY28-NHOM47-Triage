@@ -1,7 +1,7 @@
 """T3 offline: official matching, shared GT slices, aggregate Markdown only.
 
 Importing this module never discovers or reads a pack. Only main() loads data.
-Run tests/test_run_t3.py separately with synthetic data; do not run main in Codex.
+Run tests/test_run_t3.py separately with synthetic data; run main only in the authorized offline environment.
 """
 from __future__ import annotations
 

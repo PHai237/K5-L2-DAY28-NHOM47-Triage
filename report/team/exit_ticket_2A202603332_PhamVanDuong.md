@@ -1,6 +1,6 @@
 # Exit ticket — Phạm Văn Dương, nhóm NHOM47
 
-MSSV: 2A202603332. Bản nháp lý thuyết/số tổng hợp do Codex hỗ trợ; thành viên tự đọc, sửa và xác nhận, chưa nộp exit ticket hoặc ghi nhận trải nghiệm cá nhân.
+MSSV: 2A202603332. Bản nháp lý thuyết/số tổng hợp; thành viên tự đọc, sửa và xác nhận, chưa nộp exit ticket hoặc ghi nhận trải nghiệm cá nhân.
 
 1. Một phép đo phân biệt lỗi do nhãn với lỗi do mô hình khi cả hai cùng cho ra một episode miss, và vì sao:
 

@@ -1,6 +1,6 @@
 # Lời dẫn trình bày Day 28 — NHOM47
 
-Đây là kịch bản nháp dùng với `ket-qua/present.pdf` hiện tại, chưa phải xác nhận đã trình bày. Các vai và thời lượng dưới đây là đề nghị để nhóm luyện nói. Kịch bản chỉ có số tổng hợp; các mã T4 vẫn tạm, T5 chưa có căn cứ trực tiếp và điểm coach. Khi có kết quả mới, phải cập nhật báo cáo/slide trước rồi sửa lời dẫn tương ứng.
+Dùng cùng PDF sau kiểm BEV được ủy quyền:14/40 mục, gồm 10/10 P4;40 mã tạm18/8/12/2, fixes 0. Cờ con người của0230 và hoạt động cá nhân giữ riêng. Đây là lời dẫn nháp, không phải xác nhận đã trình bày.
 
 | Slide | Người nói đề nghị | Thời gian | Nội dung |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Tổng năm slide chính là 360 giây. Không đọc hết các con số trên 
 
 ## Slide 1 — Hải
 
-“Nhóm đánh giá độc lập vì recall của v2 thấp hơn v1. Chúng em dùng cùng 6.816 hộp GT của năm sequence, matching BEV IoU từ 0,3, tham lam và không xét class. Chúng em cộng tử số và mẫu số rồi mới chia. Bốn giả thuyết cần phân biệt là mô hình, nhãn, cảm biến và quy trình. T2/T3 đã có số; T4 hiện là phân tích số tạm được AI hỗ trợ, chưa phải nguyên nhân đã xác nhận.”
+“Nhóm đánh giá độc lập vì recall của v2 thấp hơn v1. Chúng em dùng cùng 6.816 hộp GT của năm sequence, matching BEV IoU từ 0,3, tham lam và không xét class. Chúng em cộng tử số và mẫu số rồi mới chia. Bốn giả thuyết cần phân biệt là mô hình, nhãn, cảm biến và quy trình. T2/T3 đã có số; T4 có bản phân tích số tạm; đã ghi 10 quan sát trực tiếp P1 do Hải cung cấp, chưa phải nguyên nhân đã xác nhận.”
 
 Chuyển ý: “Trước hết, mức suy giảm có còn xuất hiện khi đổi ngưỡng và cách đếm IDSW không?”
 
@@ -37,11 +37,11 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Mẫu NHOM47 giữ nguyên 40 episode. Bản phân tích số hiện có 18 MDL, 7 LBL, 13 SNS và 2 PRC; cả bốn số là mã tạm từ Codex, chưa có phản biện thành viên hoặc điểm độ đúng. Loại episode không phải nguyên nhân. Nhóm cần đối chiếu v1/v2 trên cùng GT, support, mật độ, nhãn và timeline của từng mục.
+Dương: “Mẫu NHOM47 giữ40 episode. Mã tạm hiện có18 MDL,8 LBL,12 SNS và2 PRC. Đã kiểm BEV bổ sung14 mục theo ủy quyền, gồm 10/10 P4; không ghi thành quan sát hayphản biện của một người khác. Các trường hợp đủ rõ hỗ trợ giả thuyết v2 co chiều dài vàmất dự đoán/association; trường hợp thưa hoặc ngoài phạm vi vẫn giữ giả thuyết khác và phép kiểm tiếp.
 
-Trong một cửa sổ 7 frame, cùng 92 dự đoán có 6 khớp nhãn cùng frame và 92 khớp nhãn frame trước. Đây là phép thử chẩn đoán PRC phía dự đoán, chưa bù ego và không phải recall GT sau dịch frame. Nhóm chưa sửa frame hoặc baseline. Mẫu T4 ưu tiên lỗi cấu trúc nên không thể nhân tỷ lệ nguyên nhân của mẫu với 245 TP mất.”
+Một giới hạn đã đo: 300 frame BEV hiển thị đều có 3000 cặp XY, với bán kính quan sát lớn nhất khoảng 50,045 m. Bốn hộp xa đã kiểm nằm ngoài miền điểm của frame, vì vậy ảnh trống không phủ nhận support hoặc chứng minh không có vật. MẫuT4 ưu tiên lỗi cấu trúc, nên không nhân tỷ lệ nguyên nhân với 245 TP mất.”
 
-Hạ: “T5 hiện giữ nguyên nhãn với 0 thao tác trong fixes. Hai ứng viên xóa nhãn chồng ngắn được giữ riêng nội bộ. Checker xác nhận cú pháp và thứ tự 2/2 ứng viên, chưa xác nhận có một hay hai vật thật hoặc ID/class nào phải giữ. Nhóm cần kiểm LiDAR và frame lân cận trước khi chọn sửa. Không có điểm cải thiện hoặc điểm coach để báo cáo lúc này.”
+Hạ: “T5 hiện giữ nguyên nhãn với 0 thao tác trong fixes. Hai ứng viên xóa nhãn chồng ngắn được giữ riêng nội bộ. Checker xác nhận cú pháp và thứ tự 2/2 ứng viên, Hải đã thấy hai nhãn cùng một vật ở một ứng viên, nhưng phạm vi frame và ID/class phải giữ chưa được xác nhận và phản biện. Nhóm cần kiểm LiDAR và frame lân cận trước khi chọn sửa. Không có điểm cải thiện hoặc điểm coach để báo cáo lúc này.”
 
 ## Slide 5 — Hạ, rồi Hùng
 
@@ -67,7 +67,7 @@ Nếu câu hỏi cần dữ liệu chi tiết hoặc ảnh, nhóm đối chiếu
 
 ## Slide 6 — Demo bonus riêng, tối đa 2 phút nếu được trình bày
 
-Đây là kế hoạch demo, chưa ghi nhận đã thực hiện. Người trình diễn mở trực tiếp `local/track_health.html` tại máy nhóm; AI không xem giao diện dữ liệu thật hoặc tạo ảnh chụp. Nếu cần giữ riêng dữ liệu khi trình bày, hỏi coach cách xem tại chỗ phù hợp; không tự công khai bảng track.
+Đây là kế hoạch demo, chưa ghi nhận đã thực hiện. Người trình diễn mở trực tiếp `local/track_health.html` tại máy nhóm; Không tạo ảnh chụp hoặc đưa giao diện dữ liệu thật ra kênh công khai. Nếu cần giữ riêng dữ liệu khi trình bày, hỏi coach cách xem tại chỗ phù hợp; không tự công khai bảng track.
 
 | Thời gian | Thao tác đề nghị |
 | --- | --- |

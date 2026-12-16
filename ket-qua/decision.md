@@ -1,16 +1,15 @@
 # Quyết định — Nhóm NHOM47
 
-Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nêu phép đo cần làm; Rework = lỗi đã xác nhận, nêu phần phải làm lại và ai làm.
+Cập nhật 16/12/2026 theo bản Dương0230. Đề nghị kỹ thuật **Hold v2**, giữ nhãn hiện tại. Chưa ghi nhận coach chấm hoặc cả nhóm ký duyệt nguyên nhân.
 
-| Đối tượng (bản mô hình / sequence) | Quyết định | Lý do (kèm số liệu) | Điều kiện / việc cần làm |
+| Đối tượng | Quyết định | Căn cứ số | Điều kiện/việc tiếp theo |
 | --- | --- | --- | --- |
-| Mô hình v2 | Hold, đề nghị kỹ thuật chờ nhóm chốt | Recall 5683/6816 → 5438/6816 (−3,5945 đpt); IDSW 49 → 94; weighted 7231/8658 → 6762/8658 (−5,4170 đpt) | P1/P2 kiểm đủ mẫu cố định và giả thuyết cạnh tranh; nhóm/coach chốt tiêu chí chấp nhận trước khi thay quyết định |
-| Bộ nhãn 5 sequence, ưu tiên class 5 | Hold việc sửa hàng loạt | Class 5 mất ròng 210 TP trên 522 GT, nhưng chưa có bằng chứng trực tiếp cho lỗi nhãn | P3 đối chiếu LiDAR/ảnh offline từng thao tác, phản biện và kiểm thứ tự ≤30 thao tác; không sửa cho khớp v2 |
-| Kết luận “nhãn gây suy giảm” | Hold | T4 từ bảng số: MDL/LBL/SNS/PRC tạm=18/7/13/2 trên 40; chưa chấm độ đúng, mẫu ưu tiên cấu trúc | P2 kiểm trực tiếp các giả thuyết cạnh tranh; không dùng tỉ lệ mã tạm để quy 245 TP mất |
-| Push bản tiến độ / tag nộp fixes-d28, nop-d28 | Đã cho phép push mã và số tổng hợp; chưa tạo tag nộp | Người dùng đồng ý ngày 15/12/2026; repo công khai, tài khoản có quyền Admin; T4/T5 và đóng góp cá nhân chưa có bằng chứng hoàn tất | Chỉ push danh sách tệp mã/tổng hợp đã kiểm; giữ bản xuất episode/track ở máy nhóm, chốt nơi nộp nội bộ với coach; tag nộp chờ đủ hồ sơ |
+| Mô hình v2 | Hold | Recall 5683/6816 → 5438/6816 (−3,5945 đpt); IDSW 49 → 94; weighted 7231/8658 → 6762/8658 (−5,4170 đpt) | Kiểm nguyên nhân/biện pháp; thống nhất tiêu chí chấp nhận với nhóm/coach |
+| Bộ nhãn | Giữ nguyên; fixes 0 thao tác | 2 ứng viên chưa đủ căn cứ vật/class/ID và phạm vi frame; đúng cú pháp không chứng minh sửa đúng | Không áp dụng ứng viên chưa duyệt hoặc sửa cho khớp v2; chưa có điểm coach |
+| Kết luận nhãn gây suy giảm | Hold kết luận | Class 5 mất ròng 210/522 TP, chiếm 210/245 tổng mất; mã tạm MDL/LBL/SNS/PRC=18/8/12/2 trên 40 episode | Mẫu ưu tiên không ước lượng tỷ lệ nguyên nhân toàn dữ liệu; giữ giả thuyết cạnh tranh và phép đo phân biệt |
+| Hồ sơ T4 | Đã soạn đủ 40 mục, mã còn tạm | BEV bổ sung14/40, gồm 10/10 P4; giữ source0230/cờ con người riêng | Giữ mức chắc/giả thuyết còn lại; xác nhận đóng góp và phản biện thực tế, không tự gán người |
+| Push và mốc nộp | Push mã/tổng hợp được phép; chưa tạo tag nộp | Repo công khai, chi tiết episode/track ở nội bộ; chưa xác nhận hồ sơ cuối/kênh nộp | Chốt hồ sơ và nơi nộp được coach duyệt trước fixes-d28/nop-d28; không coi push là đã nộp LMS |
 
-Đây là đề xuất dựa trên số tổng hợp, chưa phải quyết định đã được cả nhóm/coach ký. Không xem v1 là đã được phê duyệt Release chỉ vì tốt hơn v2. Chưa đặt ngưỡng chất lượng tùy ý hoặc tuyên bố Rework cho một nguyên nhân chưa xác nhận.
+Mã tạm kèm số đo, giả thuyết còn lại và phép kiểm phân biệt được giữ khi chưa đủ chứng cứ. Sau ủy quyền đã xem 14 mục gồm đủ 10 P4; không còn coi thiếu lượt xem P4 là nút thắt của phần phân tích. Bản triage hiện hành đủ 40 ID/evidence số. Một giới hạn đã đo: điểm BEV hiển thị chỉ nằm trong khoảng 50m ở các tệp đã kiểm, nên các hộp nằm ngoài miền này có thể trống dù support dương. Không quy khoảng trống hiển thị thành nhãn sai hoặc cảm biến hỏng. [Chi tiết](../report/team/authorized_visual_review.md).
 
-Điều kiện còn thiếu: 40/40 triage có bằng chứng số và phép đo phân biệt khi mã tạm; phản biện ≥5 episode/người; căn cứ LiDAR cho mọi sửa; kiểm offline không lỗi; điểm chất lượng nhãn do coach; đóng góp cá nhân và hồ sơ cuối được người thực hiện xác nhận; phương án nộp chi tiết được coach duyệt. Không coi đồng ý push hoặc checker PASS là xác nhận các hoạt động kiểm chứng đã diễn ra.
-
-Cập nhật sau phân tích số: `triage.json` đã có đủ 40 mục/evidence số, checker đạt; mọi mã tạm ghi rõ chưa xem ảnh và chưa có phản biện con người. `fixes.csv` có 0 thao tác, 2 ứng viên nội bộ chờ đối chiếu trực tiếp; nhãn nguồn giữ nguyên. Track Health đã chạy thật trên bảng số (347/1763 track có cờ), chưa có precision/tiết kiệm thời gian người kiểm hoặc demo lớp. Xem [tổng hợp mới](../report/team/numeric_review.md).
+T5 giữ 0 thao tác là lựa chọn khi căn cứ chưa đủ, không phải xác nhận nhãn sạch hoặc 0 điểm coach. V1 cũng chưa được phê duyệt Release chỉ vì tốt hơn v2. Điểm coach, phần cá nhân, trình bày, exit ticket và LMS còn tách riêng. Xem [báo cáo nhóm](../report/team/group_report.md), [tổng hợp hiện hành](../report/team/current_review_summary.md), [điều kiện chốt](../report/team/finalization_audit.md).

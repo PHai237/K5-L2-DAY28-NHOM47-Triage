@@ -16,13 +16,16 @@
 
 ## Tiến độ NHOM47
 
-T1 có phân công 4 người; T2/T3 có số tổng hợp và weighted recall. T4 đã được Codex phân tích bảng số theo phạm vi coach cho phép do người dùng xác nhận: 40 mã tạm MDL/LBL/SNS/PRC=18/7/13/2, checker 40/40 đạt. Track Health đã chạy bảng số thật, 347/1763 track có cờ. Bộ kiểm thử giả lập đạt 52/52; slide gồm 5 trang chính và 1 bonus. Người dùng cho phép push mã/hồ sơ tổng hợp ngày 15/12/2026.
+T1–T3 đã có phân công, số tổng hợp, weighted và kiểm độ nhạy. Sau khi nhóm ủy quyền xem LiDAR, đã kiểm BEV bổ sung14/40 mục, gồm 10/10 P4; bản triage nội bộ hiện hành đủ 40 ID/evidence số, mã tạm18/8/12/2. [Kết quả vàgiới hạn hiển thị](report/team/authorized_visual_review.md):300 frame, mỗi frame 3000 điểm XY, bán kính quan sát≈50,045 m; không kết luận không có vật chỉ vì hộp xa trống điểm.
 
-**Chưa hoàn tất các bước con người:** 40 mã T4 còn tạm, cần phản biện; T5 chọn giữ nhãn (0 thao tác), 2 ứng viên nội bộ cần đối chiếu trực tiếp. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Không coi phân tích của AI hoặc checker PASS là hoạt động thủ công đã diễn ra.
+Lượt kiểm bổ sung được ghi riêng, không nhận là Hùng/Hạ đã xem hoặc phản biện độc lập. Bản nguồnDương0230 giữ nguyên 29 cờ phụ trách/24 phản biện; không tự tăng cờ để làm đẹp tiến độ. Các mục chưa chắc giữ số đo, giả thuyết khác và phép kiểm tiếp. Báo cáo/decision/PDF và gói nội bộ đã cập nhật; fixes giữ 0 thao tác.
+
+**Chưa hoàn tất các bước con người:** mã T4 còn tạm; ghi nhận đóng góp/phạm vi phản biện cần đúng thực tế; T5 giữ nhãn (0 thao tác), 2 ứng viên chưa duyệt không áp dụng. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
 
 - [Bàn giao P1–P4 và lệnh chạy offline](DAY28_HANDOFF.md).
-- [Bốn prompt riêng cho Hải, Dương, Hạ và Hùng](prompts/day28/README.md); sao chép toàn bộ tệp đúng vai vào phiên AI của thành viên.
-- Bàn kiểm cục bộ có bộ lọc phụ trách/phản biện theo từng vai, chỉ hiện mục chưa xong và bảng tiến độ; lưu bản nháp vẫn đủ 40 mục. Các thao tác xác nhận cần chính thành viên thực hiện.
+- [Kiểm điều kiện chốt và gói tiếp nhận hợp nhất](report/team/finalization_audit.md): bản Dương0230 giữ29 cờ phụ trách/24 cờ phản biện, còn quan sát/phản biện P4 theo bàn giao P2.
+- [Bốn prompt riêng cho Hải, Dương, Hạ và Hùng](prompts/day28/README.md); sao chép toàn bộ tệp đúng vai vào phiên làm việc của thành viên.
+- Bàn kiểm cục bộ có bộ lọc phụ trách/phản biện theo từng vai, chỉ hiện mục chưa xong và bảng tiến độ; lưu bản nháp vẫn đủ 40 mục. Trạng thái P1 được lưu từ quan sát thực tế Hải đã cung cấp; các xác nhận tiếp theo cần căn cứ từ người thực hiện.
 - [Đối chiếu rubric](report/team/rubric_status.md) và [kết quả kiểm chứng](report/team/verification.md).
 - [Báo cáo nhóm](report/team/group_report.md), [quyết định có điều kiện](ket-qua/decision.md), [slide PDF](ket-qua/present.pdf).
 - [Tổng hợp phân tích số T4/T5 và chạy bonus thật](report/team/numeric_review.md).

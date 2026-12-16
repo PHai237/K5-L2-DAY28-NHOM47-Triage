@@ -15,14 +15,17 @@ Em phụ trách điều phối phân loại và tổng hợp kết quả T4:
 
 ## Việc đã thực hiện
 
-Phần kỹ thuật của vai P2 đã được Codex hỗ trợ sau xác nhận phạm vi AI: phân tích số 40/40 mục trong mẫu cố định, tạo triage.json nội bộ và kiểm đúng mẫu/evidence số. Mã tạm MDL/LBL/SNS/PRC=18/7/13/2; chưa có xác nhận hoặc phản biện trực tiếp của thành viên.
-
-Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; không nhận phần AI thực hiện là quan sát LiDAR hoặc đóng góp thủ công của mình.
+- Phân tích số của 40/40 episode và bản mã tạm MDL/LBL/SNS/PRC=18/7/13/2 được AI hỗ trợ; đây chưa phải nhãn nguyên nhân đã được con người xác nhận. Checker 40/40 xác nhận định dạng, tính đủ mẫu và evidence số, không chứng minh mã đúng.
+- Theo xác nhận của Hải, em và Hạ đã cùng thảo luận/đối chiếu các mục P1 trên lớp, thống nhất với các quan sát của Hải. Hải đính chính ngày 16/12/2026 là mỗi người 5 mục; danh sách mục cụ thể chưa được ghi, em cần tự xác nhận lại. Các lượt này không thay cho phần phụ trách P2.
+- Em tự xem 10 mục phụ trách P2 trên trình xem của nhóm, ghi điều thấy vào evidence và tự tích xác nhận; sau khi xem, em đổi mục vị trí 26 từ SNS sang LBL. Phần này đã được hợp nhất vào bản nhóm nội bộ.
+- Em phản biện 10/10 mục của Hạ (P3), đồng ý cả 10 mã và tự tích ô phản biện.
+- Em hợp nhất bản nhóm (cập nhật 16/12/2026, khoảng 02:30): 29/40 mục đã được chủ mục xác nhận (P1 9/10 vì Hải mở lại 1 mục chưa chắc; P2 10/10; P3 10/10; P4 0/10 trong bản nhóm, đang chờ Hùng ghi quan sát), 24 mục đã có phản biện (9 mục của Hải do Hùng, 5 mục của em do Hải, 10 mục của Hạ do em); mã tạm 18/8/12/2. Hải còn 2 mục P2 ghi chưa chắc; em đã soạn phản hồi. Mỗi bản gộp chỉ lấy phần của đúng người làm; bản nháp tích hàng loạt nhưng evidence vẫn ghi chưa xem LiDAR thì không gộp.
+- **Phần AI hỗ trợ:** Codex hỗ trợ đối chiếu số liệu, tạo mã/evidence tạm và chạy checker. Claude Code hỗ trợ đo thêm bằng API chính thức, soạn evidence từ lời em kể, tạo phiếu quan sát/phản biện và gộp các bản nháp. AI không xem ảnh LiDAR/BEV và không xác nhận thay thành viên.
 
 ## Kiểm chứng và điều đã học
 
-Kết quả để em tự kiểm lại: 18 episode id có 22 lượt episode-frame, còn 5 episode size có 34 lượt; đơn vị đếm đổi thứ tự ưu tiên. Mã nguyên nhân tạm không phải loại episode hoặc độ chính xác.
+Kết quả trong hồ sơ số để em đối chiếu: mẫu có 18 episode loại `id` tương ứng 22 lượt episode-frame, trong khi 5 episode loại `size` tương ứng 34 lượt episode-frame. Do đó, thứ tự phổ biến thay đổi tùy đơn vị đếm; lượt episode-frame cũng không phải số frame duy nhất vì các episode có thể chồng lấp. Các mã nguyên nhân 18/7/13/2 vẫn là giả thuyết tạm, không phải kết luận về nguyên nhân của toàn bộ mức giảm recall.
 
-Phần kiểm trực tiếp và điều em tự rút ra: chờ thành viên bổ sung sau khi đọc/đối chiếu; chưa ghi nhận thay cá nhân.
+Cách kiểm: đối chiếu số episode và số lượt episode-frame trong `numeric_review.md`, rồi phân biệt kiểm định schema của checker với việc xác nhận nguyên nhân bằng chứng trực tiếp. PASS của checker chỉ xác nhận cấu trúc/evidence theo quy tắc, không xác nhận mã đúng.
 
-Bản nháp được Codex hỗ trợ từ template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.
+**Điều em rút ra:** Không nên kết luận nguyên nhân chỉ từ tên loại episode hoặc từ checker PASS. Khi nhiều giả thuyết cùng phù hợp, cần nêu số đo hiện có và phép kiểm phân biệt tiếp theo; nếu chưa có quan sát trực tiếp thì giữ mã ở trạng thái tạm.

@@ -285,7 +285,7 @@ def review_html(items, sample_hash):
 <title>NHOM47 — bàn kiểm chứng offline</title><style>
 body{font:16px system-ui;max-width:1150px;margin:32px auto;background:#f5f7fa;color:#172b40}article{background:white;padding:20px;margin:18px 0;border:1px solid #ccd6e0;border-radius:10px}textarea{width:98%;min-height:95px}label,button,select{margin:8px;padding:6px}pre{white-space:pre-wrap}button{cursor:pointer}small{color:#43566a}.warn{color:#92400e}table{border-collapse:collapse;width:100%;background:white}th,td{border:1px solid #ccd6e0;padding:8px;text-align:left}[hidden]{display:none!important}summary{cursor:pointer}#filters{margin:20px 0;padding:12px;border:1px solid #ccd6e0}
 </style><h1>NHOM47 · Kiểm chứng T4 tại máy nhóm</h1>
-<p>Dữ liệu nội bộ: không tải trang này hoặc nội dung từng episode lên repo công khai. Chỉ dùng AI trong phạm vi coach cho phép; không đưa ảnh LiDAR vào AI. Mẫu gốc không thay đổi.
+<p>Dữ liệu nội bộ: không tải trang này hoặc nội dung từng episode lên repo công khai. Chỉ kiểm bảng số trong phạm vi được cho phép; thành viên xem LiDAR trực tiếp, không tải ảnh lên dịch vụ bên ngoài. Mẫu gốc không thay đổi.
 Không tự lưu trình duyệt: tải bản nháp thường xuyên và nhập lại khi tiếp tục.</p>
 <p>SHA-256 mẫu gốc: HASH</p><p>DRAFT_STATUS Thứ tự ưu tiên chỉ để kiểm trước, không gợi ý đáp án.
 MDL/LBL/SNS/PRC phải được phân biệt bằng số đo của từng episode. Dùng thẻ 3/4 của error_triage.html để xem trực tiếp; không bấm lấy mẫu mới.</p>

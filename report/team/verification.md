@@ -1,83 +1,76 @@
-# Kiểm chứng kỹ thuật và danh sách hồ sơ — NHOM47
+# Kiểm chứng kỹ thuật — NHOM47
 
-Ngày 15/12/2026 (GMT+7). Lượt đầu chỉ dùng mã công khai/số tổng hợp/giả lập. Sau đó người dùng xác nhận coach cho AI đọc số chi tiết hộp/track/episode, vẫn không xem ảnh LiDAR: đã đọc bảng số bằng API, phân tích mẫu 40 và tạo triage mã tạm, fixes 0 thao tác. Không mở ảnh, tệp điểm BEV hoặc trình xem LiDAR. Không setup/cài thư viện/chạy lại T2/T3 thật/tạo lại mẫu. Người dùng đã cho phép push mã/hồ sơ tổng hợp; bản trước đã đẩy ở commit `efd6a22`, không có tag nộp.
+**Cập nhật sau ủy quyền xem LiDAR:** đã kiểm BEV bổ sung 14 mục,gồm 10/10 P4;triage40/40 đạt checker. 73 kiểm thử giả lập đạt. Các dòng “không xem LiDAR/còn xem P4” ở mốc cũ bên dưới là lịch sử trước ủy quyền; xem [kết quả hiện hành](authorized_visual_review.md).
 
-## Kết quả đã chạy
 
-| Phép kiểm | Kết quả | Giới hạn |
+Cập nhật16/12/2026. Giữ kết quả setup/T2/T3 và mẫu cố định đã có; không chạy lại để làm mới báo cáo. Dữ liệu nguồn, evalkit, giao diện gốc và template giữ nguyên. Quan sát trực tiếp được ghi theo thành viên thực hiện; kiểm số tự động không thay việc xem LiDAR, phản biện hoặc sửa nhãn.
+
+## Các phép kiểm đã thực hiện
+
+| Phép kiểm | Kết quả | Phạm vi |
 | --- | --- | --- |
-| `python tests/test_run_t3.py -q` bằng `.venv` | 24/24 đạt | Dữ liệu giả lập; không xác nhận pack thật |
-| `python tests/test_offline_day28.py -q` bằng `.venv` | 28/28 đạt | Giả lập; kiểm nhập draft, đặt lại xác nhận và bộ lọc/tiến độ của cả vai phụ trách lẫn phản biện |
-| JavaScript bàn kiểm, Node `--check` | Đạt trong bộ test offline | Kiểm cú pháp mã sinh, không phải mọi hành vi trình duyệt |
-| Trình duyệt Chrome trên 40 mục giả lập | Đạt trong bộ test offline | Chặn thiếu xác nhận; xuất đúng schema; sửa nội dung làm mất xác nhận cũ. Đảo thứ tự ưu tiên vẫn lọc đúng 10 mục/vai; mục sửa trở lại danh sách chưa xong; lưu nháp giữ cả 40 và xuất vẫn kiểm toàn mẫu |
-| Parity checker fixes với `fixErrors/checkFixRows` giao diện gốc | Đạt trên chuỗi giả lập merge/split/yaw/ID không còn tồn tại | Không chứng minh mọi trường hợp hoặc chất lượng sửa nhãn; tham số thừa/va chạm ID được kiểm nghiêm hơn UI |
-| `python audit_aggregates.py` | 5 phân hoạch, 130 tỉ lệ, 30 hàng thời gian khớp; weighted 7231/8658 và 6762/8658 | Chỉ đọc `slices.md`; không tái đánh giá nguồn |
-| `py_compile` 7 tệp Python | Đạt | Cú pháp, không phải chạy dữ liệu thật |
-| `track_health.py --demo` | 3 track, 2 có cờ; 1 size, 1 yaw, 1 khoảng thiếu, 1 IDSW | Hoàn toàn giả lập, không phải hiệu quả lab |
-| `build_present.py --pdf` | PDF 6 trang, 163179 byte, 5 slide chính + 1 bonus; không ảnh raster | Đã cập nhật T4 mã tạm và bonus bảng số thật; không thay trình bày/QC |
-| Bố cục Chrome của 6 slide | Nội dung kết thúc trước footer, không tràn; đã xem ảnh cập nhật slide 4 và 6 | Ảnh xem trước chỉ là bảng/thống kê tổng hợp, không phải ảnh LiDAR |
-| Đọc lại UTF-8, tên/MSSV, placeholder kỹ thuật, khoảng trắng | Đạt | Các trường chờ T4/T5/cá nhân được ghi rõ, không coi là hoàn tất |
-| Git diff/nguồn được bảo vệ, kiểm staged và chữ ký khóa/token trên các tệp tự tạo | Không thay evalkit/UI/template/quy tắc/requirements; không có tệp staged hoặc mẫu khóa/token trong phạm vi kiểm | Không suy ra quyền owner/coach hoặc hiệu lực tag từ kiểm này |
+| `tests/test_run_t3.py -q` | 24/24 đạt | Giả lập; không tái đánh giá pack thật |
+| `tests/test_offline_day28.py -q` | 28/28 đạt | Giả lập; kiểm schema, thao tác fixes, bộ lọc vai, nhập/xuất và giữ40 mục |
+| `audit_aggregates.py` | 5 phân hoạch,130 tỉ lệ,30 hàng thời gian khớp | Chỉ đọc báo cáo slices; weighted7231/8658 và6762/8658 |
+| Đối chiếu số T4 | 40/40 episode,262 dòng GT và330 cặp dự đoán khớp phù hợp hồ sơ | Dùng API chính thức; không thay quan sát trực tiếp |
+| Nguồn số/mẫu | 25 tệp số và mẫu cố định không đổi ở lượt đối chiếu | Không đọc ảnh hoặc tệp điểm để kiểm số |
+| Checker triage | 40/40 đúng mẫu/schema/evidence có số | Không phải độ đúng nguyên nhân do coach chấm |
+| Checker fixes | Tệp chọn0/0 hợp lệ;2 ứng viên2/2 hợp lệ kỹ thuật | Ứng viên chưa duyệt, không áp dụng vào nguồn |
+| Track Health | 347/1763 track có cờ; một lượt2,2833s | Cờ không đồng nghĩa lỗi nhãn; chưa đo hiệu quả người kiểm |
+| Bản nhóm Dương gửi | 40 ID,29 cờ phụ trách,14 cờ phản biện | P2/P3 mỗi vai10/10; P1=9/10; P4 nằm ở bản riêng |
+| Bản trả sau Hải phản biện | Đúng5 peer_checked đổi false→true; tổng29/19 | Giữ40 mã/evidence/dấu phụ trách và14 cờ phản biện cũ |
+| Giao diện Chrome | P1 đã kiểm5 mục P2,2 nhận xét chưa chắc; xuất đủ40 dòng | Không gán đã kiểm thành đồng ý mọi nguyên nhân |
 
-Tổng cộng **52/52 bài kiểm thử giả lập đạt**. Lượt bổ sung bộ lọc đã chạy lại 28 kiểm offline, 24 kiểm T3 giả lập và audit số tổng hợp; không chạy T2/T3 trên dữ liệu thật. Không chạy toàn bộ `tests/test_evalkit.py`; chỉ chạy các phép đối chiếu cần cho T4/bonus trong phạm vi mới. Cảnh báo Git LF→CRLF ở Markdown là chuẩn hóa xuống dòng. `local/` và các bản xuất chi tiết đều ignored, không stage/push. Tệp mẫu gốc đã đọc trong phạm vi được phép, SHA-256 không đổi; nhãn nguồn giữ nguyên.
+Đã kiểm SHA-256 nguồn, bản trả và tệp nhận xét kèm theo; nguồn Downloads giữ nguyên. Tệp trả và biên nhận nằm trong `local/` và Downloads, không đưa lên repo công khai. Mục P1 chưa chắc vẫn chưa tích; 6 bằng chứng P1 sửa theo góp ý đã được Dương giữ đúng nội dung.
 
-## Kiểm trên số liệu thật trong phạm vi mới
+## Cách kiểm lại các nhận định
 
-| Phép kiểm | Kết quả | Giới hạn |
-| --- | --- | --- |
-| `offline_day28.py prepare --draft ket-qua/triage.json` | Dựng bàn kiểm từ mẫu gốc và 40 mã/evidence số, đặt lại mọi xác nhận trực tiếp/phản biện | Không tạo mẫu mới, không xác nhận thay con người |
-| `offline_day28.py check --only triage` và `check` | 40/40 mục đúng mẫu/schema/evidence số, không thiếu/trùng; fixes 0/0 thao tác hợp lệ | T4 đều mã tạm; không phải độ đúng coach hoặc chứng cứ đã kiểm LiDAR |
-| Hai ứng viên sửa nội bộ | 2/2 qua checker thứ tự; không đưa vào fixes đã chọn | Cần xác định vật/class/ID giữ; không áp dụng vào nguồn |
-| Track Health Monitor trên 5 sequence | 1763 track; 347 có cờ; size=398, yaw=137, thiếu frame=2, IDSW=94 | Cờ không đồng nghĩa lỗi nhãn; một track có thể nhiều cờ |
-| Một lượt có đo thời gian | 2,2833 s, 772,14 track/s gồm đọc/matching/xuất HTML | Một lượt trên máy hiện tại, không phải precision hoặc thời gian người kiểm tiết kiệm |
-| Phép thử PRC chẩn đoán | Cùng 92 dự đoán trong cửa sổ 7 frame: 6/92 khớp nhãn cùng frame, 92/92 khớp nhãn frame trước | Mẫu số phía dự đoán; chưa bù ego, không sửa matching/baseline hoặc kết luận chắc chắn lệch frame |
-| SHA-256 nguồn số và mẫu | 25 tệp CSV/ego giữ nguyên; mẫu cố định giữ nguyên | Chỉ băm tệp số được phép, không đọc/băm ảnh hoặc điểm BEV |
-| Gói nháp nội bộ | ZIP 6 mục, 8327 byte; `testzip` đạt và nội dung khớp byte với tệp cục bộ | Có ID nội bộ, không push; fixes ứng viên tách khỏi fixes 0 thao tác; không phải hồ sơ cuối |
+Đối chiếu số đếm với tử/mẫu số, giữ phân biệt số gộp và số từng sequence; so cùng GT giữa v1/v2. Khi kết luận từ hình học hoặc điểm thưa chưa đủ, ghi mã tạm, giả thuyết cạnh tranh và phép đo tiếp theo. Với nhận xét quan sát, lưu lời thành viên, phạm vi frame được xác nhận và những phần chưa rõ; không suy thêm vật, class hoặc ID cần giữ.
 
-Mọi tệp chi tiết và ánh xạ quyết định theo episode nằm tại máy nhóm. Công khai duy nhất thống kê trong [numeric_review.md](numeric_review.md). 40 mã tạm=18 MDL+7 LBL+13 SNS+2 PRC; có 0 xác nhận con người và 0 lượt phản biện được ghi nhận, không tự điền thay các vai.
+Với nhập/gộp bản nháp, đối chiếu40 ID theo mẫu, sao lưu trước thay đổi, giữ phần chủ mục của từng người và nhận xét phản biện riêng. Trường boolean không ghi danh tính hoặc mức đồng ý; lượt kiểm ngoài vòng phân công cần biên bản để tránh gán nhầm. Bản P4 riêng chưa có ở máy này không được xem là chưa làm hoặc tự đổi cờ cho đủ số.
 
-## Bổ sung bốn prompt và thực hiện phần kỹ thuật theo vai
+## Điều kiện chưa hoàn tất
 
-Người dùng yêu cầu một prompt chi tiết cho mỗi thành viên và làm tiếp phần có thể thực hiện. Đã tạo `prompts/day28/README.md` cùng bốn prompt độc lập P1–P4, phân phạm vi tệp và vòng phản biện theo TEAM. Không chạy bốn phiên AI cùng ghi triage hoặc commit; kiểm kỹ thuật trong phiên điều phối, giữ phần kiểm con người chưa xác nhận.
+Cần nhận đúng bản P4 mới nhất, hợp nhất theo chủ mục và đọc các nhận xét còn chưa chắc. Guide cho phép mã tạm kèm bằng chứng số, giả thuyết còn lại và phép đo phân biệt; không ép kết luận chắc chắn. Fixes hiện0 thao tác; không chuyển ứng viên thành sửa khi chưa có căn cứ vật/class/ID.
 
-| Vai | Công việc đã thực hiện trong lượt này | Kết quả/giới hạn |
-| --- | --- | --- |
-| P1 | Đối soát độc lập 4 bảng số lịch sử trong metrics bằng phân số; audit báo cáo slices | 24 hàng, 48 tỉ lệ và 4 phép cộng ALL đạt; T3 5 phân hoạch/130 tỉ lệ/30 hàng thời gian đạt. Không chạy lại T2/T3 trên pack. |
-| P2 | Checker trên triage hiện có; tạo phiếu phân công từ mẫu cố định cho cả 4 vai | 40/40 đúng mẫu/schema. Mỗi vai 10 mục phụ trách + 10 mục được giao phản biện; cần kiểm ≥5 mục phản biện. Mã/evidence tạm được giữ, không tạo xác nhận. |
-| P3 | Checker trên fixes hiện có và 2 ứng viên, trạng thái sao chép từ API chính thức | Fixes 0/0, ứng viên 2/2 hợp lệ kỹ thuật; nhãn gốc không sửa, ứng viên vẫn NOT_APPROVED và thiếu căn cứ trực tiếp. |
-| P4 | Soạn lời dẫn slide, kiểm PDF hiện có và hồ sơ cá nhân | 5 slide chính 360 giây + Q&A 120 giây; demo bonus riêng ≤120 giây. PDF vẫn 6 trang/163179 byte/không raster; 4 báo cáo đúng tên/MSSV/heading, 4 exit ticket có 3 câu. Không dựng lại PDF khi slide không đổi, không xác nhận trình bày thay người. |
+Báo cáo cá nhân và exit ticket còn phần từng người đọc/xác nhận. Điểm coach, trình bày/chất vấn, nơi nộp chi tiết và LMS chưa được xác nhận. Chưa có tag nộp; repo công khai chỉ giữ mã và số tổng hợp. Xem [kiểm điều kiện chốt](finalization_audit.md) và [tiến độ T4](review_progress.md).
 
-Phiếu chi tiết và biên bản theo vai nằm ở `local/roles/`, bị Git bỏ qua. Đã đóng 4 gói ZIP nội bộ theo danh sách tệp cụ thể: prompt, phiếu kiểm và kết quả kỹ thuật của đúng vai; kiểm CRC và từng entry khớp byte với nguồn. Không có nhãn nguồn, ảnh hoặc tệp điểm trong ZIP. Các gói có ID/evidence theo episode nên không push/chia sẻ công khai. Prompt và lời dẫn công khai đã kiểm UTF-8, đường dẫn và không chứa ID episode thật trong mẫu.
+## Kiểm lượt biên tập và gói tiếp nhận
 
-Lượt này chỉ thêm tài liệu và hồ sơ cục bộ; không đổi mã đánh giá/công cụ, nên không chạy lại 52 kiểm thử giả lập đã đạt ở lượt trước. Các phép kiểm mới là đối soát tài liệu, schema/thứ tự trên bản hiện tại và kiểm gói bàn giao, không phải điểm coach hoặc kiểm trực tiếp của thành viên.
+Đã chạy lại24 kiểm T3 giả lập và28 kiểm offline:52/52 đạt. Audit số tổng hợp 5 phân hoạch/130 tỉ lệ/30 hàng thời gian đạt. PDF dựng lại6 trang/163095 byte/không raster; đo bố cục Chrome cả 6 trang không chạm footer.
 
-## Phạm vi phát hành đã được phép
+Đối chiếu chốt:40 mục hợp lệ schema,29 cờ phụ trách,19 cờ phản biện;10 mục P4 đang ở nhánh chưa nhận và1 mục P1 chưa chắc. Không tự gán cờ theo báo cáo tổng. Gói tiếp nhận nội bộ10 entry/17993 byte, CRC và từng entry khớp nguồn; không có dữ liệu điểm/ảnh/nhãn nguồn. Bản nhóm và các quan sát không bị sửa khi biên tập văn bản; mẫu cố định giữ nguyên. Chưa đủ dữ liệu để coi nhánh P4 đã hợp nhất, chưa tạo tag hoặc xác nhận nộp bài.
 
-Ngày 15/12/2026, người dùng xác nhận nhóm đồng ý và yêu cầu push. `gh repo view` xác nhận đúng repo NHOM47, visibility PUBLIC, viewerPermission ADMIN, nhánh mặc định main; remote main khớp HEAD ban đầu `38e15f3e0b464d27388055fb0954ebce2ce1908c`. Phát hành theo danh sách tệp cụ thể gồm mã, báo cáo tổng hợp, phân công và PDF; loại `student_pack/`, `local/`, sample/triage/fixes thật khỏi commit. `.gitignore` được cập nhật cho phạm vi repo công khai, không sửa giao thức evalkit. Đồng ý push không được ghi thành xác nhận đã phân loại hoặc xem LiDAR.
+## Nhận bản bàn giao Dương0230
 
-## File tạo/cập nhật và file kiểm thử giữ lại
+Đã nhập đúng byte bản mới0230 từ Downloads.40 ID/mã/evidence/dấu phụ trách không đổi so với bản Hải trả; chỉ5 cờ phản biện P1 tăng, giữ nguyên5 lượt Hải kiểm P2. Tổng hiện29 cờ phụ trách/24 phản biện, P1=9,P2=10,P3=10,P4=0 trong tệp. Mục chưa chắc vẫn chưa tích;10 mục P4 vẫn cần bản riêng, không đổi thành đã làm chỉ dựa vào tổng báo cáo. Nguồn Downloads giữ nguyên; bản19 cờ và biên nhận cũ giữ làm lịch sử.
 
-- `.gitignore`, `README.md`: phạm vi công khai, trạng thái lab và bảo vệ bản xuất chi tiết.
-- `TEAM.md`, `DAY28_HANDOFF.md`: nhận diện thật từ Day26/27, phân vai và checklist.
-- `ket-qua/metrics_repro.md`, `ket-qua/slices.md`: đối soát T2/T3 và phân tích tổng hợp; sửa dấu `|` trong công thức gap để bảng Markdown không vỡ cột.
-- `run_t3.py`: sửa biểu diễn công thức gap/escape dấu `|` khi xuất bảng; giữ nguyên giao thức. `tests/test_run_t3.py` được giữ và chạy lại trên giả lập.
-- `offline_day28.py`, `tests/test_offline_day28.py`: bàn kiểm T4, xác nhận/nhập/xuất, kiểm triage và fixes theo thứ tự.
-- `audit_aggregates.py`: đối soát chỉ trên báo cáo tổng hợp.
-- `report/team/group_report.md`, `ket-qua/decision.md`: phần độc lập đã điền; nguyên nhân/T5/coach còn chờ.
-- `report/team/2A202604047_PhamHai.md`.
-- `report/team/2A202603332_PhamVanDuong.md`.
-- `report/team/2A202603325_NguyenNhatHa.md`.
-- `report/team/2A202603353_LeTranPhiHung.md`: bốn bản theo template, không xác nhận đóng góp cá nhân thay thành viên.
-- `build_present.py`, `report/team/present.html`, `ket-qua/present.pdf`: nguồn và PDF 6 slide.
-- `ket-qua/cvat_features.md`, `src/tinh-nang/track_health.py`, `src/tinh-nang/README.md`: 6 đề xuất và prototype bonus đã kiểm giả lập.
-- `report/team/rubric_status.md`, `report/team/verification.md`: đối chiếu rubric, kết quả và tồn đọng.
-- `report/team/numeric_review.md`: tổng hợp T4 tạm, rà T5 và benchmark bảng số thật; không chứa ID episode/track.
-- Bốn `report/team/exit_ticket_<MSSV>_<HoTen>.md`: bản nháp lý thuyết/số tổng hợp, từng người đọc/sửa/xác nhận và tự nộp; không ghi nhận trải nghiệm hoặc nộp bài thay cá nhân.
-- `prompts/day28/README.md`, bốn `prompts/day28/P1_...md` đến `P4_...md`: prompt độc lập và cách bàn giao không ghi đè.
-- `report/team/presentation_notes.md`: lời dẫn, lịch nói và câu hỏi chuẩn bị, chưa ghi nhận hoạt động trình bày.
+Đã cập nhật gói tiếp nhận10 entry/18297 byte dùng master0230; kiểm CRC/từng entry và bản master khớp byte nguồn. Đây là bản tiếp nhận để hợp nhất nốt, chưa phải hồ sơ nộp cuối.
 
-## Việc bắt buộc cần con người
+## Đồng bộ báo cáo và đóng gói từ0230
 
-P2 cùng nhóm rà lại 40 mã tạm, phản biện ít nhất 5 mục/người và chốt giả thuyết còn cạnh tranh. P3 kiểm trực tiếp hai ứng viên và các tình huống LBL, chỉ chuyển sửa đã có căn cứ vào fixes, nhận điểm coach. Cá nhân đọc/sửa/xác nhận báo cáo và bản nháp exit ticket, không nhận phần Codex làm thành quan sát của mình. Key Coach xác nhận nơi nộp chi tiết/quyền truy cập; chốt hồ sơ trước tag. Trình bày, chất vấn và LMS chưa xác nhận. Bonus đã chạy bảng số thật, còn kiểm tay/đo hiệu quả người kiểm và demo ≤2 phút.
+Báo cáo nhóm,decision,lời dẫn và PDF hiện dùng cùng mã tạm18/8/12/2,29 cờ phụ trách và24 cờ phản biện. Thêm nguồn [tổng hợp hiện hành](current_review_summary.md); trình dựng slide đọc bảng tổng hợp này, không dùng bảng lịch sử18/7/13/2 khi đã có bản nhóm mới.
 
-Các lệnh tiếp theo nằm trong [DAY28_HANDOFF.md](../../DAY28_HANDOFF.md); không yêu cầu chạy lại các bước đã hoàn thành.
+Kiểm lại ba bộ giả lập:24 T3+28 offline+6 dựng slide=58/58 đạt. Sáu kiểm mới dùng số tổng hợp giả, phát hiện bảng thiếu/trùng vai hoặc nguyên nhân, tổng sai, cờ vượt giới hạn và hồi quy dùng nhầm thống kê cũ. Audit tổng hợp 5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt. PDF 6 trang/161654 byte, không có đối tượng ảnh raster; đo Chrome cả 6 trang không chạm footer,khoảng cách nhỏ nhất 89,94px.
+
+Lệnh unittest discover toàn thư mục đã gặp1 lỗi nạp test_evalkit vì môi trường chưa có pytest; không cài thêm hoặc thay đổi setup. Kết quả58/58 ở trên là ba bộ giả lập đã chạy riêng, không phải tuyên bố toàn bộ test gốc đều đã chạy.
+
+Đã tạo local/finalization_candidate và ZIP nội bộ:triage chuyển đúng3 trường từ master0230,40/40 đạt checker định dạng; fixes0 thao tác; master/mẫu/nguồn Downloads giữ nguyên byte. Bản xuất kỹ thuật này chưa phải export sau xác nhận40 người kiểm:không bypass cổng xuất,không thêm cờ và final_ready=false. SHA-256/CRC/từng entry kiểm riêng trong gói; không có student_pack,ảnh,điểm LiDAR hoặc nhãn nguồn. Cần gộp đúng bản P4 và xử lý phạm vi phản biện/nhận xét trước chốt. Không tạo tag hoặc xác nhận coach/LMS.
+
+## Nhận nhánh P2 và hoàn tất kiểm số P4
+
+Đã fetch nhánh p2-duong-ban-giao-t4 (0ebf068), nhận báo cáo cá nhân Dương và bàn giao T4. Nguồn này xác nhận P4 chưa có quan sát được chấp nhận; đã sửa lại báo cáo P4/trạng thái nhóm, không tiếp tục suy rằng chỉ thiếu tệp riêng.
+
+Kiểm P4 bằng API chính thức đạt10/10 membership/cùng GT/support/matching so cache, chỉ đọc25 tệp thuộc5 loại số/metadata cho phép; các mở tệp khác bị chặn. Không đọc ảnh/điểm LiDAR, không chạy lệnh T2/T3 hoặc tạo mẫu. Một mục ID ở phía dự đoán được kiểm theo GT thật sự đã ghép trong cửa sổ, tránh nhầm ID dự đoán thành GT; tổng49 lượt episode-frame và50 lượt GT liên quan được báo riêng. Nguồn master và mẫu giữ nguyên byte, không thêm cờ người kiểm/phản biện.
+
+PDF dựng lại6 trang/161705 byte sau đính chính P4; kiểm hồi quy trình bày6/6 đạt. Hồ sơ nội bộ thêm phiếu số P4 và bàn kiểm lọc sẵn vai, chưa phải xác nhận quan sát Hùng hoặc phản biện Hạ. Các mốc PDF/gói cũ phía trên là lịch sử.
+
+## Kiểm hình ảnh sau ủy quyền
+
+Đã xem 28 trang nội bộ:114 panel ngữ cảnh và30 panel so v1/v2 hoặc phạm vi. Các so ID dùng cùng tâm GT và tách lớp dự đoán; không lấy khung chạy theo pred ID làm bằng chứng không tráo ID. Giải mã một frame thật được đối chiếu SHA-256 giữa NumPy và DataView/Float32Array của trình xem:khớp byte. Phép đo khoảng phủ dùng cả cạnh hộp,không chỉ khoảng cách tâm hoặc góc.
+
+Đối chiếu300 frame/900000 cặp XY hiển thị:bán kính quan sát lớn nhất 50,045m. Bốn hộp xa đã đo nằm hoàn toàn ngoài miền điểm của frame; không nhận vùng trống là support 0 hoặc nhãn sai. Mã tạm 14 mục có 2 độ chắc cao,5 vừa,7 thấp;không tự tăng cờ con người hoặc gán lượt bổ sung cho Hùng/Hạ.
+
+Bốn bộ giả lập chạy riêng đạt24 T3+28 offline+9 trình bày+12 phạm vi BEV=73/73. Kiểm mới bao gồm little-endian/Float32,base64/scale sai,hộp quay,khoảng cách tới cạnh,vùng rỗng vàbiên; không đọc pack thật trong kiểm thử. Audit tổng hợp 5 phân hoạch/130 tỷ lệ/30 hàng thời gian đạt;triage40/40 đúng mẫu/evidence số. PDF 6 trang/165205 byte, không raster; cả 6 bố cục không chạm footer,khoảng cách nhỏ nhất 89,94px.
+
+Mẫu cố định,master0230 và30 tệp đầu vào số/điểm giữ nguyên hash;ket-qua/triage.json được cập nhật 14 evidence có ledger riêng. Ảnh/HTML chứa điểm ởlocal chỉ phục vụ kiểm,không đưa vàoGit hoặcZIP hồ sơ. Fixes giữ 0 thao tác;điểm coach,phản biện đích danh,trình bày vàLMS chưa được ghi nhận thay.

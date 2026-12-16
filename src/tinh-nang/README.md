@@ -10,7 +10,7 @@ Chạy từ gốc repo (không cài thêm thư viện):
 Start-Process .\local\track_health.html
 ```
 
-Lệnh thứ nhất là demo giả lập; lệnh thứ hai chỉ người dùng chạy trên máy nhóm khi kiểm dữ liệu thật. Lệnh thứ hai thay báo cáo demo bằng báo cáo thật trong `local/`. Không gửi báo cáo track thật cho AI.
+Lệnh thứ nhất là demo giả lập; lệnh thứ hai chỉ người dùng chạy trên máy nhóm khi kiểm dữ liệu thật. Lệnh thứ hai thay báo cáo demo bằng báo cáo thật trong `local/`. Không đưa báo cáo track thật lên dịch vụ bên ngoài.
 
 Ngưỡng: tỉ số bất kỳ kích thước `l,w,h` giữa hai dòng liên tiếp >1,3; yaw lấy chênh lệch quấn vào [-π,π), trị tuyệt đối >90°; khoảng frame >1; IDSW phía track nhãn so lần khớp gần nhất. Cờ không xác định nguyên nhân và không tự sửa nhãn. Các biến động qua nhiều frame có thể là chuyển động hợp lệ; người kiểm phải đối chiếu trực tiếp.
 

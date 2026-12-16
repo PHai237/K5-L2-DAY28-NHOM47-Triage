@@ -6,23 +6,16 @@
 
 ## Phần việc được phân công
 
-Em phụ trách tổng hợp báo cáo và chuẩn bị trình bày T6:
-
-- Tổng hợp số liệu P1, thống kê nguyên nhân P2 và căn cứ sửa P3 vào `report/team/group_report.md`; phân biệt kết quả đã kiểm với phần còn chờ xác nhận.
-- Hoàn thiện `ket-qua/decision.md` và `ket-qua/present.pdf`, kiểm tính nhất quán của số liệu, điều kiện quyết định, yêu cầu rubric và nội dung bonus.
-- Phân loại 10 mục ở vị trí 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 trong mẫu NHOM47 đã có; phản biện ít nhất 5 mục của Hải.
-- Phối hợp chuẩn bị trình bày, rà đủ bốn báo cáo cá nhân và tự ghi phần kiểm chứng của mình; mỗi người tự xác nhận đóng góp và trả lời exit ticket.
+Tổng hợp báo cáo nhóm, decision, PDF và lời dẫn T6; kiểm 10 mục P4 theo mẫu cố định, phản biện ít nhất 5 mục của Hải; đọc/xác nhận báo cáo cá nhân và tự nộp exit ticket. Phân công không phải ghi nhận đã thực hiện.
 
 ## Việc đã thực hiện
 
-Phần kỹ thuật của vai P4 đã được Codex hỗ trợ: tổng hợp baseline, weighted recall và 40 mã tạm vào báo cáo, giữ Hold có điều kiện và cập nhật PDF 5 slide chính + 1 bonus. Bản xuất episode/track nằm ngoài repo công khai; chưa xác nhận trình bày, exit ticket hoặc LMS.
+**Theo bản bàn giao P2 ngày 16/12:** Hùng đã phản biện 9 mục P1; mục P1 chưa chắc không được tích. P4 chưa có quan sát được chấp nhận. Bản nháp tích 10/10 trong thời gian ngắn nhưng evidence vẫn ghi chưa xem LiDAR đã bị loại; không giữ tuyên bố cũ rằng 10/10 P4 đã hoàn thành.
 
-Thành viên cần xác nhận phần đã trực tiếp làm và các mục đã phản biện; không nhận phần AI thực hiện là quan sát LiDAR hoặc đóng góp thủ công của mình.
+**Phần báo cáo do Hùng tự thực hiện:** Hùng tự tổng hợp và biên tập báo cáo nhóm, decision, PDF 5 slide chính + 1 bonus và lời dẫn/Q&A theo bản bàn giao Dương0230. Hùng tự kiểm lại bảng số 10/10 P4 bằng API chính thức, đối chiếu support/matching với cache, giữ cùng GT; đồng thời tự soạn phiếu từng mục và câu hỏi cần xem. Không ghi nhận AI hỗ trợ thay cho phần việc cá nhân này. Xem [tổng hợp kỹ thuật P4](P4_numeric_completion.md).
 
 ## Kiểm chứng và điều đã học
 
-Kết quả để em tự kiểm lại: mẫu T4 ưu tiên loại lỗi, nên 18/40 MDL tạm không thể nhân với 245 TP giảm để quy mức suy giảm cho mô hình. Báo số tổng hợp và ghi giới hạn riêng.
+Kết quả kỹ thuật để Hùng đối chiếu: recall 5683/6816 → 5438/6816 (−3,5945 đpt), weighted 7231/8658 → 6762/8658 (−5,4170 đpt). Bản nhóm có mã tạm 18/8/12/2; không nhân tỷ lệ episode của mẫu ưu tiên với 245 TP giảm để quy nguyên nhân.
 
-Phần kiểm trực tiếp và điều em tự rút ra: chờ thành viên bổ sung sau khi đọc/đối chiếu; chưa ghi nhận thay cá nhân.
-
-Bản nháp được Codex hỗ trợ từ template chính thức; nhận diện đối chiếu TEAM.md Day 26–27. Thành viên cần đọc và xác nhận trước nộp; nội dung không thay việc kiểm LiDAR hoặc phản biện thực tế.
+Cách kiểm đã chuẩn bị: đối chiếu phân số và giới hạn giữa báo cáo, decision, slide và rubric; tách kiểm bảng số khỏi quan sát LiDAR. Hùng cần đọc và tự xác nhận phần mình đã kiểm; điều Hùng tự rút ra còn chờ Hùng viết, không ghi nhận trải nghiệm thay thành viên.

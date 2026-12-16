@@ -1,6 +1,6 @@
 # Tái lập số liệu — Nhóm NHOM47
 
-Nguồn: số đếm tổng hợp của 6 lượt T2 do nhóm cung cấp; đối chiếu số công bố trong template và `docs/lab-day28.html` mục 1. Phiên Codex này chỉ tính trên số tổng hợp, không đọc gói dữ liệu và không chạy lại T2. T3 đã được người dùng chạy offline và kiểm lại báo cáo tổng hợp trong phiên tiếp tục; T4 chưa xác nhận. Chưa kết luận nguyên nhân gốc.
+Nguồn: số đếm tổng hợp của 6 lượt T2 do nhóm cung cấp; đối chiếu số công bố trong template và `docs/lab-day28.html` mục 1. Phần tái lập này chỉ tính trên số tổng hợp đã có, không chạy lại T2. T3 đã được người dùng chạy offline và kiểm lại báo cáo tổng hợp trong phiên tiếp tục; T4 chưa xác nhận. Chưa kết luận nguyên nhân gốc.
 
 Lệnh đã chạy (6 cấu hình T2 nhóm xác nhận đã hoàn tất):
 
@@ -153,4 +153,4 @@ Chỉ đếm lần khớp kề frame làm IDSW v1 giảm 22/49 = 44,8980%, v2 gi
 
 ## Giới hạn và bước tiếp theo
 
-T2 xác nhận suy giảm tổng thể và tính nhạy với giao thức trên số đếm nhóm cung cấp. T3 do người dùng chạy offline, PASS GT=6816, TP v1=5683, TP v2=5438; phần đối soát T2/T3 chỉ dùng số tổng hợp, không chạy lại. Sau khi người dùng xác nhận coach cho AI đọc số chi tiết, T4 đã có 40 mã tạm từ bảng số và chưa có phản biện trực tiếp; không xem ảnh LiDAR. Nhãn nguồn giữ nguyên, T6 giữ đề nghị Hold. Xem `report/team/numeric_review.md`; không xác nhận nguyên nhân chung là nhãn hoặc đóng góp cá nhân chưa được người thực hiện xác nhận.
+T2 xác nhận suy giảm tổng thể và tính nhạy với giao thức trên số đếm nhóm cung cấp. T3 do người dùng chạy offline, PASS GT=6816, TP v1=5683, TP v2=5438; phần đối soát T2/T3 chỉ dùng số tổng hợp, không chạy lại. T4 có bản phân tích số 40 mã tạm, sau đó bổ sung quan sát và phản biện theo tiến độ ở report/team/review_progress.md; phần kiểm số không thay quan sát LiDAR. Nhãn nguồn giữ nguyên, T6 giữ đề nghị Hold. Xem `report/team/numeric_review.md`; không xác nhận nguyên nhân chung là nhãn hoặc đóng góp cá nhân chưa được người thực hiện xác nhận.
