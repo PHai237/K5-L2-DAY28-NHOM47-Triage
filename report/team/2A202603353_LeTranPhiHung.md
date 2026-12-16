@@ -18,4 +18,4 @@ Tổng hợp báo cáo nhóm, decision, PDF và lời dẫn T6; kiểm 10 mục 
 
 Kết quả kỹ thuật để Hùng đối chiếu: recall 5683/6816 → 5438/6816 (−3,5945 đpt), weighted 7231/8658 → 6762/8658 (−5,4170 đpt). Bản T4 xuất chốt 18/8/12/2 là giả thuyết có bằng chứng; không nhân tỷ lệ episode của mẫu ưu tiên với 245 TP giảm để quy nguyên nhân.
 
-Cách kiểm đã chuẩn bị: đối chiếu phân số và giới hạn giữa báo cáo, decision, slide và rubric; tách kiểm bảng số khỏi quan sát LiDAR. Hùng cần đọc và tự xác nhận phần mình đã kiểm; điều Hùng tự rút ra còn chờ Hùng viết, không ghi nhận trải nghiệm thay thành viên.
+Cách kiểm đã chuẩn bị: đối chiếu phân số và giới hạn giữa báo cáo, decision, slide và rubric; tách kiểm bảng số khỏi quan sát LiDAR. Qua các lần sửa, Hùng rút ra rằng mỗi lần tích phải dựa trên đối chiếu trực tiếp giữa đúng mục, đúng frame và evidence; tích hàng loạt hoặc dán nhầm quan sát dễ dẫn đến nhận định sai. Câu chữ AI soạn từ lời Hùng vẫn cần được đối chiếu lại với frame; mã 18/8/12/2 là giả thuyết có bằng chứng, không phải gold.
