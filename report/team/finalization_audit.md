@@ -1,6 +1,11 @@
 # Kiểm điều kiện chốt Day 28 — NHOM47
 
-## Nguồn nhóm 1310
+## T4 đã chốt (18:34)
+
+Bản chốt Dương 18:34: `triage.json` xuất từ bàn kiểm sau khi đủ 40/40 cờ chủ mục và mỗi vai được phản biện ≥5 mục (mục P1 9, P2 5, P3 10, P4 5; tổng 29/40 cờ phản biện). Checker offline 40/40 hợp lệ, không lỗi/cảnh báo; mẫu giữ nguyên byte. Mục 24 đã được Hùng tự xem lại, sửa evidence và tự tích trước lần xuất này. Còn lại ngoài T4: T5 giữ 0 thao tác; điểm coach, trình bày, exit ticket, LMS và tag nộp chưa xác nhận.
+
+## Lịch sử: nguồn nhóm 1310
+
 
 Đã hợp nhất `p2-duong-ban-giao-t4-1310` tại 5 bae 3 d 3 và nhập đúng JSON 1310 từ Downloads. Nguồn có 37/40 cờ chủ mục, 24/40 phản biện; P1=9, P2=10, P3=10, P4=8. Giữ đủ 5 lượt Hải kiểm P2, 21/36/40 chưa tích. [Biên bản](integration_1310.md).
 

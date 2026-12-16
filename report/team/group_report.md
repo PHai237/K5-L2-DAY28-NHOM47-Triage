@@ -2,7 +2,7 @@
 
 ## Kết luận ngắn
 
-V2 giảm recall 3,5945 điểm phần trăm và IDSW tăng 49 → 94; class 5 đóng góp 210/245 TP giảm ròng, cần ưu tiên điều tra. Đề nghị **Hold v2**, giữ nhãn hiện tại; T4 đã được bổ sung BEV trên nền bản Dương0230, chưa đủ căn cứ quy suy giảm chung cho nhãn hoặc mô hình.
+V2 giảm recall 3,5945 điểm phần trăm và IDSW tăng 49 → 94; class 5 đóng góp 210/245 TP giảm ròng, cần ưu tiên điều tra. Đề nghị **Hold v2**, giữ nhãn hiện tại; T4 đã chốt 40/40 mục có chủ mục xác nhận và mỗi vai được phản biện ≥5; mẫu ưu tiên chưa đủ căn cứ quy suy giảm chung cho nhãn hoặc mô hình.
 
 ## Giao thức, tái lập và độ nhạy
 
@@ -21,9 +21,9 @@ IoU 0,5: TP 5598 → 5359 trên cùng 6816 GT, delta recall=−3,5065 đpt. Cons
 | Lỗi tập trung theo thời gian | sequence_03 giữa: 181/305 → 166/305; v2 tối đa 33 GT track lỗi đồng thời | Kiểm timeline và đồng bộ; phân biệt số track với số vật độc lập |
 | Số gộp gần gap không thấp hơn | v2 gần gap: 1274/1495=85,2174%; ngoài: 4164/5321=78,2560% | Kiểm nhiễu thành phần; không quy mọi lỗi cho khoảng đứt |
 
-## T4: bản nhóm đang hợp nhất
+## T4: bản nhóm đã chốt
 
-Bản Dương1310 có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 evidence có số; checker định dạng đạt. Phân bố hiện hành:
+Bản xuất chốt (Dương, 18:34) có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 evidence có số; checker định dạng 40/40 hợp lệ, không lỗi/cảnh báo. Phân bố:
 
 | Mã tạm | Số episode | Mẫu số | Tỷ lệ |
 | --- | --- | --- | --- |
@@ -32,9 +32,9 @@ Bản Dương1310 có đủ 40 ID đúng mẫu, không trùng/thiếu, 40 eviden
 | SNS | 12 | 40 | 30,0% |
 | PRC | 2 | 40 | 5,0% |
 
-Bản nguồn 1310 có 37/40 cờ phụ trách (P1=9, P2=10, P3=10, P4=8), 24/40 cờ phản biện, giữ đủ 5 lượt Hải kiểm P2. Còn 21/36/40 chưa tích; hậu kiểm phát hiện thêm evidence mục 24 sai sự kiện dù cờ đang bật, cần chủ mục sửa. Đã nhập nguồn 1310 nguyên trạng và giữ báo cáo cá nhân thành viên mới cập nhật. [Biên bản hợp nhất](integration_1310.md).
+Cờ chủ mục 40/40 (P1=10, P2=10, P3=10, P4=10); số mục mỗi vai được phản biện: P1 9 (Hùng), P2 5 (Hải), P3 10 (Dương), P4 5 (Hạ). Hải chốt mục 21; Hùng sửa evidence mục 24 (trước đó mô tả nhầm sự kiện của mục khác) và tự tích trước khi xuất. Dấu phản biện nghĩa là đã kiểm, không bảo đảm đồng ý mọi nguyên nhân; 2 mục P2 Hải ghi chưa chắc. [Bàn giao P2](handoff_P2_T4.md).
 
-Bản phân tích đã kiểm BEV bổ sung 14/40 mục gồm 10 P4 được giữ riêng, không lấy số 37 cờ nguồn để tuyên bố bản evidence bổ sung đã được người khác duyệt. Bản triage tại máy chưa phải export cuối theo quy trình 1310; không dùng lời sai sự kiện từ nguồn mới ghi đè kết quả đã kiểm.
+Bản phân tích kiểm BEV bổ sung 14/40 mục (gồm 10 P4) được giữ riêng làm tham khảo, không phải `triage.json` xuất chốt và không ghi thành quan sát hay phản biện của thành viên.
 
 Lượt bổ sung có 114 panel ngữ cảnh và30 panel so mô hình/phạm vi, độ chắc2 cao/5 vừa/7 thấp. So ID tại cùng tâm GT phân biệt đổi đối ứng với khung hiển thị chạy theo pred ID. Điểm BEV của300 frame đều có 3000 cặp XY, bán kính quan sát lớn nhất≈50,045 m;4 lượt kiểm mục xa đã kiểm nằm hoàn toàn ngoài miền điểm frame. Vùng trống hiển thị không chứng minh vật không tồn tại hoặc support=0. Xem [kiểm BEV bổ sung](authorized_visual_review.md).
 
@@ -59,4 +59,4 @@ Delta=100×(6762−7231)/8658=−5,4170 đpt, lớn hơn mức giảm recall th�
 
 [Hold](../../ket-qua/decision.md): ưu tiên class 5, association và đồng bộ; chỉ đổi quyết định khi nguyên nhân, biện pháp và tiêu chí chấp nhận đã được kiểm chứng. Giữ nguyên nguồn, evalkit và mẫu cố định. T2/T3 giữ kết quả đã có; quan sát trực tiếp do thành viên thực hiện, tách khỏi kiểm số tự động. Chưa kiểm ý nghĩa thống kê/nhiễu thành phần và chưa có gold nguyên nhân.
 
-Đã chuẩn bị báo cáo, 5 slide chính + 1 bonus và lời dẫn. Đã hoàn tất kiểm số và quan sát bổ sung10/10 P4; các mục chưa chắc giữ giả thuyết/phép kiểm tiếp. Lượt bổ sung không thay ghi nhận cá nhân hoặc phản biện độc lập. Phần cá nhân/exit ticket cần từng người đọc, xác nhận và tự nộp; điểm coach, trình bày/chất vấn, quyền/kênh nộp chi tiết và LMS chưa xác nhận. Repo công khai chỉ giữ mã và số tổng hợp; hồ sơ chi tiết giữ nội bộ. [Danh sách điều kiện chốt](finalization_audit.md).
+Đã chuẩn bị báo cáo, 5 slide chính + 1 bonus và lời dẫn. T4 đã xuất chốt từ bàn kiểm lúc 18:34 sau khi đủ 40/40 chủ mục và phản biện ≥5 mỗi vai; các mục chưa chắc giữ giả thuyết/phép kiểm tiếp. Lượt bổ sung không thay ghi nhận cá nhân hoặc phản biện độc lập. Phần cá nhân/exit ticket cần từng người đọc, xác nhận và tự nộp; điểm coach, trình bày/chất vấn, quyền/kênh nộp chi tiết và LMS chưa xác nhận. Repo công khai chỉ giữ mã và số tổng hợp; hồ sơ chi tiết giữ nội bộ. [Danh sách điều kiện chốt](finalization_audit.md).

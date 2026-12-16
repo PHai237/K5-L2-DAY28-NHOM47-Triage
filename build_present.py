@@ -163,6 +163,17 @@ def build_html(summary, numeric_review=None, review_state=None):
                 'Đã có kiểm bổ sung; từng người xác nhận phần thực hiện')
             bodies=[body.replace(f'BẢN DƯƠNG{source_version} · CHƯA CHỐT','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM').replace(
                 'T4/T5 CHỜ XÁC NHẬN','ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM') for body in bodies]
+        if owner_total==40 and all(peers[p]>=5 for p in ('P1','P2','P3','P4')):
+            # Final export state: every item owner-confirmed and every role peer-reviewed >=5.
+            final_line=('T4: đã xuất chốt 40/40 mục có chủ mục xác nhận, mỗi vai được phản biện ≥5; '
+                        'mã là giả thuyết, chưa phải gold.')
+            bodies[0]=re.sub(r'T4: [^<]*?(?=<br>|</p>)',final_line,bodies[0],count=1)
+            bodies[3]=bodies[3].replace(f'Cờ bàn giao{source_version} vẫn riêng: ','Cờ con người: ').replace('Cờ chưa bảo đảm evidence đúng.',
+                f'Đã xuất triage.json từ bàn kiểm: {owner_total}/40 chủ mục; phản biện theo vai '+
+                '/'.join(str(peers[p]) for p in ('P1','P2','P3','P4'))+'; checker 40/40 hợp lệ.')
+            bodies[4]=bodies[4].replace('Đã có kiểm bổ sung; từng người xác nhận phần thực hiện',
+                'T4 đã chốt; từng người xác nhận phần cá nhân')
+            bodies=[body.replace('ĐÃ KIỂM BEV BỔ SUNG · MÃ TẠM','T4 ĐÃ CHỐT · MÃ LÀ GIẢ THUYẾT') for body in bodies]
     return '''<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
 <title>NHOM47 · Day 28 · Đánh giá độc lập</title><style>

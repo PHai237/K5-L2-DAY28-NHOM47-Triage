@@ -1,6 +1,6 @@
 # Đối chiếu rubric và sản phẩm — NHOM47
 
-Cập nhật bản1310: nguồn có 37/40 cờ phụ trách và 24/40 phản biện; còn 21/36/40, evidence24 sai sự kiện và phản biện P4. Giữ đủ5 lượt Hải kiểm P2, không suy dấu tích thành đồng ý nguyên nhân. Phần phân tích BEV bổ sung giữ riêng và không thay xác nhận thành viên. [Biên bản](integration_1310.md).
+Cập nhật bản chốt 18:34: 40/40 cờ chủ mục; mỗi vai được phản biện ≥5 (9/5/10/5); checker 40/40 hợp lệ; mã 18/8/12/2. Dấu phản biện không suy thành đồng ý nguyên nhân. Phần phân tích BEV bổ sung giữ riêng và không thay xác nhận thành viên. [Bàn giao P2](handoff_P2_T4.md).
 
 | Tiêu chí | Sản phẩm / bằng chứng | Trạng thái thật |
 | --- | --- | --- |

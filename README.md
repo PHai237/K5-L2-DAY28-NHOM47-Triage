@@ -16,14 +16,14 @@
 
 ## Tiến độ NHOM47
 
-Đã nhận bản nhóm **Dương1310**:37/40 cờ phụ trách,24/40 phản biện; P1=9, P2=10, P3=10, P4=8. Giữ đủ5 cờ Hải kiểm P2, còn21/36/40. Hậu kiểm phát hiện thêm evidence24 sai sự kiện, cần chủ mục sửa dù cờ nguồn đang bật. [Biên bản hợp nhất1310](report/team/integration_1310.md).
+**T4 đã chốt:** Bản chốt Dương 18:34: `triage.json` xuất từ bàn kiểm sau khi đủ 40/40 cờ chủ mục và mỗi vai được phản biện ≥5 mục (mục P1 9, P2 5, P3 10, P4 5; tổng 29/40 cờ phản biện). Checker offline 40/40 hợp lệ, không lỗi/cảnh báo; mẫu giữ nguyên byte. Mục 24 đã được Hùng tự xem lại, sửa evidence và tự tích trước lần xuất này. Mã MDL/LBL/SNS/PRC = 18/8/12/2. [Bàn giao P2](report/team/handoff_P2_T4.md).
 
-Master/bàn kiểm tại máy đã nhập nguyên trạng1310, có sao lưu nguồn cũ. Giữ riêng kết quả kiểm BEV theo ủy quyền14 mục, gồm10 P4 và giới hạn điểm hiển thị≈50m; không gán lượt này cho Hùng/Hạ. Bản triage phân tích chưa phải export cuối từ1310. Mẫu, nguồn, T2/T3 giữ nguyên; fixes0 thao tác.
+Bản phân tích kiểm BEV bổ sung 14 mục (gồm 10 P4) giữ riêng làm tham khảo, không gán cho Hùng/Hạ và không phải bản xuất chốt. Mẫu, nguồn, T2/T3 giữ nguyên; fixes 0 thao tác.
 
-**Chưa hoàn tất các bước con người:** mã T4 còn tạm; ghi nhận đóng góp/phạm vi phản biện cần đúng thực tế; T5 giữ nhãn (0 thao tác), 2 ứng viên chưa duyệt không áp dụng. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
+**Chưa hoàn tất các bước con người:** mã T4 là giả thuyết có bằng chứng, chưa phải gold; ghi nhận đóng góp/phạm vi phản biện cần đúng thực tế; T5 giữ nhãn (0 thao tác), 2 ứng viên chưa duyệt không áp dụng. Bốn báo cáo cá nhân và bản nháp exit ticket đã có nội dung kỹ thuật/lý thuyết, cần thành viên đọc và xác nhận. Điểm coach, demo/trình bày, tag nộp và LMS chưa xác nhận. Kết quả kiểm tự động và checker PASS không thay hoạt động kiểm trực tiếp.
 
 - [Bàn giao P1–P4 và lệnh chạy offline](DAY28_HANDOFF.md).
-- [Kiểm điều kiện chốt và gói tiếp nhận hợp nhất](report/team/finalization_audit.md): bản Dương0230 giữ29 cờ phụ trách/24 cờ phản biện, còn quan sát/phản biện P4 theo bàn giao P2.
+- [Kiểm điều kiện chốt và gói tiếp nhận hợp nhất](report/team/finalization_audit.md): đã đủ 40/40 chủ mục và phản biện ≥5 mỗi vai.
 - [Bốn prompt riêng cho Hải, Dương, Hạ và Hùng](prompts/day28/README.md); sao chép toàn bộ tệp đúng vai vào phiên làm việc của thành viên.
 - Bàn kiểm cục bộ có bộ lọc phụ trách/phản biện theo từng vai, chỉ hiện mục chưa xong và bảng tiến độ; lưu bản nháp vẫn đủ 40 mục. Trạng thái P1 được lưu từ quan sát thực tế Hải đã cung cấp; các xác nhận tiếp theo cần căn cứ từ người thực hiện.
 - [Đối chiếu rubric](report/team/rubric_status.md) và [kết quả kiểm chứng](report/team/verification.md).

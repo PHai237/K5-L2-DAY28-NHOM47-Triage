@@ -1,6 +1,6 @@
 # Tiến độ T4 và bàn giao sau phản biện P1 — NHOM47
 
-**Mốc hiện hành — bản1310:** đã hợp nhất nhánh Dương và nhập JSON từ Downloads. Nguồn có 37/40 cờ phụ trách, 24/40 phản biện; còn 21/36/40. Phát hiện thêm evidence24 mô tả sai sự kiện; cần chủ mục sửa rồi tự kiểm lại. Hạ còn phản biện ≥5 P4. [Biên bản hiện hành](integration_1310.md). Các mốc0230 và trước đó bên dưới là lịch sử, không dùng để nhập đè bản1310.
+**Mốc chốt — 18:34:** Bản chốt Dương 18:34: `triage.json` xuất từ bàn kiểm sau khi đủ 40/40 cờ chủ mục và mỗi vai được phản biện ≥5 mục (mục P1 9, P2 5, P3 10, P4 5; tổng 29/40 cờ phản biện). Checker offline 40/40 hợp lệ, không lỗi/cảnh báo; mẫu giữ nguyên byte. Mục 24 đã được Hùng tự xem lại, sửa evidence và tự tích trước lần xuất này. [Bàn giao P2](handoff_P2_T4.md). Các mốc 1310, 0230 và trước đó bên dưới là lịch sử.
 
 **Cập nhật mới sau ủy quyền:** đã [kiểm BEV bổ sung14 mục, gồm 10/10 P4](authorized_visual_review.md) và soạn bản triage 40 mục. Lượt này không ghi thành Hùng/Hạ thực hiện; cờ nguồn giữ riêng. Các hướng dẫn “còn xemP4” bên dưới là mốc trước khi được ủy quyền.
 

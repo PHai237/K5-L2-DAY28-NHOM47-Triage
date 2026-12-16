@@ -1,6 +1,6 @@
 # Lời dẫn trình bày Day 28 — NHOM47
 
-Nguồn nhóm hiện hành là Dương 1310: 37/40 cờ phụ trách, 24/40 phản biện. Còn 21/36/40 và cảnh báo evidence 24 sai sự kiện. Phần kiểm BEV bổ sung 14 mục, gồm 10 P4 giữ riêng, không gán cho Hùng/Hạ. PDF và lời dẫn là bản chuẩn bị, chưa xác nhận đã trình bày.
+Nguồn nhóm: bản T4 xuất chốt lúc 18:34 — 40/40 cờ phụ trách, 29/40 cờ phản biện (mỗi vai ≥5); mục 24 đã sửa. Phần kiểm BEV bổ sung 14 mục, gồm 10 P4, giữ riêng, không gán cho Hùng/Hạ. PDF và lời dẫn là bản chuẩn bị, chưa xác nhận đã trình bày.
 
 | Slide | Người nói đề nghị | Thời gian | Nội dung |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Với trọng số class 1–3 bằng 1 và class 4–5 bằng 2, recall có tr�
 
 ## Slide 4 — Dương, rồi Hạ
 
-Dương: “Bản1310 có 37/40 cờ phụ trách và 24/40 phản biện; còn21/36/40 và evidence24 sai sự kiện cần sửa. Mẫu NHOM47 giữ40 episode. Mã tạm hiện có18 MDL,8 LBL,12 SNS và2 PRC. Đã kiểm BEV bổ sung14 mục theo ủy quyền, gồm 10/10 P4; không ghi thành quan sát hay phản biện của một người khác. Các trường hợp đủ rõ hỗ trợ giả thuyết v2 co chiều dài và mất dự đoán/association; trường hợp thưa hoặc ngoài phạm vi vẫn giữ giả thuyết khác và phép kiểm tiếp.
+Dương: “Bản T4 đã xuất chốt: 40/40 mục có chủ mục tự xem và xác nhận, mỗi vai được người khác phản biện ít nhất 5 mục; checker 40/40 hợp lệ. Mẫu NHOM47 giữ40 episode. Mã tạm hiện có18 MDL,8 LBL,12 SNS và2 PRC. Đã kiểm BEV bổ sung14 mục theo ủy quyền, gồm 10/10 P4; không ghi thành quan sát hay phản biện của một người khác. Các trường hợp đủ rõ hỗ trợ giả thuyết v2 co chiều dài và mất dự đoán/association; trường hợp thưa hoặc ngoài phạm vi vẫn giữ giả thuyết khác và phép kiểm tiếp.
 
 Một giới hạn đã đo: 300 frame BEV hiển thị đều có 3000 cặp XY, với bán kính quan sát lớn nhất khoảng 50,045 m. Bốn hộp xa đã kiểm nằm ngoài miền điểm của frame, vì vậy ảnh trống không phủ nhận support hoặc chứng minh không có vật. Mẫu T4 ưu tiên lỗi cấu trúc, nên không nhân tỷ lệ nguyên nhân với 245 TP mất.”
 
