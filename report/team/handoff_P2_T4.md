@@ -1,6 +1,6 @@
 # Bàn giao T4 của P2 (Dương) — NHOM47
 
-Cập nhật 16/12/2026, khoảng 18:40 (thay bản 13:10). Tệp công khai: chỉ số tổng hợp và vị trí trong mẫu, không có ID episode/track. Bản nhóm chi tiết và `triage.json` chỉ gửi qua kênh nội bộ, không đưa lên Git.
+Cập nhật 16/12/2026, khoảng 18:40 (thay bản 13:10); bổ sung lúc 18:34 sau khi sửa vị trí 24. Tệp công khai: chỉ số tổng hợp và vị trí trong mẫu, không có ID episode/track. Bản nhóm chi tiết và `triage.json` chỉ gửi qua kênh nội bộ, không đưa lên Git.
 
 ## Trạng thái
 
@@ -19,10 +19,12 @@ Mã MDL/LBL/SNS/PRC = 18/8/12/2 (bản phân tích ban đầu 18/7/13/2; khác d
 - Checker `offline_day28.py check --only triage`: exit 0; 40/40 hợp lệ; lỗi {}, cảnh báo {}. `sample40.json` giữ nguyên byte.
 - Checker chỉ kiểm định dạng, không xác nhận mã hoặc nội dung evidence đúng.
 
-## Lỗi còn phải sửa trước khi nộp
+## Lỗi vị trí 24: đã sửa và xuất lại (18:34)
 
-- **Vị trí 24 (P4):** evidence mô tả lỗi kích thước ở frame 0 (số liệu của một mục khác), trong khi mục này là lỗi đổi ID quanh frame 16. Hải phát hiện sau khi xuất; Dương bỏ sót khi gộp vì mã cùng là MDL. Vị trí 24 chưa có cờ phản biện.
-- Việc cần làm: Hùng tự xem lại vị trí 24, viết evidence đúng mục, tự tích; Dương gộp và xuất lại `triage.json`, chạy lại checker.
+- Sau lần xuất 18:24, Hải phát hiện evidence vị trí 24 (P4) mô tả lỗi kích thước ở frame 0 (số liệu của một mục khác), trong khi mục này là lỗi đổi ID quanh frame 16. Dương bỏ sót khi gộp vì mã cùng là MDL và checker không bắt được.
+- Hùng tự xem lại frame 14–18 tại máy Dương: hai xe đứng gần nhau nhưng tách rời, trong hộp mỗi xe có cụm điểm, hộp dự đoán không nhảy chỗ hay đổi xe, không có vật che. AI soạn lại evidence từ lời Hùng; Hùng nhập, đọc lại và tự tích chủ mục. Mã giữ MDL.
+- Xuất lại `triage.json`: so với bản 18:24 chỉ vị trí 24 đổi evidence. Checker chạy lại: exit 0; 40/40 hợp lệ; MDL/LBL/SNS/PRC = 18/8/12/2; lỗi {}, cảnh báo {}. `sample40.json` giữ nguyên byte.
+- Kiểm bổ sung: với mọi evidence có nêu sequence hoặc track, tên đó khớp đúng mục (0 lệch). Vị trí 24 vẫn chưa có cờ phản biện; P4 giữ 5 mục được phản biện.
 
 ## Cách đã hợp nhất
 
